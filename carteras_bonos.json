@@ -254,6 +254,15 @@
    "unidad": "TIR en %",
    "fecha": "2026-11-27"
   },
+  "TTD26_CAP": {
+   "tir": -229.4285,
+   "tasa": "tna",
+   "duration": 0.5244,
+   "vencimiento": "2026-12-15",
+   "serie": "tasa_fija",
+   "unidad": "TNA en %",
+   "fecha": "2026-11-27"
+  },
   "T15E7": {
    "tir": 23.8631,
    "tasa": "tna",
@@ -484,8 +493,8 @@
  "faltan": [],
  "mep": {
   "valor": 1656.92,
-  "fecha": "2026-11-28",
-  "hora": "2026-11-28 17:40",
+  "fecha": "2026-11-29",
+  "hora": "2026-11-29 01:01",
   "fuente": "Dólar MEP implícito en bonos (AL30 / AL30D)",
   "liquidacion": "24hs",
   "control_gd30": 1651.48

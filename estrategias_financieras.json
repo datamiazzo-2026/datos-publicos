@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-11-28T20:41:20+00:00",
+ "actualizado": "2026-11-29T04:02:05+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-11-27",
@@ -154,6 +154,17 @@
    "fuente": "bonistas.com",
    "tasa": "tna",
    "instrumentos": [
+    {
+     "ticker": "TTD26_CAP",
+     "familia": "BONO-FIJA",
+     "vencimiento": "2026-12-15",
+     "tna": -229.4285,
+     "tir": -92.1629,
+     "duration": 0.5244,
+     "precio": 178.92,
+     "paridad": 1.1197,
+     "descripcion": "Bono Tasa Fija ARS - 28.93% - vto. 12/2026"
+    },
     {
      "ticker": "T15E7",
      "familia": "BONO-FIJA",
@@ -685,22 +696,22 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "valor": 1661.9,
    "hace_un_mes": {
-    "fecha": "2026-10-29",
-    "valor": 1573.1
+    "fecha": "2026-10-30",
+    "valor": 1568.8
    }
   },
   "dolar_ccl": {
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "valor": 1751.3,
    "hace_un_mes": {
-    "fecha": "2026-10-29",
-    "valor": 1665.4
+    "fecha": "2026-10-30",
+    "valor": 1650.3
    }
   },
   "riesgo_pais": {
