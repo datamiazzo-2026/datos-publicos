@@ -1,0 +1,29 @@
+dia,id,producto,sector,unidad,calidad,ar_ars,br_brl,tc_oficial,tc_ccl,brl_usd,ar_usd_ccl,br_usd,brecha_ccl
+2026-11-30,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,76.83,1600.8752,1751.3,5.9488,17.9377,12.9152,0.3889
+2026-11-30,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,6503.16,26.36,1600.8752,1751.3,5.9488,3.7133,4.4311,-0.162
+2026-11-30,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,7183.93,20.2,1600.8752,1751.3,5.9488,4.1021,3.3956,0.208
+2026-11-30,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1600.8752,1751.3,5.9488,4.9106,5.7491,-0.1458
+2026-11-30,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,87700.0,234.9,1600.8752,1751.3,5.9488,50.0771,39.487,0.2682
+2026-11-30,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,18.62,1600.8752,1751.3,5.9488,7.0662,3.13,1.2575
+2026-11-30,oreo,Galletitas Oreo,Almacén,kg,marca,14536.86,54.33,1600.8752,1751.3,5.9488,8.3006,9.1329,-0.0911
+2026-11-30,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,136.44,1600.8752,1751.3,5.9488,32.992,22.9357,0.4385
+2026-11-30,coca_cola,Coca-Cola,Bebidas,litro,marca,2711.11,6.0,1600.8752,1751.3,5.9488,1.5481,1.0086,0.5348
+2026-11-30,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,31.16,1600.8752,1751.3,5.9488,8.677,5.238,0.6565
+2026-11-30,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,12.26,1600.8752,1751.3,5.9488,5.1909,2.0609,1.5188
+2026-11-30,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,37319.99,128.65,1600.8752,1751.3,5.9488,21.3099,21.6262,-0.0146
+2026-11-30,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,5.09,1600.8752,1751.3,5.9488,1.0792,0.8556,0.2613
+2026-11-30,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1600.8752,1751.3,5.9488,4.1874,5.2313,-0.1996
+2026-11-30,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,44.87,1600.8752,1751.3,5.9488,11.3059,7.5427,0.4989
+2026-11-30,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1600.8752,1751.3,5.9488,2.272,1.4961,0.5186
+2026-11-30,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,18.69,1600.8752,1751.3,5.9488,5.1333,3.1418,0.6339
+2026-11-30,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,47.38,1600.8752,1751.3,5.9488,8.5594,7.9646,0.0747
+2026-11-30,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,66.42,1600.8752,1751.3,5.9488,5.2532,11.1653,-0.5295
+2026-11-30,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1600.8752,1751.3,5.9488,7.2962,4.2328,0.7237
+2026-11-30,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,51.36,1600.8752,1751.3,5.9488,6.8822,8.6337,-0.2029
+2026-11-30,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,60.23,1600.8752,1751.3,5.9488,17.1301,10.1247,0.6919
+2026-11-30,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1600.8752,1751.3,5.9488,4.2254,2.2845,0.8496
+2026-11-30,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,3.49,1600.8752,1751.3,5.9488,1.5417,0.5867,1.6279
+2026-11-30,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1600.8752,1751.3,5.9488,1.7473,3.1771,-0.45
+2026-11-30,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1600.8752,1751.3,5.9488,21.0586,14.1995,0.4831
+2026-11-30,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1600.8752,1751.3,5.9488,5.5553,6.2013,-0.1042
+2026-11-30,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,12239.25,32.19,1600.8752,1751.3,5.9488,6.9887,5.4112,0.2915
