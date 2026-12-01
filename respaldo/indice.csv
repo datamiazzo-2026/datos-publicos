@@ -1,8 +1,8 @@
 id,nombre,unidad,frecuencia,fuente,desde,hasta,ultimo_valor,hoja,nota,archivo
-dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-11-30,1695.0,Dolar,,dolar.csv
-dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-11-30,1751.3,Dolar,,dolar.csv
+dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-12-01,1680.0,Dolar,,dolar.csv
+dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-12-01,1752.6,Dolar,,dolar.csv
 dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,2017-01-02,2026-11-30,1608.4695,Dolar,,dolar.csv
-dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),2018-10-29,2026-11-30,1661.9,Dolar,,dolar.csv
+dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),2018-10-29,2026-12-01,1668.4,Dolar,,dolar.csv
 dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",2026-11-25,2026-12-01,1656.65,Dolar,,dolar.csv
 dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,2017-01-02,2026-11-30,1632.57,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,1997-01-01,2026-11-30,79.763162,Dolar,,dolar.csv
@@ -26,7 +26,7 @@ macro_bcra_letras_usd,"LEBAC en dólares, LEDIV y BOPREAL",musd,D,BCRA — Infor
 macro_bcra_repo_saldo,Operaciones de corto plazo del BCRA (REPO),mars,D,BCRA,2025-07-15,2026-11-27,4231621.6981,Reservas y BCRA,,reservas_y_bcra.csv
 macro_reservas,Reservas internacionales,musd,D,BCRA — Principales Variables,2018-12-03,2026-11-26,48733,Reservas y BCRA,,reservas_y_bcra.csv
 prestamos_privados_usd,Préstamos al sector privado en dólares,millones de USD,D,BCRA,2017-01-02,2026-11-26,26710.0,Reservas y BCRA,,reservas_y_bcra.csv
-riesgo_pais,"Riesgo país (EMBI, JP Morgan)",puntos básicos,D,ArgentinaDatos (JP Morgan EMBI),2017-01-03,2026-11-27,960.0,Reservas y BCRA,,reservas_y_bcra.csv
+riesgo_pais,"Riesgo país (EMBI, JP Morgan)",puntos básicos,D,ArgentinaDatos (JP Morgan EMBI),2017-01-03,2026-11-30,985.0,Reservas y BCRA,,reservas_y_bcra.csv
 macro_ipc_interanual,IPC var. interanual,pct,M,INDEC,2017-12-01,2026-10-01,33.13323,Precios y salarios,,precios_y_salarios.csv
 macro_ipc_mensual,IPC var. mensual,pct,M,INDEC,2017-01-01,2026-10-01,2.171792,Precios y salarios,,precios_y_salarios.csv
 macro_ipc_nivel_general,IPC nivel general,indice,M,INDEC,2016-12-01,2026-10-01,12785.9321,Precios y salarios,,precios_y_salarios.csv
@@ -91,7 +91,7 @@ macro_resultado_financiero_pbi,"Resultado financiero, % del PBI",pct,Q,Secretar�
 macro_resultado_primario,Resultado primario,mmars,M,Secretaría de Hacienda (IMIG),2016-01-01,2026-10-01,1931.1563,Fiscal,,fiscal.csv
 macro_resultado_primario_pbi,"Resultado primario, % del PBI",pct,Q,Secretaría de Hacienda (IMIG) e INDEC,2016-10-01,2026-04-01,1.157687,Fiscal,,fiscal.csv
 brent,Petróleo Brent,USD por barril,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-24,91.8,Internacional diario,,internacional_diario.csv
-nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-27,24129.5,Internacional diario,,internacional_diario.csv
+nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-30,24479.21,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),2016-12-01,2026-11-30,7344.73,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-27,123.9881,Internacional diario,,internacional_diario.csv
 ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-27,4.94,Internacional diario,,internacional_diario.csv
@@ -156,7 +156,7 @@ cot_maiz_neto,"Posición neta de fondos (Managed Money) en Maíz, Chicago",contr
 cot_soja_neto,"Posición neta de fondos (Managed Money) en Soja, Chicago",contratos,W,CFTC — Commitments of Traders (disaggregated),2006-06-13,2026-11-24,127690,Fondos CFTC,,fondos_cftc.csv
 cot_trigo_neto,"Posición neta de fondos (Managed Money) en Trigo, Chicago",contratos,W,CFTC — Commitments of Traders (disaggregated),2006-06-13,2026-11-24,-82137,Fondos CFTC,,fondos_cftc.csv
 brl,Reales por dólar,BRL por USD,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-23,5.9847,Otras diario,,otras_diario.csv
-carrefour_ar_br_brecha_ccl,Canasta Carrefour vs Carrefour: brecha Argentina/Brasil en dólares CCL,%,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo); cálculo de la central,2026-11-30,2026-12-01,23.25,Otras diario,,otras_diario.csv
+carrefour_ar_br_brecha_ccl,Canasta Carrefour vs Carrefour: brecha Argentina/Brasil en dólares CCL,%,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo); cálculo de la central,2026-11-30,2026-12-01,23.16,Otras diario,,otras_diario.csv
 carrefour_ar_br_productos,Canasta Carrefour vs Carrefour: productos con precio en los dos países,productos,D,"Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo), sitios de venta online",2026-11-30,2026-12-01,27,Otras diario,,otras_diario.csv
 magyp_djve_registradas,DJVE registradas: total acumulado de todas las campañas (granos y subproductos),toneladas,D,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Estadísticas de las DJVE de granos y subproductos",2026-11-25,2026-11-30,807115649.0,Otras diario,,otras_diario.csv
 merval,S&P Merval (en pesos),puntos,D,Rava Bursátil (cierre diario del índice de BYMA),2021-11-18,2026-11-30,85708.2,Otras diario,,otras_diario.csv

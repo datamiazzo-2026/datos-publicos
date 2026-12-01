@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-01T03:21:16+00:00",
+ "actualizado": "2026-12-01T12:15:56+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-11-30",
@@ -685,10 +685,10 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-11-30",
-   "valor": 1661.9,
+   "fecha": "2026-12-01",
+   "valor": 1668.4,
    "hace_un_mes": {
-    "fecha": "2026-10-31",
+    "fecha": "2026-11-01",
     "valor": 1575.0
    }
   },
@@ -696,10 +696,10 @@
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-11-30",
-   "valor": 1751.3,
+   "fecha": "2026-12-01",
+   "valor": 1752.6,
    "hace_un_mes": {
-    "fecha": "2026-10-31",
+    "fecha": "2026-11-01",
     "valor": 1658.5
    }
   },
@@ -707,11 +707,11 @@
    "nombre": "Riesgo país (EMBI, JP Morgan)",
    "unidad": "puntos básicos",
    "fuente": "ArgentinaDatos (JP Morgan EMBI)",
-   "fecha": "2026-11-27",
-   "valor": 960.0,
+   "fecha": "2026-11-30",
+   "valor": 985.0,
    "hace_un_mes": {
-    "fecha": "2026-10-28",
-    "valor": 763.0
+    "fecha": "2026-10-30",
+    "valor": 787.0
    }
   },
   "macro_rem_ipc_12m": {
