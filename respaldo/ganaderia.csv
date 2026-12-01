@@ -1170,33 +1170,61 @@ fecha,parte,serie,valor
 2026-09,aves,mensual / produccion,202.582515
 2026-10,aves,mensual / produccion,201.899264
 2026-10-30,bovino,cuotas / ciclo / bufalo,2026 - 2027
+2026-11-30,bovino,cuotas / ciclo / bufalo,2026 - 2027
 2026-10-30,bovino,cuotas / ciclo / c481,2026
+2026-11-30,bovino,cuotas / ciclo / c481,2026
 2026-10-30,bovino,cuotas / ciclo / colombia,2026
+2026-11-30,bovino,cuotas / ciclo / colombia,2026
 2026-10-30,bovino,cuotas / ciclo / delgados,2026
+2026-11-30,bovino,cuotas / ciclo / delgados,2026
 2026-10-30,bovino,cuotas / ciclo / eeuu,2026
+2026-11-30,bovino,cuotas / ciclo / eeuu,2026
 2026-10-30,bovino,cuotas / ciclo / hilton_ue,2026 - 2027
+2026-11-30,bovino,cuotas / ciclo / hilton_ue,2026 - 2027
 2026-10-30,bovino,cuotas / ciclo / hilton_uk,2026 - 2027
+2026-11-30,bovino,cuotas / ciclo / hilton_uk,2026 - 2027
 2026-10-30,bovino,cuotas / ejecutado / bufalo,0.881
+2026-11-30,bovino,cuotas / ejecutado / bufalo,0.881
 2026-10-30,bovino,cuotas / ejecutado / c481,7346.031
+2026-11-30,bovino,cuotas / ejecutado / c481,8430.566
 2026-10-30,bovino,cuotas / ejecutado / colombia,1109.873
+2026-11-30,bovino,cuotas / ejecutado / colombia,1208.219
 2026-10-30,bovino,cuotas / ejecutado / delgados,2.372
+2026-11-30,bovino,cuotas / ejecutado / delgados,2.372
 2026-10-30,bovino,cuotas / ejecutado / eeuu,81349.219
+2026-11-30,bovino,cuotas / ejecutado / eeuu,84225.224
 2026-10-30,bovino,cuotas / ejecutado / hilton_ue,13856.548
+2026-11-30,bovino,cuotas / ejecutado / hilton_ue,16698.629
 2026-10-30,bovino,cuotas / ejecutado / hilton_uk,111.0
+2026-11-30,bovino,cuotas / ejecutado / hilton_uk,111.0
 2026-10-30,bovino,cuotas / fob / bufalo,9250.0
+2026-11-30,bovino,cuotas / fob / bufalo,9250.0
 2026-10-30,bovino,cuotas / fob / c481,85948880.0
+2026-11-30,bovino,cuotas / fob / c481,98686098.0
 2026-10-30,bovino,cuotas / fob / colombia,3262718.0
+2026-11-30,bovino,cuotas / fob / colombia,3501242.0
 2026-10-30,bovino,cuotas / fob / delgados,30480.0
+2026-11-30,bovino,cuotas / fob / delgados,30480.0
 2026-10-30,bovino,cuotas / fob / eeuu,692694361.0
+2026-11-30,bovino,cuotas / fob / eeuu,719134064.0
 2026-10-30,bovino,cuotas / fob / hilton_ue,235102849.0
+2026-11-30,bovino,cuotas / fob / hilton_ue,288036870.0
 2026-10-30,bovino,cuotas / fob / hilton_uk,2348591.0
+2026-11-30,bovino,cuotas / fob / hilton_uk,2348591.0
 2026-10-30,bovino,cuotas / otorgado / bufalo,200.0
+2026-11-30,bovino,cuotas / otorgado / bufalo,200.0
 2026-10-30,bovino,cuotas / otorgado / c481,10000.0
+2026-11-30,bovino,cuotas / otorgado / c481,10000.0
 2026-10-30,bovino,cuotas / otorgado / colombia,947.377
+2026-11-30,bovino,cuotas / otorgado / colombia,947.377
 2026-10-30,bovino,cuotas / otorgado / delgados,700.0
+2026-11-30,bovino,cuotas / otorgado / delgados,700.0
 2026-10-30,bovino,cuotas / otorgado / eeuu,100000.0
+2026-11-30,bovino,cuotas / otorgado / eeuu,100000.0
 2026-10-30,bovino,cuotas / otorgado / hilton_ue,29389.0
+2026-11-30,bovino,cuotas / otorgado / hilton_ue,29389.0
 2026-10-30,bovino,cuotas / otorgado / hilton_uk,111.0
+2026-11-30,bovino,cuotas / otorgado / hilton_uk,111.0
 2025-01,bovino,estacional / series / novillo / actual,0.8551
 2025-02,bovino,estacional / series / novillo / actual,0.9592
 2025-03,bovino,estacional / series / novillo / actual,0.9585
@@ -3197,6 +3225,7 @@ fecha,parte,serie,valor
 2026-08,bovino,liniers / novillito,4700.47614
 2026-09,bovino,liniers / novillito,4553.036438
 2026-10,bovino,liniers / novillito,4475.941512
+2026-11,bovino,liniers / novillito,4381.551478
 2016-01,bovino,liniers / novillo,22.399
 2016-02,bovino,liniers / novillo,23.655
 2016-03,bovino,liniers / novillo,24.586
@@ -3327,6 +3356,7 @@ fecha,parte,serie,valor
 2026-08,bovino,liniers / novillo,4303.191494
 2026-09,bovino,liniers / novillo,4184.716449
 2026-10,bovino,liniers / novillo,4126.638105
+2026-11,bovino,liniers / novillo,4095.050438
 2016-01,bovino,liniers / ternero,27.021
 2016-02,bovino,liniers / ternero,27.278
 2016-03,bovino,liniers / ternero,28.406
@@ -3497,6 +3527,7 @@ fecha,parte,serie,valor
 2026-08,bovino,liniers / toro,3156.455299
 2026-09,bovino,liniers / toro,3327.081078
 2026-10,bovino,liniers / toro,3468.124275
+2026-11,bovino,liniers / toro,3264.532138
 2016-01,bovino,liniers / vaca,13.905
 2016-02,bovino,liniers / vaca,15.617
 2016-03,bovino,liniers / vaca,14.744
@@ -3627,6 +3658,7 @@ fecha,parte,serie,valor
 2026-08,bovino,liniers / vaca,3052.353035
 2026-09,bovino,liniers / vaca,3081.42347
 2026-10,bovino,liniers / vaca,3060.181434
+2026-11,bovino,liniers / vaca,2808.057719
 2016-01,bovino,liniers / vaquillona,23.035
 2016-02,bovino,liniers / vaquillona,24.47
 2016-03,bovino,liniers / vaquillona,25.875
@@ -3757,6 +3789,7 @@ fecha,parte,serie,valor
 2026-08,bovino,liniers / vaquillona,4437.42177
 2026-09,bovino,liniers / vaquillona,4301.580119
 2026-10,bovino,liniers / vaquillona,4178.826003
+2026-11,bovino,liniers / vaquillona,4137.071881
 1990-01,bovino,mensual / consumo,215.127969
 1990-02,bovino,mensual / consumo,170.404424
 1990-03,bovino,mensual / consumo,200.01923
@@ -12590,6 +12623,7 @@ fecha,parte,serie,valor
 2026-08,granos,maiz,271244.736842
 2026-09,granos,maiz,293466.2
 2026-10,granos,maiz,285058.157895
+2026-11,granos,maiz,272754.6
 2025-10,granos,maiz_usd,177.657647
 2025-11,granos,maiz_usd,182.431818
 2025-12,granos,maiz_usd,190.02125
@@ -12603,6 +12637,7 @@ fecha,parte,serie,valor
 2026-08,granos,maiz_usd,180.757895
 2026-09,granos,maiz_usd,193.79
 2026-10,granos,maiz_usd,187.086842
+2026-11,granos,maiz_usd,174.686
 2016-04,indec,asado,100.3
 2016-05,indec,asado,100.97
 2016-06,indec,asado,101.39
@@ -13155,6 +13190,7 @@ fecha,parte,serie,valor
 2026-08,mep,mep,1527.0133
 2026-09,mep,mep,1537.1286
 2026-10,mep,mep,1548.6314
+2026-11,mep,mep,1626.7
 2017-01,porcino,mensual / consumo,45991.868
 2017-02,porcino,mensual / consumo,39417.769
 2017-03,porcino,mensual / consumo,51077.551777
@@ -14723,3 +14759,4 @@ fecha,parte,serie,valor
 2026-08,tc,oficial,1499.962935
 2026-09,tc,oficial,1513.886973
 2026-10,tc,oficial,1525.019143
+2026-11,tc,oficial,1566.908241
