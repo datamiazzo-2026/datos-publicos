@@ -106,3 +106,15 @@ fecha,plaza,producto,ars,usd,estimado
 2026-11-30,quequen,maiz,,175.0,no
 2026-11-30,quequen,soja,,330.0,sí
 2026-11-30,quequen,trigo,,210.0,sí
+2026-12-01,bahia_blanca,girasol,,470.0,sí
+2026-12-01,bahia_blanca,maiz,,172.0,sí
+2026-12-01,bahia_blanca,trigo,,210.0,no
+2026-12-01,cordoba,mani_industria,795250.0,,sí
+2026-12-01,cordoba,mani_runner,1076375.0,681.0,no
+2026-12-01,darsena,girasol,,510.0,sí
+2026-12-01,darsena,soja,325000.0,,sí
+2026-12-01,darsena,trigo,305000.0,,sí
+2026-12-01,quequen,girasol,,470.0,no
+2026-12-01,quequen,maiz,,175.0,sí
+2026-12-01,quequen,soja,,330.0,sí
+2026-12-01,quequen,trigo,,210.0,sí

@@ -5123,8 +5123,8 @@
   "fecha_fob": "2026-11-27"
  },
  "mani": {
-  "fecha": "2026-11-30",
-  "disponible_industria_ars": 752750.0,
+  "fecha": "2026-12-01",
+  "disponible_industria_ars": 795250.0,
   "disponible_runner_ars": 1076375.0,
   "disponible_runner_usd": 681.0,
   "usda": {
@@ -5150,6 +5150,10 @@
    {
     "mes": "2026-11",
     "valor": 752750.0
+   },
+   {
+    "mes": "2026-12",
+    "valor": 795250.0
    }
   ],
   "hist_runner_ars": [
@@ -5671,6 +5675,10 @@
    },
    {
     "mes": "2026-11",
+    "valor": 1076375.0
+   },
+   {
+    "mes": "2026-12",
     "valor": 1076375.0
    }
   ],
@@ -6194,10 +6202,14 @@
    {
     "mes": "2026-11",
     "valor": 681.0
+   },
+   {
+    "mes": "2026-12",
+    "valor": 681.0
    }
   ],
   "industria_estimado": true
  },
- "actualizado": "2026-12-01T14:20:50+00:00",
+ "actualizado": "2026-12-01T15:29:19+00:00",
  "fuente": "Central de datos DATA Miazzo (BCR, Cámara Arbitral de Rosario, Bolsa de Cereales de Córdoba, BCRA, USDA)"
 }
