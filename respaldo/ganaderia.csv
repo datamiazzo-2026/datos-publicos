@@ -10427,7 +10427,7 @@ fecha,parte,serie,valor
 2026-07,bovino,movimientos / series / campo / animales,220837
 2026-08,bovino,movimientos / series / campo / animales,172595
 2026-09,bovino,movimientos / series / campo / animales,193213
-2026-10,bovino,movimientos / series / campo / animales,94556
+2026-10,bovino,movimientos / series / campo / animales,173876
 2026-11,bovino,movimientos / series / campo / animales,128960
 2025-01,bovino,movimientos / series / campo / dte,9915
 2025-02,bovino,movimientos / series / campo / dte,11536
@@ -10450,7 +10450,7 @@ fecha,parte,serie,valor
 2026-07,bovino,movimientos / series / campo / dte,11028
 2026-08,bovino,movimientos / series / campo / dte,9464
 2026-09,bovino,movimientos / series / campo / dte,10694
-2026-10,bovino,movimientos / series / campo / dte,5502
+2026-10,bovino,movimientos / series / campo / dte,9982
 2026-11,bovino,movimientos / series / campo / dte,7026
 2025-01,bovino,movimientos / series / feedlot / animales,114428
 2025-02,bovino,movimientos / series / feedlot / animales,145817
@@ -10473,7 +10473,7 @@ fecha,parte,serie,valor
 2026-07,bovino,movimientos / series / feedlot / animales,64561
 2026-08,bovino,movimientos / series / feedlot / animales,51233
 2026-09,bovino,movimientos / series / feedlot / animales,55709
-2026-10,bovino,movimientos / series / feedlot / animales,27056
+2026-10,bovino,movimientos / series / feedlot / animales,45856
 2026-11,bovino,movimientos / series / feedlot / animales,37609
 2025-01,bovino,movimientos / series / feedlot / dte,3755
 2025-02,bovino,movimientos / series / feedlot / dte,4301
@@ -10496,9 +10496,11 @@ fecha,parte,serie,valor
 2026-07,bovino,movimientos / series / feedlot / dte,2147
 2026-08,bovino,movimientos / series / feedlot / dte,1840
 2026-09,bovino,movimientos / series / feedlot / dte,2128
-2026-10,bovino,movimientos / series / feedlot / dte,958
+2026-10,bovino,movimientos / series / feedlot / dte,1765
 2026-11,bovino,movimientos / series / feedlot / dte,1401
+2026-10,bovino,movimientos / series / otros / animales,61960
 2026-11,bovino,movimientos / series / otros / animales,45859
+2026-10,bovino,movimientos / series / otros / dte,2013
 2026-11,bovino,movimientos / series / otros / dte,1791
 2009-09,bovino,rosgan / novillo12,3.64
 2009-10,bovino,rosgan / novillo12,3.68

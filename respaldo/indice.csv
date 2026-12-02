@@ -1,32 +1,40 @@
 id,nombre,unidad,frecuencia,fuente,desde,hasta,ultimo_valor,hoja,nota,archivo
 dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-12-01,1680.0,Dolar,,dolar.csv
 dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-12-01,1752.6,Dolar,,dolar.csv
-dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,2017-01-02,2026-11-30,1608.4695,Dolar,,dolar.csv
+dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,2017-01-02,2026-12-01,1619.2463,Dolar,,dolar.csv
 dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),2018-10-29,2026-12-01,1668.4,Dolar,,dolar.csv
-dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",2026-11-25,2026-12-01,1657.79,Dolar,,dolar.csv
-dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,2017-01-02,2026-11-30,1632.57,Dolar,,dolar.csv
+dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",2026-11-25,2026-12-02,1657.79,Dolar,,dolar.csv
+dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,2017-01-02,2026-12-01,1641.58,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,1997-01-01,2026-11-30,79.763162,Dolar,,dolar.csv
 macro_itcrm,Tipo de cambio real multilateral,indice,D,BCRA — Índice de tipo de cambio real multilateral,2001-01-01,2026-11-30,82.289979,Dolar,,dolar.csv
 usdcny,Yuanes por dólar,CNY por USD,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-23,6.6643,Dolar,,dolar.csv
-macro_tasa_badlar,Tasa BADLAR (bancos privados),tasa,D,BCRA,2018-12-03,2026-11-27,22.0625,Tasas,,tasas.csv
-macro_tasa_badlar_real_ex_post,BADLAR real ex post,tasa,D,"BCRA, INDEC y REM · cálculo propio",2018-12-03,2026-11-27,0.526366,Tasas,,tasas.csv
-macro_tasa_personales,Tasa de préstamos personales,tasa,D,BCRA,2018-12-03,2026-11-27,60.87,Tasas,,tasas.csv
-macro_tasa_plazo_fijo,Tasa de plazo fijo a 30 días,tasa,D,BCRA,2018-12-03,2026-11-27,20.97,Tasas,,tasas.csv
-macro_tasa_plazo_fijo_real_ex_post,Plazo fijo a 30 días real ex post,tasa,D,"BCRA, INDEC y REM · cálculo propio",2018-12-03,2026-11-27,-0.547028,Tasas,,tasas.csv
-macro_tasa_tamar,Tasa TAMAR (bancos privados),tasa,D,BCRA,2024-10-01,2026-11-27,23.3125,Tasas,,tasas.csv
-tasa_adelantos_cc,"Tasa de adelantos en cuenta corriente a empresas (1 a 7 días, $10 M o más)",TNA en %,D,BCRA,2017-01-02,2026-11-27,25.29,Tasas,,tasas.csv
-tasa_badlar_privados,"Tasa BADLAR de bancos privados (depósitos a plazo de $1 M o más, 30 a 35 días)",TNA en %,D,BCRA,2017-01-02,2026-11-27,22.0625,Tasas,,tasas.csv
-tasa_pases_terceros_1d,Tasa de pases entre terceros a 1 día,TNA en %,D,BCRA,2017-01-02,2026-11-27,21.72,Tasas,,tasas.csv
-bcra_compras_divisas,Compras netas de divisas del BCRA (variación de reservas por compra de divisas),millones de USD,D,BCRA,2017-01-02,2026-11-25,0.0,Reservas y BCRA,,reservas_y_bcra.csv
-bcra_depositos_gobierno_usd,Depósitos del gobierno en el BCRA en moneda extranjera,millones de USD,D,BCRA,2024-01-02,2026-11-26,134.9,Reservas y BCRA,,reservas_y_bcra.csv
-depositos_privados_usd,Depósitos del sector privado en dólares,millones de USD,D,BCRA,2017-01-02,2026-11-25,43945.0,Reservas y BCRA,,reservas_y_bcra.csv
-encajes_usd_bcra,Encajes en dólares en el BCRA,millones de USD,D,BCRA,2017-01-02,2026-11-26,17218.8587,Reservas y BCRA,,reservas_y_bcra.csv
+macro_tasa_badlar,Tasa BADLAR (bancos privados),tasa,D,BCRA,2018-12-03,2026-11-30,22.125,Tasas,,tasas.csv
+macro_tasa_badlar_real_ex_post,BADLAR real ex post,tasa,D,"BCRA, INDEC y REM · cálculo propio",2018-12-03,2026-11-30,0.491764,Tasas,,tasas.csv
+macro_tasa_personales,Tasa de préstamos personales,tasa,D,BCRA,2018-12-03,2026-11-30,64.81,Tasas,,tasas.csv
+macro_tasa_plazo_fijo,Tasa de plazo fijo a 30 días,tasa,D,BCRA,2018-12-03,2026-11-30,21.44,Tasas,,tasas.csv
+macro_tasa_plazo_fijo_real_ex_post,Plazo fijo a 30 días real ex post,tasa,D,"BCRA, INDEC y REM · cálculo propio",2018-12-03,2026-11-30,-0.182227,Tasas,,tasas.csv
+macro_tasa_tamar,Tasa TAMAR (bancos privados),tasa,D,BCRA,2024-10-01,2026-11-30,23.875,Tasas,,tasas.csv
+tasa_adelantos_cc,"Tasa de adelantos en cuenta corriente a empresas (1 a 7 días, $10 M o más)",TNA en %,D,BCRA,2017-01-02,2026-11-30,26.9,Tasas,,tasas.csv
+tasa_badlar_privados,"Tasa BADLAR de bancos privados (depósitos a plazo de $1 M o más, 30 a 35 días)",TNA en %,D,BCRA,2017-01-02,2026-11-30,22.125,Tasas,,tasas.csv
+tasa_pases_terceros_1d,Tasa de pases entre terceros a 1 día,TNA en %,D,BCRA,2017-01-02,2026-11-30,23.76,Tasas,,tasas.csv
+bcra_compras_divisas,Compras netas de divisas del BCRA (variación de reservas por compra de divisas),millones de USD,D,BCRA,2017-01-02,2026-11-26,0.0,Reservas y BCRA,,reservas_y_bcra.csv
+bcra_depositos_gobierno_usd,Depósitos del gobierno en el BCRA en moneda extranjera,millones de USD,D,BCRA,2024-01-02,2026-11-27,112.5,Reservas y BCRA,,reservas_y_bcra.csv
+depositos_privados_usd,Depósitos del sector privado en dólares,millones de USD,D,BCRA,2017-01-02,2026-11-26,43988.0,Reservas y BCRA,,reservas_y_bcra.csv
+encajes_usd_bcra,Encajes en dólares en el BCRA,millones de USD,D,BCRA,2017-01-02,2026-11-27,17321.5362,Reservas y BCRA,,reservas_y_bcra.csv
 macro_bcra_bal_encajes_usd,Balance del BCRA: encajes en dólares,mars,W,BCRA — Estado resumido de activos y pasivos,2017-01-07,2026-11-23,27339911.152,Reservas y BCRA,,reservas_y_bcra.csv
-macro_bcra_letras_usd,"LEBAC en dólares, LEDIV y BOPREAL",musd,D,BCRA — Informe monetario diario,2003-01-02,2026-11-27,4889.69,Reservas y BCRA,,reservas_y_bcra.csv
-macro_bcra_repo_saldo,Operaciones de corto plazo del BCRA (REPO),mars,D,BCRA,2025-07-15,2026-11-27,4231621.6981,Reservas y BCRA,,reservas_y_bcra.csv
-macro_reservas,Reservas internacionales,musd,D,BCRA — Principales Variables,2018-12-03,2026-11-26,48733,Reservas y BCRA,,reservas_y_bcra.csv
-prestamos_privados_usd,Préstamos al sector privado en dólares,millones de USD,D,BCRA,2017-01-02,2026-11-26,26710.0,Reservas y BCRA,,reservas_y_bcra.csv
+macro_bcra_letras_usd,"LEBAC en dólares, LEDIV y BOPREAL",musd,D,BCRA — Informe monetario diario,2003-01-02,2026-11-30,4889.69,Reservas y BCRA,,reservas_y_bcra.csv
+macro_bcra_repo_saldo,Operaciones de corto plazo del BCRA (REPO),mars,D,BCRA,2025-07-15,2026-11-30,1088732.1093,Reservas y BCRA,,reservas_y_bcra.csv
+macro_reservas,Reservas internacionales,musd,D,BCRA — Principales Variables,2018-12-03,2026-11-27,48706,Reservas y BCRA,,reservas_y_bcra.csv
+prestamos_privados_usd,Préstamos al sector privado en dólares,millones de USD,D,BCRA,2017-01-02,2026-11-27,26697.0,Reservas y BCRA,,reservas_y_bcra.csv
 riesgo_pais,"Riesgo país (EMBI, JP Morgan)",puntos básicos,D,ArgentinaDatos (JP Morgan EMBI),2017-01-03,2026-11-30,985.0,Reservas y BCRA,,reservas_y_bcra.csv
+indec_ipc_alimentos,IPC Alimentos y bebidas no alcohólicas (índice),índice dic-2016 = 100,M,"INDEC — IPC, divisiones de la canasta (total nacional)",2016-12-01,2026-10-01,13647.8315,Precios y salarios,,precios_y_salarios.csv
+indec_ipc_alimentos_interanual,"IPC Alimentos y bebidas no alcohólicas, var. interanual",pct,M,"INDEC — IPC, divisiones de la canasta (total nacional)",2017-12-01,2026-10-01,34.6383,Precios y salarios,,precios_y_salarios.csv
+indec_ipc_alimentos_mensual,"IPC Alimentos y bebidas no alcohólicas, var. mensual",pct,M,"INDEC — IPC, divisiones de la canasta (total nacional)",2017-01-01,2026-10-01,1.9698,Precios y salarios,,precios_y_salarios.csv
+indec_salarios_no_registrado,Índice de salarios · sector privado no registrado,índice oct-2016 = 100,M,INDEC — Índice de salarios,2016-10-01,2026-09-01,11910.13,Precios y salarios,,precios_y_salarios.csv
+indec_salarios_privado_registrado,Índice de salarios · sector privado registrado,índice oct-2016 = 100,M,INDEC — Índice de salarios,2015-10-01,2026-09-01,10357.14,Precios y salarios,,precios_y_salarios.csv
+indec_salarios_publico,Índice de salarios · sector público,índice oct-2016 = 100,M,INDEC — Índice de salarios,2015-10-01,2026-09-01,8457.14,Precios y salarios,,precios_y_salarios.csv
+indec_salarios_registrado,Índice de salarios · total registrado,índice oct-2016 = 100,M,INDEC — Índice de salarios,2015-10-01,2026-09-01,9647.4,Precios y salarios,,precios_y_salarios.csv
+indec_salarios_total,Índice de salarios · total,índice oct-2016 = 100,M,INDEC — Índice de salarios,2016-10-01,2026-09-01,10098.36,Precios y salarios,,precios_y_salarios.csv
 macro_ipc_interanual,IPC var. interanual,pct,M,INDEC,2017-12-01,2026-10-01,33.13323,Precios y salarios,,precios_y_salarios.csv
 macro_ipc_mensual,IPC var. mensual,pct,M,INDEC,2017-01-01,2026-10-01,2.171792,Precios y salarios,,precios_y_salarios.csv
 macro_ipc_nivel_general,IPC nivel general,indice,M,INDEC,2016-12-01,2026-10-01,12785.9321,Precios y salarios,,precios_y_salarios.csv
@@ -44,6 +52,65 @@ macro_ripte_real_interanual,RIPTE reales var. interanual,pct,M,Secretaría de Se
 macro_salarios_privados_real,Salarios privados registrados reales,indice,M,INDEC — Índice de salarios · deflactado por IPC,2016-12-01,2026-09-01,82.763427,Precios y salarios,,precios_y_salarios.csv
 macro_salarios_privados_real_interanual,Salarios privados registrados reales var. interanual,pct,M,INDEC — Índice de salarios · deflactado por IPC,2017-12-01,2026-09-01,-1.650062,Precios y salarios,,precios_y_salarios.csv
 macro_salarios_publicos_real,Salarios públicos registrados reales,indice,M,INDEC — Índice de salarios · deflactado por IPC,2016-12-01,2026-09-01,67.580614,Precios y salarios,,precios_y_salarios.csv
+indec_precio_aceite_de_girasol,Precio promedio GBA · Aceite de girasol,"ARS por Bot. 1,5 litros",M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,7093.33,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_agua_sin_gas,Precio promedio GBA · Agua sin gas,"ARS por 1,5 litros",M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1789.64,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_algodon,Precio promedio GBA · Algodón,ARS por 100 g,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,1838.22,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_arroz_blanco_simple,Precio promedio GBA · Arroz blanco simple,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1996.62,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_arvejas_secas_remojadas,Precio promedio GBA · Arvejas secas remojadas,ARS por Lata 220 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,999.02,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_asado,Precio promedio GBA · Asado,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,16957.55,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_azucar,Precio promedio GBA · Azúcar,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1608.23,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_banana,Precio promedio GBA · Banana,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2966.61,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_batata,Precio promedio GBA · Batata,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3072.6,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_cafe_molido,Precio promedio GBA · Café molido,ARS por 500 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,14713.72,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_carne_picada_comun,Precio promedio GBA · Carne picada común,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,10778.88,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_cebolla,Precio promedio GBA · Cebolla,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3375.94,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_cerveza_en_botella,Precio promedio GBA · Cerveza en botella,ARS por Litro,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4455.68,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_champu,Precio promedio GBA · Champú,ARS por 400 cc,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,7813.16,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_cuadril,Precio promedio GBA · Cuadril,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,21298.27,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_desodorante,Precio promedio GBA · Desodorante,ARS por 150 cc,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,4660.84,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_detergente_liquido,Precio promedio GBA · Detergente líquido,ARS por 750 cc,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,2211.54,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_dulce_de_leche,Precio promedio GBA · Dulce de leche,ARS por 400 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3966.76,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_fideos_secos_tipo_guisero,Precio promedio GBA · Fideos secos tipo guisero,ARS por 500 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1791.8,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_filet_de_merluza_fresco,Precio promedio GBA · Filet de merluza fresco,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,14838.06,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_galletitas_de_agua_envasadas,Precio promedio GBA · Galletitas de agua envasadas,ARS por 250 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1692.59,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_galletitas_dulces_envasadas_sin_relleno,Precio promedio GBA · Galletitas dulces envasadas sin relleno,ARS por 150 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1601.04,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_gaseosa_base_cola,Precio promedio GBA · Gaseosa base cola,"ARS por 1,5 litros",M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3841.05,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_hamburguesas_congeladas,Precio promedio GBA · Hamburguesas congeladas,ARS por Env. 4 u,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,8524.07,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_harina_de_trigo_comun_000,Precio promedio GBA · Harina de trigo común 000,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1127.84,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_huevos_de_gallina,Precio promedio GBA · Huevos de gallina,ARS por Docena,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4121.92,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_jabon_de_tocador,Precio promedio GBA · Jabón de tocador,ARS por 125 g,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,1553.53,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_jabon_en_pan,Precio promedio GBA · Jabón en pan,ARS por 200 g,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,1614.73,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_jabon_en_polvo_para_ropa,Precio promedio GBA · Jabón en polvo para ropa,ARS por 800 g,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,3562.23,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_jamon_cocido,Precio promedio GBA · Jamón cocido,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,21699.32,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_lavandina,Precio promedio GBA · Lavandina,ARS por 1.000 cc,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,1419.93,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_leche_en_polvo_entera,Precio promedio GBA · Leche en polvo entera,ARS por 800 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,14355.17,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_leche_fresca_entera_en_sachet,Precio promedio GBA · Leche fresca entera en sachet,ARS por Litro,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2078.53,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_lechuga,Precio promedio GBA · Lechuga,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3499.96,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_limon,Precio promedio GBA · Limón,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1826.57,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_manteca,Precio promedio GBA · Manteca,ARS por 200 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4675.02,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_manzana_deliciosa,Precio promedio GBA · Manzana deliciosa,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4129.11,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_nalga,Precio promedio GBA · Nalga,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,21831.87,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_naranja,Precio promedio GBA · Naranja,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1164.05,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_paleta,Precio promedio GBA · Paleta,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,17156.95,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_pan_de_mesa,Precio promedio GBA · Pan de mesa,ARS por 390 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3444.82,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_pan_frances_tipo_flauta,Precio promedio GBA · Pan francés tipo flauta,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,5057.65,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_panales_descartables,Precio promedio GBA · Pañales descartables,ARS por 10 u,M,"INDEC — IPC, precios promedio (GBA)",2016-07-01,2026-10-01,4935.07,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_papa,Precio promedio GBA · Papa,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2737.14,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_pollo_entero,Precio promedio GBA · Pollo entero,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4734.15,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_polvo_para_flan,Precio promedio GBA · Polvo para flan,ARS por 8 porciones,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1365.03,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_queso_cremoso,Precio promedio GBA · Queso cremoso,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,14612.29,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_queso_pategras,Precio promedio GBA · Queso pategrás,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,29367.34,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_queso_sardo,Precio promedio GBA · Queso sardo,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,28654.38,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_sal_fina,Precio promedio GBA · Sal fina,ARS por 500 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1585.62,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_salame,Precio promedio GBA · Salame,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,27441.2,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_salchicha_tipo_viena,Precio promedio GBA · Salchicha tipo viena,ARS por Env. 6 u,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2963.7,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_salchichon,Precio promedio GBA · Salchichón,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,11711.81,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_tomate_entero_en_conserva,Precio promedio GBA · Tomate entero en conserva,ARS por Lata 230 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,1541.48,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_tomate_redondo,Precio promedio GBA · Tomate redondo,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,3594.7,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_vino_comun,Precio promedio GBA · Vino común,ARS por Litro,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2361.62,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_yerba_mate,Precio promedio GBA · Yerba mate,ARS por 500 g,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2719.88,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_yogur_firme,Precio promedio GBA · Yogur firme,ARS por 195 cc,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,2621.92,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
+indec_precio_zapallo_anco,Precio promedio GBA · Zapallo anco,ARS por kg,M,"INDEC — IPC, precios promedio (GBA)",2016-04-01,2026-10-01,4454.89,Precios de alimentos GBA,,precios_de_alimentos_gba.csv
 icc_capital,Índice de Confianza del Consumidor - Capital,índice (0 a 100),M,Universidad Torcuato Di Tella (Centro de Investigación en Finanzas),1998-07-01,2026-11-01,43.4119,Actividad y empleo,,actividad_y_empleo.csv
 icc_gba,Índice de Confianza del Consumidor - GBA,índice (0 a 100),M,Universidad Torcuato Di Tella (Centro de Investigación en Finanzas),2001-03-01,2026-11-01,36.5117,Actividad y empleo,,actividad_y_empleo.csv
 icc_interior,Índice de Confianza del Consumidor - Interior,índice (0 a 100),M,Universidad Torcuato Di Tella (Centro de Investigación en Finanzas),2001-03-01,2026-11-01,47.5184,Actividad y empleo,,actividad_y_empleo.csv
@@ -94,7 +161,7 @@ brent,Petróleo Brent,USD por barril,D,FRED (Reserva Federal de St. Louis),2015-
 nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-30,24479.21,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),2016-12-01,2026-11-30,7344.73,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-27,123.9881,Internacional diario,,internacional_diario.csv
-ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-27,4.94,Internacional diario,,internacional_diario.csv
+ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-30,4.93,Internacional diario,,internacional_diario.csv
 copper,Cobre (FMI),USD por tonelada,M,FRED (Reserva Federal de St. Louis),2015-01-01,2026-10-01,14507.9736363636,Internacional mensual,,internacional_mensual.csv
 soybean,Soja (FMI),USD por tonelada,M,FRED (Reserva Federal de St. Louis),2015-01-01,2026-10-01,458.8316234249,Internacional mensual,,internacional_mensual.csv
 pizarra_bahia_blanca_girasol_usd,Pizarra Bahía Blanca - girasol,USD por tonelada,D,Cámara Arbitral de Bahía Blanca (vía Bolsa de Cereales de Córdoba),2026-11-18,2026-11-19,470.0,Granos pizarra,,granos_pizarra.csv
@@ -128,25 +195,25 @@ usda_mani_runner,Maní Runner - precio nacional de referencia USDA,USD por tonel
 usda_mani_spanish,Maní Spanish - precio nacional de referencia USDA,USD por tonelada corta,W,USDA Farm Service Agency (Weekly National Posted Prices for Peanuts),2024-06-06,2026-12-01,457.99,Granos FOB y FAS,,granos_fob_y_fas.csv
 usda_mani_valencia,Maní Valencia - precio nacional de referencia USDA,USD por tonelada corta,W,USDA Farm Service Agency (Weekly National Posted Prices for Peanuts),2024-06-06,2026-12-01,478.24,Granos FOB y FAS,,granos_fob_y_fas.csv
 usda_mani_virginia,Maní Virginia - precio nacional de referencia USDA,USD por tonelada corta,W,USDA Farm Service Agency (Weekly National Posted Prices for Peanuts),2024-06-06,2026-12-01,478.24,Granos FOB y FAS,,granos_fob_y_fas.csv
-futuros_maiz_a3,Maíz dic-26 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2026-01-05,2026-11-30,177.5,Granos futuros ref,,granos_futuros_ref.csv
-futuros_maiz_cbot,Maíz dic-26 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-01,2026-11-30,173.42,Granos futuros ref,,granos_futuros_ref.csv
-futuros_soja_a3,Soja may-27 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2026-01-21,2026-11-30,344.0,Granos futuros ref,,granos_futuros_ref.csv
-futuros_soja_cbot,Soja may-27 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-28,2026-11-30,465.64,Granos futuros ref,,granos_futuros_ref.csv
-futuros_trigo_a3,Trigo dic-26 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2025-12-04,2026-11-30,194.9,Granos futuros ref,,granos_futuros_ref.csv
-futuros_trigo_cbot,Trigo dic-26 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-03,2026-11-30,205.95,Granos futuros ref,,granos_futuros_ref.csv
-hacienda_mag_cabezas,Mercado Agroganadero: cabezas ingresadas en el día,cabezas,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-30,36.0,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_mej,"Mercado Agroganadero: mej, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,3977.07,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_mej_kg,"Mercado Agroganadero: mej, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,56935,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillitos,"Mercado Agroganadero: novillitos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,4296.54,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillitos_kg,"Mercado Agroganadero: novillitos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,447445,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillos,"Mercado Agroganadero: novillos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,4061.5,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillos_kg,"Mercado Agroganadero: novillos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,357060,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_toros,"Mercado Agroganadero: toros, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-30,3300.0,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_toros_kg,"Mercado Agroganadero: toros, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-30,850,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_vacas,"Mercado Agroganadero: vacas, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-30,2904.74,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_vacas_kg,"Mercado Agroganadero: vacas, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-30,15935,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_vaquillonas,"Mercado Agroganadero: vaquillonas, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,3926.24,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_vaquillonas_kg,"Mercado Agroganadero: vaquillonas, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-11-27,609240,Hacienda diario,,hacienda_diario.csv
+futuros_maiz_a3,Maíz dic-26 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2026-01-05,2026-12-01,178.0,Granos futuros ref,,granos_futuros_ref.csv
+futuros_maiz_cbot,Maíz dic-26 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-01,2026-12-01,175.58,Granos futuros ref,,granos_futuros_ref.csv
+futuros_soja_a3,Soja may-27 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2026-01-21,2026-12-01,346.0,Granos futuros ref,,granos_futuros_ref.csv
+futuros_soja_cbot,Soja may-27 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-28,2026-12-01,468.31,Granos futuros ref,,granos_futuros_ref.csv
+futuros_trigo_a3,Trigo dic-26 A3,USD/t,D,A3 Mercados (ajuste diario de A3 Info; historia previa sembrada con Agrofy),2025-12-04,2026-12-01,194.5,Granos futuros ref,,granos_futuros_ref.csv
+futuros_trigo_cbot,Trigo dic-26 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosario (cierres de CBOT en USD/t; historia previa sembrada con Agrofy) y CME,2025-01-03,2026-12-01,207.42,Granos futuros ref,,granos_futuros_ref.csv
+hacienda_mag_cabezas,Mercado Agroganadero: cabezas ingresadas en el día,cabezas,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,10458.0,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_mej,"Mercado Agroganadero: mej, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3811.28,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_mej_kg,"Mercado Agroganadero: mej, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,97195,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillitos,"Mercado Agroganadero: novillitos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,4322.76,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillitos_kg,"Mercado Agroganadero: novillitos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,869905,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillos,"Mercado Agroganadero: novillos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3938.48,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillos_kg,"Mercado Agroganadero: novillos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,785050,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_toros,"Mercado Agroganadero: toros, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3176.33,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_toros_kg,"Mercado Agroganadero: toros, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,209955,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_vacas,"Mercado Agroganadero: vacas, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,2725.81,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_vacas_kg,"Mercado Agroganadero: vacas, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,1495210,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_vaquillonas,"Mercado Agroganadero: vaquillonas, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3931.8,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_vaquillonas_kg,"Mercado Agroganadero: vaquillonas, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,1063180,Hacienda diario,,hacienda_diario.csv
 hacienda_rosgan_novillos_1a2,"Rosgan: novillos_1a2, precio del remate",ARS por kg,M,Rosgan (remates televisados),2009-09-10,2026-11-01,4791.57,Hacienda mensual,,hacienda_mensual.csv
 hacienda_rosgan_pirc,Rosgan: índice PIRC (cría),ARS por cabeza,M,Rosgan (remates televisados),2009-09-10,2026-11-01,2193113.31,Hacienda mensual,,hacienda_mensual.csv
 hacienda_rosgan_piri,Rosgan: índice PIRI (invernada),índice,M,Rosgan (remates televisados),2009-09-10,2026-11-01,5259.76,Hacienda mensual,,hacienda_mensual.csv
@@ -157,11 +224,11 @@ cot_maiz_neto,"Posición neta de fondos (Managed Money) en Maíz, Chicago",contr
 cot_soja_neto,"Posición neta de fondos (Managed Money) en Soja, Chicago",contratos,W,CFTC — Commitments of Traders (disaggregated),2006-06-13,2026-11-24,127690,Fondos CFTC,,fondos_cftc.csv
 cot_trigo_neto,"Posición neta de fondos (Managed Money) en Trigo, Chicago",contratos,W,CFTC — Commitments of Traders (disaggregated),2006-06-13,2026-11-24,-82137,Fondos CFTC,,fondos_cftc.csv
 brl,Reales por dólar,BRL por USD,D,FRED (Reserva Federal de St. Louis),2015-01-02,2026-11-23,5.9847,Otras diario,,otras_diario.csv
-carrefour_ar_br_brecha_ccl,Canasta Carrefour vs Carrefour: brecha Argentina/Brasil en dólares CCL,%,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo); cálculo de la central,2026-11-30,2026-12-01,23.16,Otras diario,,otras_diario.csv
-carrefour_ar_br_productos,Canasta Carrefour vs Carrefour: productos con precio en los dos países,productos,D,"Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo), sitios de venta online",2026-11-30,2026-12-01,27,Otras diario,,otras_diario.csv
+carrefour_ar_br_brecha_ccl,Canasta Carrefour vs Carrefour: brecha Argentina/Brasil en dólares CCL,%,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo); cálculo de la central,2026-11-30,2026-12-02,13.52,Otras diario,,otras_diario.csv
+carrefour_ar_br_productos,Canasta Carrefour vs Carrefour: productos con precio en los dos países,productos,D,"Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo), sitios de venta online",2026-11-30,2026-12-02,26,Otras diario,,otras_diario.csv
 magyp_djve_registradas,DJVE registradas: total acumulado de todas las campañas (granos y subproductos),toneladas,D,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Estadísticas de las DJVE de granos y subproductos",2026-11-25,2026-11-30,807115649.0,Otras diario,,otras_diario.csv
-merval,S&P Merval (en pesos),puntos,D,Rava Bursátil (cierre diario del índice de BYMA),2021-11-18,2026-12-01,84290.4,Otras diario,,otras_diario.csv
-merval_usd,S&P Merval en dólares (Merval / dólar CCL),puntos en USD,D,Cálculo de la central: Merval (Rava) / dólar CCL (ArgentinaDatos),2021-11-18,2026-12-01,48.0945,Otras diario,,otras_diario.csv
+merval,S&P Merval (en pesos),puntos,D,Rava Bursátil (cierre diario del índice de BYMA),2021-11-18,2026-12-01,83894.1,Otras diario,,otras_diario.csv
+merval_usd,S&P Merval en dólares (Merval / dólar CCL),puntos en USD,D,Cálculo de la central: Merval (Rava) / dólar CCL (ArgentinaDatos),2021-11-18,2026-12-01,47.8684,Otras diario,,otras_diario.csv
 canasta_ar_br_brecha_ccl,"Canasta espejo Argentina vs Brasil, brecha en dólares CCL",% (AR/BR - 1),M,"Central DATA Miazzo con INDEC (GBA), DIEESE (São Paulo), BCRA, ArgentinaDatos y FRED",2016-04-01,2026-10-01,7.69,Otras mensual,,otras_mensual.csv
 cf_deuda_neto,"Préstamos financieros, títulos de deuda y líneas de crédito (neto) · balance cambiario",millones de USD,M,BCRA — Anexo estadístico del mercado de cambios y balance cambiario,2003-01-01,2026-10-01,1866.0508,Otras mensual,,otras_mensual.csv
 cf_fmi_neto,Operaciones con el FMI (neto) · balance cambiario,millones de USD,M,BCRA — Anexo estadístico del mercado de cambios y balance cambiario,2003-01-01,2026-10-01,0.0,Otras mensual,,otras_mensual.csv
@@ -186,11 +253,11 @@ emae_act_pesca,EMAE · Pesca,índice 2004 = 100,M,"INDEC — Estimador mensual d
 emae_act_salud,EMAE · Servicios sociales y de salud,índice 2004 = 100,M,"INDEC — Estimador mensual de actividad económica, por actividad",2004-01-01,2026-09-01,183.6482,Otras mensual,,otras_mensual.csv
 emae_act_transporte,EMAE · Transporte y comunicaciones,índice 2004 = 100,M,"INDEC — Estimador mensual de actividad económica, por actividad",2004-01-01,2026-09-01,184.6,Otras mensual,,otras_mensual.csv
 macro_base_monetaria_prom,"Base monetaria, promedio mensual",mars,M,BCRA,2019-01-01,2026-10-01,46641100.677419,Otras mensual,,otras_mensual.csv
-macro_depositos_privados_pesos_m,Depósitos en pesos del sector privado (promedio mensual),mars,M,BCRA,2018-12-01,2026-10-01,125356346.238095,Otras mensual,,otras_mensual.csv
-macro_m2_privado_prom,"M2 privado, promedio mensual",mars,M,BCRA,2019-01-01,2026-10-01,78575505.096774,Otras mensual,,otras_mensual.csv
+macro_depositos_privados_pesos_m,Depósitos en pesos del sector privado (promedio mensual),mars,M,BCRA,2018-12-01,2026-10-01,125356035.47619,Otras mensual,,otras_mensual.csv
+macro_m2_privado_prom,"M2 privado, promedio mensual",mars,M,BCRA,2019-01-01,2026-10-01,78577360.064516,Otras mensual,,otras_mensual.csv
 macro_pbi_nominal_12m,PBI de los últimos doce meses,mars,M,INDEC — Cuentas nacionales,2004-12-01,2026-11-01,1117382418.44711,Otras mensual,,otras_mensual.csv
-macro_prestamos_privados_pesos_m,Préstamos al sector privado en pesos (promedio mensual),mars,M,BCRA,2016-12-01,2026-10-01,108216891.428571,Otras mensual,,otras_mensual.csv
-macro_prestamos_privados_usd_m,Préstamos en dólares (promedio mensual),musd,M,BCRA,2016-12-01,2026-10-01,26083.285714,Otras mensual,,otras_mensual.csv
+macro_prestamos_privados_pesos_m,Préstamos al sector privado en pesos (promedio mensual),mars,M,BCRA,2016-12-01,2026-10-01,108248986.190476,Otras mensual,,otras_mensual.csv
+macro_prestamos_privados_usd_m,Préstamos en dólares (promedio mensual),musd,M,BCRA,2016-12-01,2026-10-01,26081.952381,Otras mensual,,otras_mensual.csv
 magyp_embarques_granos,Embarques de granos por puerto (total mensual),toneladas,M,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Transporte y embarque de granos",2018-01-01,2026-10-01,5892519.0,Otras mensual,,otras_mensual.csv
 ph_ahorro_activos_externos,Personas humanas: ahorro en dólares en activos externos (cuentas en el exterior y billetes),millones de USD,M,"BCRA — Evolución del Mercado de Cambios y Balance Cambiario, Cuadro II.3.1.2 (usos y destinos)",2025-01-01,2026-10-01,1100,Otras mensual,,otras_mensual.csv
 ph_ahorro_depositos_locales,Personas humanas: ahorro en dólares que queda en depósitos locales,millones de USD,M,"BCRA — Evolución del Mercado de Cambios y Balance Cambiario, Cuadro II.3.1.2 (usos y destinos)",2025-01-01,2026-10-01,500,Otras mensual,,otras_mensual.csv
@@ -200,15 +267,15 @@ ph_gastos_turismo,Personas humanas: compras de dólares usadas en gastos de turi
 precios_dieese_sp,"Precios DIEESE, Cesta Básica de Alimentos, preço médio (São Paulo)",productos con dato,M,"DIEESE, Cesta Básica de Alimentos, preço médio (São Paulo)",2016-01-01,2026-10-01,13,Otras mensual,,otras_mensual.csv
 precios_iea_sp,"Precios IEA-SP, preços médios mensais no varejo (município de São Paulo)",productos con dato,M,"IEA-SP, preços médios mensais no varejo (município de São Paulo)",2025-01-01,2026-09-01,34,Otras mensual,,otras_mensual.csv
 precios_indec_gba,"Precios INDEC, precios promedio de productos seleccionados (GBA)",productos con dato,M,"INDEC, precios promedio de productos seleccionados (GBA)",2016-04-01,2026-10-01,59,Otras mensual,,otras_mensual.csv
-bonos_cer,Bonos en pesos que ajustan por CER,TIR real (sobre CER) en %,D,bonistas.com,2026-11-16,2026-12-01,9.3348,Bonos CER,una columna por instrumento (tir),bonos_cer.csv
-bonos_cer_largos,"Bonos CER largos en pesos (Discount, Par y Cuasipar)",TIR real (sobre CER) en %,D,bonistas.com,2026-11-19,2026-12-01,12.2065,bonos_cer_largos,una columna por instrumento (tir),bonos_cer_largos.csv
-bonos_dollar_linked,Bonos dollar linked,TIR en %,D,bonistas.com,2026-11-16,2026-12-01,0.4221,Bonos dollar linked,una columna por instrumento (tir),bonos_dollar_linked.csv
-bonos_soberanos,Bonos soberanos ley argentina y BOPREAL (en dólares),TIR en dólares en %,D,bonistas.com,2026-11-16,2026-12-01,15.5699,Bonos soberanos USD,una columna por instrumento (tir),bonos_soberanos_usd.csv
-bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,2026-11-16,2026-12-01,27.0636,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
-dolar_futuro_curva,Curva de dólar futuro (A3),pesos por dólar (precio de ajuste),D,A3 Mercados (Matba-Rofex),2026-11-16,2026-11-30,1608.4695,Dolar futuro,una columna por instrumento (ajuste),dolar_futuro.csv
-tasas_financiamiento,Tasas de financiamiento (carga manual por informe),TNA en %,M,DATA Miazzo (carga manual),2026-09-14,2026-10-12,28.75,Tasas financiamiento,una columna por instrumento (tna),tasas_financiamiento.csv
-futuros_a3_hist,Futuros A3 por contrato,USD/t,D,A3 Mercados (ajustes),2023-11-01,2026-11-30,,Futuros A3 por contrato,"106 contratos, una columna por contrato",futuros_a3_por_contrato.csv
-futuros_cbot_hist,Futuros Chicago por contrato,USD/t,D,BCR (cierres CBOT en USD/t),2023-11-01,2026-11-30,,Futuros Chicago por contrato,"170 contratos, una columna por contrato",futuros_chicago_por_contrato.csv
+bonos_cer,Bonos en pesos que ajustan por CER,TIR real (sobre CER) en %,D,bonistas.com,2026-11-16,2026-12-02,9.4364,Bonos CER,una columna por instrumento (tir),bonos_cer.csv
+bonos_cer_largos,"Bonos CER largos en pesos (Discount, Par y Cuasipar)",TIR real (sobre CER) en %,D,bonistas.com,2026-11-19,2026-12-02,12.2256,bonos_cer_largos,una columna por instrumento (tir),bonos_cer_largos.csv
+bonos_dollar_linked,Bonos dollar linked,TIR en %,D,bonistas.com,2026-11-16,2026-12-02,1.3718,Bonos dollar linked,una columna por instrumento (tir),bonos_dollar_linked.csv
+bonos_soberanos,Bonos soberanos ley argentina y BOPREAL (en dólares),TIR en dólares en %,D,bonistas.com,2026-11-16,2026-12-02,15.5931,Bonos soberanos USD,una columna por instrumento (tir),bonos_soberanos_usd.csv
+bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,2026-11-16,2026-12-02,27.5259,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
+dolar_futuro_curva,Curva de dólar futuro (A3),pesos por dólar (precio de ajuste),D,A3 Mercados (Matba-Rofex),2026-11-16,2026-12-01,1642.5,Dolar futuro,una columna por instrumento (ajuste),dolar_futuro.csv
+tasas_financiamiento,Tasas de financiamiento (carga manual por informe),TNA en %,M,DATA Miazzo (carga manual),2026-09-14,2026-11-16,26.950000000000003,Tasas financiamiento,una columna por instrumento (tna),tasas_financiamiento.csv
+futuros_a3_hist,Futuros A3 por contrato,USD/t,D,A3 Mercados (ajustes),2023-11-01,2026-12-01,,Futuros A3 por contrato,"106 contratos, una columna por contrato",futuros_a3_por_contrato.csv
+futuros_cbot_hist,Futuros Chicago por contrato,USD/t,D,BCR (cierres CBOT en USD/t),2023-11-01,2026-12-01,,Futuros Chicago por contrato,"170 contratos, una columna por contrato",futuros_chicago_por_contrato.csv
 comercializacion_compras_magyp,Comercializacion compras MAGyP,miles de toneladas,W,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Compras y DJVE de granos",2018-01-03,2026-11-25,,Comercializacion compras MAGyP,"Informe semanal Compras y DJVE: una fila por informe, cultivo, campaña y sector (19919 filas)",comercializacion_compras_magyp.csv
 comercializacion_djve_por_campana,Comercializacion DJVE por campana,toneladas,M,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Estadísticas de las DJVE de granos y subproductos",2018-04,2027-07,,Comercializacion DJVE por campana,"DJVE registradas por mes de embarque, campaña comercial y producto (fila 'total' por campaña) (1514 filas)",comercializacion_djve_por_campana.csv
 comercializacion_embarques,Comercializacion embarques,toneladas,M,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Transporte y embarque de granos",2018-01,2026-10,,Comercializacion embarques,"Embarques por elevadores de terminales portuarias, por cultivo (695 filas)",comercializacion_embarques.csv
@@ -218,8 +285,8 @@ produccion_por_provincia,Produccion por provincia,"t, ha y t/ha",A,"Secretaría 
 precios_granos_anuales_usd,Precios granos anuales USD,USD por tonelada,A,"Secretaría de Agricultura, Ganadería y Pesca (SAGyP), Mercados Agroalimentarios, Series Históricas de Precios de Granos y Subproductos (magyp.gob.ar, sección Precios Internacionales > Series Históricas); tipo de cambio: BCRA (Com. A 3500)",,,,Precios granos anuales USD,"Promedio simple de los meses del año de cosecha (campaña t/t+1 -> año t+1). Soja, trigo y sorgo: precio disponible en Rosario en pesos, pasado a dólares con el A 3500 mensual (hasta 2001, 1 a 1; ene-feb 2002 sin dato). Maíz y girasol: FOB Buenos Aires. Años con menos de 6 meses de precio: interpolados. (150 filas)",precios_granos_anuales_usd.csv
 valor_bruto_de_produccion,Valor bruto de produccion,millones de USD corrientes,A,Producción: SAGyP (Estimaciones agrícolas); precios: SAGyP (ver precios_granos_anuales.json),,,,Valor bruto de produccion,VBP = producción x precio anual en USD (promedio del año de cosecha). Sin cebada (no hay serie de precios en SAGyP). Precios de trigo 2010-2013 interpolados. (3600 filas),valor_bruto_de_produccion.csv
 insumo_producto,Insumo producto,unidades de producto por unidad de insumo,M,Monitor Insumo Producto (CONINAGRO),2003-07,2026-10,,Insumo producto,Relación insumo-producto mensual de cada producto e insumo (15126 filas),insumo_producto.csv
-ganaderia,Ganaderia,según la serie,M,Base de Estrategias Ganaderas (15 fuentes; ver ganaderia.json),1990-01,2026-11-30,,Ganaderia,"Toda la base de Ganaderas: faena, precios, exportación, feedlot, cuotas, Rosgan, Liniers, etc. (14761 filas)",ganaderia.csv
+ganaderia,Ganaderia,según la serie,M,Base de Estrategias Ganaderas (15 fuentes; ver ganaderia.json),1990-01,2026-11-30,,Ganaderia,"Toda la base de Ganaderas: faena, precios, exportación, feedlot, cuotas, Rosgan, Liniers, etc. (14763 filas)",ganaderia.csv
 usda_psd,USDA PSD,"Mt, M ha, t/ha y %",A,USDA FAS (PSD Online),2007/2008,2026/2027,,USDA PSD,"Oferta y demanda del USDA por cultivo, país y variable (últimas campañas) (3200 filas)",usda_psd.csv
 pizarras_otras_plazas,Pizarras otras plazas,por tonelada,D,Bolsa de Cereales de Córdoba (pizarras de cada Cámara Arbitral),2026-11-17,2026-12-01,,Pizarras otras plazas,"Pizarras de Córdoba, Bahía Blanca, Quequén y otras plazas (119 filas)",pizarras_otras_plazas.csv
 precios_alimentos_ar_vs_br,Precios alimentos AR vs BR,moneda local y USD por unidad común,M,"INDEC (GBA), DIEESE e IEA-SP (São Paulo)",2016-04,2026-10,,Precios alimentos AR vs BR,Canasta espejo: una fila por mes y producto; brecha = AR/BR - 1 en dólares CCL (4314 filas),precios_alimentos_ar_vs_br.csv
-carrefour_ar_vs_br,Carrefour AR vs BR,moneda local y USD por unidad común,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo),2026-11-30,2026-12-01,,Carrefour AR vs BR,Una fila por día y producto; precio de venta online; brecha = AR/BR - 1 en dólares CCL (56 filas),carrefour_ar_vs_br.csv
+carrefour_ar_vs_br,Carrefour AR vs BR,moneda local y USD por unidad común,D,Carrefour Argentina (CABA) y Carrefour Brasil (São Paulo),2026-11-30,2026-12-02,,Carrefour AR vs BR,Una fila por día y producto; precio de venta online; brecha = AR/BR - 1 en dólares CCL (84 filas),carrefour_ar_vs_br.csv
