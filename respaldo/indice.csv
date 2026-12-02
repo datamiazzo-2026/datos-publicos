@@ -3,7 +3,7 @@ dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-
 dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),2017-01-01,2026-12-01,1752.6,Dolar,,dolar.csv
 dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,2017-01-02,2026-12-01,1619.2463,Dolar,,dolar.csv
 dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),2018-10-29,2026-12-01,1668.4,Dolar,,dolar.csv
-dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",2026-11-25,2026-12-02,1658.07,Dolar,,dolar.csv
+dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",2026-11-25,2026-12-02,1655.21,Dolar,,dolar.csv
 dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,2017-01-02,2026-12-01,1641.58,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,1997-01-01,2026-11-30,79.763162,Dolar,,dolar.csv
 macro_itcrm,Tipo de cambio real multilateral,indice,D,BCRA — Índice de tipo de cambio real multilateral,2001-01-01,2026-11-30,82.289979,Dolar,,dolar.csv
@@ -204,8 +204,8 @@ futuros_trigo_cbot,Trigo dic-26 Chicago (CBOT),USD/t,D,Bolsa de Comercio de Rosa
 hacienda_mag_cabezas,Mercado Agroganadero: cabezas ingresadas en el día,cabezas,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,10492.0,Hacienda diario,,hacienda_diario.csv
 hacienda_mag_mej,"Mercado Agroganadero: mej, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3810.61,Hacienda diario,,hacienda_diario.csv
 hacienda_mag_mej_kg,"Mercado Agroganadero: mej, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,97505,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillitos,"Mercado Agroganadero: novillitos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,4327.33,Hacienda diario,,hacienda_diario.csv
-hacienda_mag_novillitos_kg,"Mercado Agroganadero: novillitos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,882230,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillitos,"Mercado Agroganadero: novillitos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,4326.6,Hacienda diario,,hacienda_diario.csv
+hacienda_mag_novillitos_kg,"Mercado Agroganadero: novillitos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,880230,Hacienda diario,,hacienda_diario.csv
 hacienda_mag_novillos,"Mercado Agroganadero: novillos, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3938.48,Hacienda diario,,hacienda_diario.csv
 hacienda_mag_novillos_kg,"Mercado Agroganadero: novillos, kilos vivos vendidos en el día",kg vivos,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,785050,Hacienda diario,,hacienda_diario.csv
 hacienda_mag_toros,"Mercado Agroganadero: toros, promedio ponderado del día",ARS por kg vivo,D,Mercado Agroganadero (Cañuelas),2025-09-24,2026-12-01,3176.33,Hacienda diario,,hacienda_diario.csv
@@ -231,7 +231,7 @@ fci_balanz_estrategia_i_a,Balanz Capital Estrategia I USD - Clase A (valor de cu
 fci_balanz_estrategia_iii_a,Balanz Capital Estrategia III USD - Clase A (valor de cuotaparte),USD por cuotaparte,D,CAFCI vía ArgentinaDatos,2025-11-26,2026-12-01,1.070398,Otras diario,,otras_diario.csv
 fci_balanz_mm_usd_a,Balanz Money Market USD - Clase A (valor de cuotaparte),USD por cuotaparte,D,CAFCI vía ArgentinaDatos,2025-11-26,2026-12-01,1.028081,Otras diario,,otras_diario.csv
 magyp_djve_registradas,DJVE registradas: total acumulado de todas las campañas (granos y subproductos),toneladas,D,"Secretaría de Agricultura, Ganadería y Pesca (MAGyP): Estadísticas de las DJVE de granos y subproductos",2026-11-25,2026-12-01,807526907.0,Otras diario,,otras_diario.csv
-merval,S&P Merval (en pesos),puntos,D,Rava Bursátil (cierre diario del índice de BYMA),2021-11-18,2026-12-02,84556.7,Otras diario,,otras_diario.csv
+merval,S&P Merval (en pesos),puntos,D,Rava Bursátil (cierre diario del índice de BYMA),2021-11-18,2026-12-02,84703.4,Otras diario,,otras_diario.csv
 merval_usd,S&P Merval en dólares (Merval / dólar CCL),puntos en USD,D,Cálculo de la central: Merval (Rava) / dólar CCL (ArgentinaDatos),2021-11-18,2026-12-01,47.8684,Otras diario,,otras_diario.csv
 canasta_ar_br_brecha_ccl,"Canasta espejo Argentina vs Brasil, brecha en dólares CCL",% (AR/BR - 1),M,"Central DATA Miazzo con INDEC (GBA), DIEESE (São Paulo), BCRA, ArgentinaDatos y FRED",2016-04-01,2026-10-01,7.69,Otras mensual,,otras_mensual.csv
 cf_deuda_neto,"Préstamos financieros, títulos de deuda y líneas de crédito (neto) · balance cambiario",millones de USD,M,BCRA — Anexo estadístico del mercado de cambios y balance cambiario,2003-01-01,2026-10-01,1866.0508,Otras mensual,,otras_mensual.csv
@@ -271,11 +271,11 @@ ph_gastos_turismo,Personas humanas: compras de dólares usadas en gastos de turi
 precios_dieese_sp,"Precios DIEESE, Cesta Básica de Alimentos, preço médio (São Paulo)",productos con dato,M,"DIEESE, Cesta Básica de Alimentos, preço médio (São Paulo)",2016-01-01,2026-10-01,13,Otras mensual,,otras_mensual.csv
 precios_iea_sp,"Precios IEA-SP, preços médios mensais no varejo (município de São Paulo)",productos con dato,M,"IEA-SP, preços médios mensais no varejo (município de São Paulo)",2025-01-01,2026-09-01,34,Otras mensual,,otras_mensual.csv
 precios_indec_gba,"Precios INDEC, precios promedio de productos seleccionados (GBA)",productos con dato,M,"INDEC, precios promedio de productos seleccionados (GBA)",2016-04-01,2026-10-01,59,Otras mensual,,otras_mensual.csv
-bonos_cer,Bonos en pesos que ajustan por CER,TIR real (sobre CER) en %,D,bonistas.com,2026-11-16,2026-12-02,9.2561,Bonos CER,una columna por instrumento (tir),bonos_cer.csv
+bonos_cer,Bonos en pesos que ajustan por CER,TIR real (sobre CER) en %,D,bonistas.com,2026-11-16,2026-12-02,9.4003,Bonos CER,una columna por instrumento (tir),bonos_cer.csv
 bonos_cer_largos,"Bonos CER largos en pesos (Discount, Par y Cuasipar)",TIR real (sobre CER) en %,D,bonistas.com,2026-11-19,2026-12-02,12.2228,bonos_cer_largos,una columna por instrumento (tir),bonos_cer_largos.csv
-bonos_dollar_linked,Bonos dollar linked,TIR en %,D,bonistas.com,2026-11-16,2026-12-02,1.9814,Bonos dollar linked,una columna por instrumento (tir),bonos_dollar_linked.csv
-bonos_soberanos,Bonos soberanos ley argentina y BOPREAL (en dólares),TIR en dólares en %,D,bonistas.com,2026-11-16,2026-12-02,15.3214,Bonos soberanos USD,una columna por instrumento (tir),bonos_soberanos_usd.csv
-bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,2026-11-16,2026-12-02,27.113,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
+bonos_dollar_linked,Bonos dollar linked,TIR en %,D,bonistas.com,2026-11-16,2026-12-02,1.8248,Bonos dollar linked,una columna por instrumento (tir),bonos_dollar_linked.csv
+bonos_soberanos,Bonos soberanos ley argentina y BOPREAL (en dólares),TIR en dólares en %,D,bonistas.com,2026-11-16,2026-12-02,15.2755,Bonos soberanos USD,una columna por instrumento (tir),bonos_soberanos_usd.csv
+bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,2026-11-16,2026-12-02,27.4901,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
 dolar_futuro_curva,Curva de dólar futuro (A3),pesos por dólar (precio de ajuste),D,A3 Mercados (Matba-Rofex),2026-11-16,2026-12-01,1642.5,Dolar futuro,una columna por instrumento (ajuste),dolar_futuro.csv
 tasas_financiamiento,Tasas de financiamiento (carga manual por informe),TNA en %,M,DATA Miazzo (carga manual),2026-09-14,2026-11-16,26.950000000000003,Tasas financiamiento,una columna por instrumento (tna),tasas_financiamiento.csv
 futuros_a3_hist,Futuros A3 por contrato,USD/t,D,A3 Mercados (ajustes),2023-11-01,2026-12-01,,Futuros A3 por contrato,"106 contratos, una columna por contrato",futuros_a3_por_contrato.csv
