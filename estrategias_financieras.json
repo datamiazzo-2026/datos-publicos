@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-02T03:38:44+00:00",
+ "actualizado": "2026-12-02T11:26:45+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-01",
@@ -144,6 +144,17 @@
    "fuente": "bonistas.com",
    "tasa": "tna",
    "instrumentos": [
+    {
+     "ticker": "TTD26_CAP",
+     "familia": "BONO-FIJA",
+     "vencimiento": "2026-12-15",
+     "tna": -283.8625,
+     "tir": -96.0794,
+     "duration": 0.8386,
+     "precio": 179.25,
+     "paridad": 1.1199,
+     "descripcion": "Bono Tasa Fija ARS - 28.93% - vto. 12/2026"
+    },
     {
      "ticker": "T15E7",
      "familia": "BONO-FIJA",
