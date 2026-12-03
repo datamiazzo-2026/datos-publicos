@@ -1,45 +1,45 @@
 Cálculo del FAS Teórico para la Exportación de Granos / Export payment capacity
-"Precios de cierre de GRANOS, expresados en dólares por tonelada. / GRAINS & OILSEEDS flat prices. Prices are in USD/MT.",,,,,,,,,,,01/12/2026
+"Precios de cierre de GRANOS, expresados en dólares por tonelada. / GRAINS & OILSEEDS flat prices. Prices are in USD/MT.",,,,,,,,,,,02/12/2026
 Commodity,Trigo / Wheat,,,,,,,,,,Sorg/Srg
 Puerto / Port,SAGyP,,Up River 26/27,,,Up River 26/27,,Up River 26/27,,,SAGyP
 Proteína / Protein,,,Pro 10.5%,,,Pro 11.5%,,Pro 11.0%,,,
 Fecha Embarque/Delivery date,Spot,dic-26,dic-26,ene-27,feb-27,dic-26,ene-27,dic-26,ene-27,feb-27,Spot
-FOB comprador /BID,"229,00","229,00","210,00",,,"240,00",,,,,"215,00"
-FOB vendedor /OFFER,,,"215,00",,,"250,00",,,,,
-a) Impuestos s.FOB / Exp. duties,"12,6","12,6","12,9",,,"12,9",,,,,"18,3"
-b) Gastos en puertos /Port cost,"7,3","7,3","7,3",,,"7,3",,,,,"7,3"
-c) Gtos. Comerc/Marketing cost,"7,0","7,3","7,3",,,"7,3",,,,,"6,2"
-Total USD / tn,"26,9","27,2","27,5",,,"27,5",,,,,"31,8"
-FAS Teórico en u$s,"202,14","201,82","184,99",,,"217,49",,,,,"183,18"
+FOB comprador /BID,"229,00","229,00",,,,,"235,00",,"218,00",,"215,00"
+FOB vendedor /OFFER,,,,,,,"245,00",,"232,50",,
+a) Impuestos s.FOB / Exp. duties,"12,6","12,6",,,,,"12,6",,"13,0",,"18,3"
+b) Gastos en puertos /Port cost,"7,3","7,3",,,,,"7,3",,"7,3",,"7,3"
+c) Gtos. Comerc/Marketing cost,"7,3","7,3",,,,,"7,3",,"7,3",,"6,2"
+Total USD / tn,"27,2","27,2",,,,,"27,2",,"27,6",,"31,8"
+FAS Teórico en u$s,"201,80","201,82",,,,,"212,82",,"197,63",,"183,18"
 Commodity,Maíz / Corn,,,,,,,,,,
 Puerto / Port,SAGyP,,Up River 25/26,,Up River 26/27,,,,,Brasil,
 Fecha Embarque/Delivery date,Spot,oct-27,dic-26,ene-27,feb-27,mar-27,abr-27,jun-27,jul-27,ene-27,feb-27
-FOB comprador /BID,"200,00","206,00",,,,,,,,"220,30","224,60"
-FOB vendedor /OFFER,,,"206,88","208,85","212,79",,,"211,90","209,93","224,20","228,50"
-a) Impuestos s.FOB /Exp. duties,"17,0","17,5","17,0","17,5","17,9",,,"17,6","17,6",,
-b) Gastos en puertos /Port cost,"7,2","7,2","7,2","7,2","7,2",,,"7,2","7,2",,
-c) Gtos. Comerc/Marketing cost,"5,8","6,2","5,8","5,8","5,8",,,"5,8","5,8",,
-Total USD / tn,"30,0","30,9","30,0","30,5","31,0",,,"30,6","30,6",,
-FAS Teórico en u$s,"169,97","175,08","176,86","178,31","181,83",,,"181,28","179,31",,
+FOB comprador /BID,"202,00","210,00",,,,"208,65",,,,"220,40","226,30"
+FOB vendedor /OFFER,,,"206,59","208,55","212,49","214,56",,"213,77","211,80","225,90","230,20"
+a) Impuestos s.FOB /Exp. duties,"17,2","17,9","17,2","17,6","18,2","17,9",,"17,9","17,9",,
+b) Gastos en puertos /Port cost,"7,2","7,2","7,2","7,2","7,2","7,2",,"7,2","7,2",,
+c) Gtos. Comerc/Marketing cost,"5,9","6,2","5,9","5,9","5,9","5,9",,"5,9","5,9",,
+Total USD / tn,"30,3","31,3","30,3","30,8","31,4","31,0",,"31,1","31,1",,
+FAS Teórico en u$s,"171,67","178,74","176,26","177,80","181,14","180,59",,"182,68","180,71",,
 Commodity,Soja / Soybeans,,,,,,,,,,Gsl/Sunfl.
 Puerto / Port,SAGyP,,Up River 25/26,,Up River 26/27,,,Paraguay,Brasil,,SAGyP
 Fecha Embarque/Delivery date,Spot,nov-27,dic-26,ene-27,may-27,jun-27,jul-27,dic-26,dic-26,feb-27,Spot
-FOB comprador /BID,"494,00","447,00",,,,,,,"501,80","464,90","575,00"
-FOB vendedor /OFFER,,,"496,42","496,42","458,20",,,,"503,70","468,60",
-a) Impuestos s.FOB /Exp. duties,"118,6","107,3","118,6","118,6","107,3",,,,,,"25,9"
+FOB comprador /BID,"494,00","448,00",,,,,,,"502,70","465,70","575,00"
+FOB vendedor /OFFER,,,"497,24","497,24","459,67",,,,"504,50","470,10",
+a) Impuestos s.FOB /Exp. duties,"118,6","107,5","118,6","118,6","107,5",,,,,,"25,9"
 b) Gastos en puertos /Port cost,"8,5","7,9","8,5","8,5","8,5",,,,,,"7,7"
-c) Gtos. Comerc/Marketing cost,"12,1","11,6","12,1","12,1","12,1",,,,,,"94,7"
-Total USD / tn,"139,2","126,8","139,2","139,2","127,9",,,,,,"128,3"
-FAS Teórico en u$s,"354,84","320,22","357,26","357,26","330,32",,,,,,"446,67"
+c) Gtos. Comerc/Marketing cost,"12,0","11,6","12,0","12,0","12,0",,,,,,"94,7"
+Total USD / tn,"139,1","127,0","139,1","139,1","128,0",,,,,,"128,3"
+FAS Teórico en u$s,"354,93","320,98","358,17","358,17","331,64",,,,,,"446,67"
 ,,,,,,,,,,,
 Cálculo del FAS Teórico para la Industria Aceitera Exportadora,,,,,,,,,,,
-Precios de CIERRE de HARINAS PROTEICAS y ACEITES VEGETALES,,,,,,,,,01/12/2026,,
+Precios de CIERRE de HARINAS PROTEICAS y ACEITES VEGETALES,,,,,,,,,02/12/2026,,
 Complejo / Complex,Soja / Soybean,,,,,,Girasol / Sunflower,,,,
 Producto,Complejo Soja,,,,,,Complejo Girasol,,,,
 Puertos / Ports,ene-27,,,feb-27,,,Spot,,,,
-FOB ACEITE / OIL US$/TN,"1.171,5",,,"1.155,2",,,"1.275,0",,,,
-FOB PELLETS / MEAL US$/TN,"411,6",,,"407,0",,,"c160,0",,,,
-FAS Teórico en u$s y $ (BNA),"366,2","($588,826)",,"361,0",,,"449,6","($722,897)",,,
+FOB ACEITE / OIL US$/TN,"1.181,2",,,"1.167,1",,,"1.275,0",,,,
+FOB PELLETS / MEAL US$/TN,"408,6",,,"400,0",,,"c160,0",,,,
+FAS Teórico en u$s y $ (BNA),"366,4","($588,466)",,"359,0",,,"449,6","($721,998)",,,
 "Elaborado tomando como base los precios proporcionados por Agrosud S.A., JJ.Hinrichsen, Cosur S.A., Miniterio de Agroindustria y Reuters.",,,,,,,,,,,
 "Elaborado tomando como base los precios proporcionados por Agrosud S.A., JJ.Hinrichsen, Cosur S.A., Miniterio de Agroindustria y Reuters."
 "AVISO: En el cálculo del FAS Teórico para la Industria Aceitera del complejo soja y girasol se realiza de acuerdo al margen neto, es decir, se descuentan gastos de industrialización. Se consideran costos de procesamiento promedio entre plantas de diferente dimensión para el girasol."
