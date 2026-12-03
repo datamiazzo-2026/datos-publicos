@@ -1,9 +1,9 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-03T20:27:12+00:00",
+ "actualizado": "2026-12-03T22:25:03+00:00",
  "faltan": [],
  "dolar_futuro": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "fuente": {
    "nombre": "A3 Mercados (Matba-Rofex)",
    "web": "https://www.a3mercados.com.ar/",
@@ -17,122 +17,122 @@
    {
     "ticker": "DLR122026",
     "vencimiento": "2026-12-30",
-    "ajuste": 1640.0,
-    "volumen": 1229500.0,
-    "interes_abierto": 2304746.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 28,
-    "tna_implicita": 18.06
+    "ajuste": 1639.0,
+    "volumen": 1260994.0,
+    "interes_abierto": 2382199.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 27,
+    "tna_implicita": 17.9
    },
    {
     "ticker": "DLR012027",
     "vencimiento": "2027-01-29",
-    "ajuste": 1674.0,
-    "volumen": 498216.0,
-    "interes_abierto": 935825.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 58,
-    "tna_implicita": 21.95
+    "ajuste": 1673.0,
+    "volumen": 560691.0,
+    "interes_abierto": 919369.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 57,
+    "tna_implicita": 21.94
    },
    {
     "ticker": "DLR022027",
     "vencimiento": "2027-02-26",
     "ajuste": 1707.0,
-    "volumen": 28724.0,
-    "interes_abierto": 266477.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 86,
-    "tna_implicita": 23.46
+    "volumen": 14009.0,
+    "interes_abierto": 271634.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 85,
+    "tna_implicita": 23.74
    },
    {
     "ticker": "DLR032027",
     "vencimiento": "2027-03-31",
     "ajuste": 1745.0,
-    "volumen": 31726.0,
-    "interes_abierto": 288150.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 119,
-    "tna_implicita": 24.16
+    "volumen": 4112.0,
+    "interes_abierto": 290035.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 118,
+    "tna_implicita": 24.36
    },
    {
     "ticker": "DLR042027",
     "vencimiento": "2027-04-30",
-    "ajuste": 1782.0,
-    "volumen": 17653.0,
-    "interes_abierto": 201511.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 149,
-    "tna_implicita": 24.9
+    "ajuste": 1783.0,
+    "volumen": 21519.0,
+    "interes_abierto": 209429.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 148,
+    "tna_implicita": 25.22
    },
    {
     "ticker": "DLR052027",
     "vencimiento": "2027-05-31",
-    "ajuste": 1817.0,
-    "volumen": 12013.0,
-    "interes_abierto": 161916.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 180,
-    "tna_implicita": 25.0
+    "ajuste": 1820.5,
+    "volumen": 1622.0,
+    "interes_abierto": 162727.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 179,
+    "tna_implicita": 25.58
    },
    {
     "ticker": "DLR062027",
     "vencimiento": "2027-06-30",
-    "ajuste": 1853.5,
-    "volumen": 1230.0,
-    "interes_abierto": 25340.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 210,
-    "tna_implicita": 25.35
+    "ajuste": 1858.5,
+    "volumen": 509.0,
+    "interes_abierto": 25145.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 209,
+    "tna_implicita": 26.01
    },
    {
     "ticker": "DLR072027",
     "vencimiento": "2027-07-30",
-    "ajuste": 1890.0,
-    "volumen": 1632.0,
-    "interes_abierto": 22255.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 240,
-    "tna_implicita": 25.61
+    "ajuste": 1900.0,
+    "volumen": 465.0,
+    "interes_abierto": 22246.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 239,
+    "tna_implicita": 26.66
    },
    {
     "ticker": "DLR082027",
     "vencimiento": "2027-08-31",
-    "ajuste": 1933.0,
-    "volumen": 582.0,
-    "interes_abierto": 58189.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 272,
-    "tna_implicita": 26.17
+    "ajuste": 1946.0,
+    "volumen": 9509.0,
+    "interes_abierto": 61245.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 271,
+    "tna_implicita": 27.35
    },
    {
     "ticker": "DLR092027",
     "vencimiento": "2027-09-30",
-    "ajuste": 1979.0,
-    "volumen": 40797.0,
-    "interes_abierto": 5107.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 302,
-    "tna_implicita": 27.0
+    "ajuste": 1996.0,
+    "volumen": 115.0,
+    "interes_abierto": 5162.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 301,
+    "tna_implicita": 28.37
    },
    {
     "ticker": "DLR102027",
     "vencimiento": "2027-10-29",
-    "ajuste": 2055.0,
-    "volumen": 14.0,
-    "interes_abierto": 277.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 331,
-    "tna_implicita": 29.82
+    "ajuste": 2072.0,
+    "volumen": 1012.0,
+    "interes_abierto": 1151.0,
+    "fecha_datos": "2026-12-03",
+    "dias": 330,
+    "tna_implicita": 31.07
    },
    {
     "ticker": "DLR112027",
     "vencimiento": "2027-11-30",
-    "ajuste": 2160.0,
-    "volumen": 40480.0,
+    "ajuste": 2177.0,
+    "volumen": 0.0,
     "interes_abierto": 4574.0,
-    "fecha_datos": "2026-12-02",
-    "dias": 363,
-    "tna_implicita": 33.72
+    "fecha_datos": "2026-12-03",
+    "dias": 362,
+    "tna_implicita": 34.87
    }
   ]
  },
@@ -705,33 +705,33 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-02",
-   "valor": 1653.5,
+   "fecha": "2026-12-03",
+   "valor": 1662.3,
    "hace_un_mes": {
-    "fecha": "2026-11-02",
-    "valor": 1575.0
+    "fecha": "2026-11-03",
+    "valor": 1579.9
    }
   },
   "dolar_ccl": {
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-02",
-   "valor": 1742.9,
+   "fecha": "2026-12-03",
+   "valor": 1750.6,
    "hace_un_mes": {
-    "fecha": "2026-11-02",
-    "valor": 1658.5
+    "fecha": "2026-11-03",
+    "valor": 1670.0
    }
   },
   "riesgo_pais": {
    "nombre": "Riesgo país (EMBI, JP Morgan)",
    "unidad": "puntos básicos",
    "fuente": "ArgentinaDatos (JP Morgan EMBI)",
-   "fecha": "2026-12-01",
-   "valor": 969.0,
+   "fecha": "2026-12-02",
+   "valor": 996.0,
    "hace_un_mes": {
-    "fecha": "2026-10-30",
-    "valor": 787.0
+    "fecha": "2026-11-02",
+    "valor": 805.0
    }
   },
   "macro_rem_ipc_12m": {
