@@ -2,140 +2,140 @@ dia,id,producto,sector,unidad,calidad,ar_ars,br_brl,tc_oficial,tc_ccl,brl_usd,ar
 2026-11-30,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,76.83,1608.4695,1751.3,5.9847,17.9377,12.8377,0.3973
 2026-12-01,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,76.83,1619.2463,1752.6,5.9847,17.9244,12.8377,0.3962
 2026-12-02,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,84.26,1617.5855,1742.9,5.9847,18.0241,14.0792,0.2802
-2026-12-03,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,105.4,1617.5855,1750.6,5.9847,17.9449,17.6116,0.0189
-2026-12-04,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,84.26,1617.5855,1750.6,5.9847,17.9449,14.0792,0.2746
+2026-12-03,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,105.4,1618.8328,1750.6,5.9847,17.9449,17.6116,0.0189
+2026-12-04,nutella,Nutella 350 g,Almacén,kg,codigo,31414.29,84.26,1619.0835,1750.6,5.9847,17.9449,14.0792,0.2746
 2026-11-30,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,6503.16,26.36,1608.4695,1751.3,5.9847,3.7133,4.4046,-0.1569
 2026-12-01,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,6503.16,29.78,1619.2463,1752.6,5.9847,3.7106,4.976,-0.2543
 2026-12-02,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,4877.37,29.78,1617.5855,1742.9,5.9847,2.7984,4.976,-0.4376
-2026-12-03,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,4877.37,21.8,1617.5855,1750.6,5.9847,2.7861,3.6426,-0.2351
-2026-12-04,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,4877.37,21.8,1617.5855,1750.6,5.9847,2.7861,3.6426,-0.2351
+2026-12-03,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,4877.37,21.8,1618.8328,1750.6,5.9847,2.7861,3.6426,-0.2351
+2026-12-04,mayonesa,Mayonesa Hellmann's clásica,Almacén,kg,marca,4877.37,21.8,1619.0835,1750.6,5.9847,2.7861,3.6426,-0.2351
 2026-11-30,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,7183.93,20.2,1608.4695,1751.3,5.9847,4.1021,3.3753,0.2153
 2026-12-01,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,14367.85,20.2,1619.2463,1752.6,5.9847,8.198,3.3753,1.4288
 2026-12-02,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,6465.52,29.34,1617.5855,1742.9,5.9847,3.7096,4.9025,-0.2433
-2026-12-03,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,6465.52,29.34,1617.5855,1750.6,5.9847,3.6933,4.9025,-0.2466
-2026-12-04,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,6465.52,32.38,1617.5855,1750.6,5.9847,3.6933,5.4105,-0.3174
+2026-12-03,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,6465.52,29.34,1618.8328,1750.6,5.9847,3.6933,4.9025,-0.2466
+2026-12-04,leche_condensada,Leche condensada Nestlé 395 g,Almacén,kg,marca,6465.52,32.38,1619.0835,1750.6,5.9847,3.6933,5.4105,-0.3174
 2026-11-30,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1608.4695,1751.3,5.9847,4.9106,5.7146,-0.1407
 2026-12-01,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1619.2463,1752.6,5.9847,4.907,5.7146,-0.1413
 2026-12-02,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1617.5855,1742.9,5.9847,4.9343,5.7146,-0.1365
-2026-12-03,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1617.5855,1750.6,5.9847,4.9126,5.7146,-0.1403
-2026-12-04,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1617.5855,1750.6,5.9847,4.9126,5.7146,-0.1403
+2026-12-03,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1618.8328,1750.6,5.9847,4.9126,5.7146,-0.1403
+2026-12-04,avena,Avena Quaker,Almacén,kg,equivalente,8600.0,34.2,1619.0835,1750.6,5.9847,4.9126,5.7146,-0.1403
 2026-11-30,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,87700.0,234.9,1608.4695,1751.3,5.9847,50.0771,39.2501,0.2758
 2026-12-01,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,87700.0,234.9,1619.2463,1752.6,5.9847,50.0399,39.2501,0.2749
 2026-12-02,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,234.9,1617.5855,1742.9,5.9847,27.6751,39.2501,-0.2949
-2026-12-03,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,234.9,1617.5855,1750.6,5.9847,27.5534,39.2501,-0.298
-2026-12-04,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,246.8,1617.5855,1750.6,5.9847,27.5534,41.2385,-0.3319
+2026-12-03,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,234.9,1618.8328,1750.6,5.9847,27.5534,39.2501,-0.298
+2026-12-04,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,246.8,1619.0835,1750.6,5.9847,27.5534,41.2385,-0.3319
 2026-11-30,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,18.62,1608.4695,1751.3,5.9847,7.0662,3.1113,1.2712
 2026-12-01,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,18.62,1619.2463,1752.6,5.9847,7.0609,3.1113,1.2695
 2026-12-02,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,34.84,1617.5855,1742.9,5.9847,7.1002,5.8215,0.2197
-2026-12-03,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,29.7,1617.5855,1750.6,5.9847,7.069,4.9627,0.4244
-2026-12-04,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,29.7,1617.5855,1750.6,5.9847,7.069,4.9627,0.4244
+2026-12-03,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,29.7,1618.8328,1750.6,5.9847,7.069,4.9627,0.4244
+2026-12-04,cacao,Cacao en polvo Toddy,Almacén,kg,marca,12375.0,29.7,1619.0835,1750.6,5.9847,7.069,4.9627,0.4244
 2026-11-30,oreo,Galletitas Oreo,Almacén,kg,marca,14536.86,54.33,1608.4695,1751.3,5.9847,8.3006,9.0781,-0.0856
 2026-12-01,oreo,Galletitas Oreo,Almacén,kg,marca,14536.86,54.33,1619.2463,1752.6,5.9847,8.2945,9.0781,-0.0863
 2026-12-02,oreo,Galletitas Oreo,Almacén,kg,marca,22364.41,54.33,1617.5855,1742.9,5.9847,12.8317,9.0781,0.4135
-2026-12-03,oreo,Galletitas Oreo,Almacén,kg,marca,22364.41,55.44,1617.5855,1750.6,5.9847,12.7753,9.2636,0.3791
-2026-12-04,oreo,Galletitas Oreo,Almacén,kg,marca,22364.41,55.44,1617.5855,1750.6,5.9847,12.7753,9.2636,0.3791
+2026-12-03,oreo,Galletitas Oreo,Almacén,kg,marca,22364.41,55.44,1618.8328,1750.6,5.9847,12.7753,9.2636,0.3791
+2026-12-04,oreo,Galletitas Oreo,Almacén,kg,marca,22364.41,55.44,1619.0835,1750.6,5.9847,12.7753,9.2636,0.3791
 2026-11-30,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,136.44,1608.4695,1751.3,5.9847,32.992,22.7981,0.4471
 2026-12-01,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,109.52,1619.2463,1752.6,5.9847,32.9675,18.3,0.8015
 2026-12-02,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,109.52,1617.5855,1742.9,5.9847,33.151,18.3,0.8115
-2026-12-03,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,149.9,1617.5855,1750.6,5.9847,33.0052,25.0472,0.3177
-2026-12-04,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,120.1,1617.5855,1750.6,5.9847,33.0052,20.0678,0.6447
+2026-12-03,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,149.9,1618.8328,1750.6,5.9847,33.0052,25.0472,0.3177
+2026-12-04,pringles,Pringles original 104 g,Almacén,kg,marca,57778.85,120.1,1619.0835,1750.6,5.9847,33.0052,20.0678,0.6447
 2026-11-30,coca_cola,Coca-Cola,Bebidas,litro,marca,2711.11,6.0,1608.4695,1751.3,5.9847,1.5481,1.0026,0.5441
 2026-12-01,coca_cola,Coca-Cola,Bebidas,litro,marca,2711.11,6.0,1619.2463,1752.6,5.9847,1.5469,1.0026,0.543
 2026-12-02,coca_cola,Coca-Cola,Bebidas,litro,marca,2711.11,6.0,1617.5855,1742.9,5.9847,1.5555,1.0026,0.5516
-2026-12-03,coca_cola,Coca-Cola,Bebidas,litro,marca,2822.22,6.0,1617.5855,1750.6,5.9847,1.6121,1.0026,0.608
-2026-12-04,coca_cola,Coca-Cola,Bebidas,litro,marca,2822.22,6.0,1617.5855,1750.6,5.9847,1.6121,1.0026,0.608
+2026-12-03,coca_cola,Coca-Cola,Bebidas,litro,marca,2822.22,6.0,1618.8328,1750.6,5.9847,1.6121,1.0026,0.608
+2026-12-04,coca_cola,Coca-Cola,Bebidas,litro,marca,2822.22,6.0,1619.0835,1750.6,5.9847,1.6121,1.0026,0.608
 2026-11-30,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,31.16,1608.4695,1751.3,5.9847,8.677,5.2066,0.6665
 2026-12-01,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,31.16,1619.2463,1752.6,5.9847,8.6705,5.2066,0.6653
 2026-12-02,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,49.16,1617.5855,1742.9,5.9847,8.7188,8.2143,0.0614
-2026-12-03,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,35.96,1617.5855,1750.6,5.9847,8.6805,6.0087,0.4447
-2026-12-04,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,43.6,1617.5855,1750.6,5.9847,8.6805,7.2852,0.1915
+2026-12-03,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,35.96,1618.8328,1750.6,5.9847,8.6805,6.0087,0.4447
+2026-12-04,red_bull,Red Bull 250 ml,Bebidas,litro,marca,15196.0,43.6,1619.0835,1750.6,5.9847,8.6805,7.2852,0.1915
 2026-11-30,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,12.26,1608.4695,1751.3,5.9847,5.1909,2.0486,1.534
 2026-12-01,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,12.26,1619.2463,1752.6,5.9847,5.1871,2.0486,1.5321
 2026-12-02,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,16.54,1617.5855,1742.9,5.9847,5.216,2.7637,0.8873
-2026-12-03,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,16.54,1617.5855,1750.6,5.9847,5.193,2.7637,0.879
-2026-12-04,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,13.4,1617.5855,1750.6,5.9847,5.193,2.239,1.3193
+2026-12-03,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,16.54,1618.8328,1750.6,5.9847,5.193,2.7637,0.879
+2026-12-04,heineken,Cerveza Heineken en lata,Bebidas,litro,marca,9090.91,13.4,1619.0835,1750.6,5.9847,5.193,2.239,1.3193
 2026-11-30,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,37319.99,128.65,1608.4695,1751.3,5.9847,21.3099,21.4965,-0.0087
 2026-12-01,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,37319.99,128.65,1619.2463,1752.6,5.9847,21.2941,21.4965,-0.0094
 2026-12-02,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,44184.99,128.65,1617.5855,1742.9,5.9847,25.3514,21.4965,0.1793
-2026-12-03,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,44184.99,93.2,1617.5855,1750.6,5.9847,25.2399,15.573,0.6207
-2026-12-04,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,44184.99,93.2,1617.5855,1750.6,5.9847,25.2399,15.573,0.6207
+2026-12-03,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,44184.99,93.2,1618.8328,1750.6,5.9847,25.2399,15.573,0.6207
+2026-12-04,whisky,Whisky Johnnie Walker Red Label 750 ml,Bebidas,litro,codigo,44184.99,93.2,1619.0835,1750.6,5.9847,25.2399,15.573,0.6207
 2026-11-30,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,5.09,1608.4695,1751.3,5.9847,1.0792,0.8505,0.2689
 2026-12-01,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,5.09,1619.2463,1752.6,5.9847,1.0784,0.8505,0.268
 2026-12-02,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,2290.0,5.09,1617.5855,1742.9,5.9847,1.3139,0.8505,0.5449
-2026-12-03,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,4.89,1617.5855,1750.6,5.9847,1.0796,0.8171,0.3213
-2026-12-04,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,4.89,1617.5855,1750.6,5.9847,1.0796,0.8171,0.3213
+2026-12-03,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,4.89,1618.8328,1750.6,5.9847,1.0796,0.8171,0.3213
+2026-12-04,leche,Leche entera Carrefour 1 L,Lácteos,litro,marca,1890.0,4.89,1619.0835,1750.6,5.9847,1.0796,0.8171,0.3213
 2026-11-30,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1608.4695,1751.3,5.9847,4.1874,5.1999,-0.1947
 2026-12-01,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1619.2463,1752.6,5.9847,4.1843,5.1999,-0.1953
 2026-12-02,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1617.5855,1742.9,5.9847,4.2075,5.1999,-0.1908
-2026-12-03,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1617.5855,1750.6,5.9847,4.189,5.1999,-0.1944
-2026-12-04,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1617.5855,1750.6,5.9847,4.189,5.1999,-0.1944
+2026-12-03,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1618.8328,1750.6,5.9847,4.189,5.1999,-0.1944
+2026-12-04,activia,Activia ciruela,Lácteos,kg,equivalente,7333.33,31.12,1619.0835,1750.6,5.9847,4.189,5.1999,-0.1944
 2026-11-30,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,44.87,1608.4695,1751.3,5.9847,11.3059,7.4975,0.508
 2026-12-01,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,44.87,1619.2463,1752.6,5.9847,11.2975,7.4975,0.5068
 2026-12-02,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,61.47,1617.5855,1742.9,5.9847,11.3604,10.2712,0.106
-2026-12-03,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,64.47,1617.5855,1750.6,5.9847,11.3104,10.7725,0.0499
-2026-12-04,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,44.9,1617.5855,1750.6,5.9847,11.3104,7.5025,0.5076
+2026-12-03,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,64.47,1618.8328,1750.6,5.9847,11.3104,10.7725,0.0499
+2026-12-04,cuadril,Cuadril (alcatra),Carnes,kg,equivalente,19800.0,44.9,1619.0835,1750.6,5.9847,11.3104,7.5025,0.5076
 2026-11-30,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1608.4695,1751.3,5.9847,2.272,1.4871,0.5278
 2026-12-01,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1619.2463,1752.6,5.9847,2.2703,1.4871,0.5267
 2026-12-02,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1617.5855,1742.9,5.9847,2.283,1.4871,0.5352
-2026-12-03,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1617.5855,1750.6,5.9847,2.2729,1.4871,0.5284
-2026-12-04,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1617.5855,1750.6,5.9847,2.2729,1.4871,0.5284
+2026-12-03,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1618.8328,1750.6,5.9847,2.2729,1.4871,0.5284
+2026-12-04,pollo_entero,Pollo entero congelado,Carnes,kg,equivalente,3979.0,8.9,1619.0835,1750.6,5.9847,2.2729,1.4871,0.5284
 2026-11-30,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,18.69,1608.4695,1751.3,5.9847,5.1333,3.123,0.6437
 2026-12-01,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,18.69,1619.2463,1752.6,5.9847,5.1295,3.123,0.6425
 2026-12-02,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,21.99,1617.5855,1742.9,5.9847,5.1581,3.6744,0.4038
-2026-12-03,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,21.99,1617.5855,1750.6,5.9847,5.1354,3.6744,0.3976
-2026-12-04,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,21.99,1617.5855,1750.6,5.9847,5.1354,3.6744,0.3976
+2026-12-03,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,21.99,1618.8328,1750.6,5.9847,5.1354,3.6744,0.3976
+2026-12-04,pechuga,Pechuga de pollo sin hueso,Carnes,kg,equivalente,8990.0,21.99,1619.0835,1750.6,5.9847,5.1354,3.6744,0.3976
 2026-11-30,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,47.38,1608.4695,1751.3,5.9847,8.5594,7.9169,0.0812
 2026-12-01,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,47.38,1619.2463,1752.6,5.9847,8.553,7.9169,0.0804
 2026-12-02,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,55.8,1617.5855,1742.9,5.9847,8.6006,9.3238,-0.0776
-2026-12-03,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,55.8,1617.5855,1750.6,5.9847,8.5628,9.3238,-0.0816
-2026-12-04,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,47.38,1617.5855,1750.6,5.9847,8.5628,7.9169,0.0816
+2026-12-03,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,55.8,1618.8328,1750.6,5.9847,8.5628,9.3238,-0.0816
+2026-12-04,carne_picada,Carne picada Swift,Carnes,kg,marca,14990.0,47.38,1619.0835,1750.6,5.9847,8.5628,7.9169,0.0816
 2026-11-30,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,66.42,1608.4695,1751.3,5.9847,5.2532,11.0983,-0.5267
 2026-12-01,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1619.2463,1752.6,5.9847,5.2493,6.9778,-0.2477
 2026-12-02,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1617.5855,1742.9,5.9847,5.2786,6.9778,-0.2435
-2026-12-03,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1617.5855,1750.6,5.9847,5.2553,6.9778,-0.2468
-2026-12-04,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1617.5855,1750.6,5.9847,5.2553,6.9778,-0.2468
+2026-12-03,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1618.8328,1750.6,5.9847,5.2553,6.9778,-0.2468
+2026-12-04,cif,Limpiador cremoso Cif original,Limpieza,litro,marca,9200.0,41.76,1619.0835,1750.6,5.9847,5.2553,6.9778,-0.2468
 2026-11-30,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1608.4695,1751.3,5.9847,7.2962,4.2074,0.7341
 2026-12-01,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1619.2463,1752.6,5.9847,7.2908,4.2074,0.7328
 2026-12-02,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1617.5855,1742.9,5.9847,7.3313,4.2074,0.7425
-2026-12-03,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1617.5855,1750.6,5.9847,7.2991,4.2074,0.7348
-2026-12-04,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1617.5855,1750.6,5.9847,7.2991,4.2074,0.7348
+2026-12-03,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1618.8328,1750.6,5.9847,7.2991,4.2074,0.7348
+2026-12-04,limpiavidrios,Limpiavidrios Mr Músculo,Limpieza,litro,equivalente,12777.78,25.18,1619.0835,1750.6,5.9847,7.2991,4.2074,0.7348
 2026-11-30,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,51.36,1608.4695,1751.3,5.9847,6.8822,8.5819,-0.1981
 2026-12-01,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,51.36,1619.2463,1752.6,5.9847,6.8771,8.5819,-0.1987
 2026-12-02,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,53.86,1617.5855,1742.9,5.9847,6.9154,8.9996,-0.2316
-2026-12-03,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,53.86,1617.5855,1750.6,5.9847,6.8849,8.9996,-0.235
-2026-12-04,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,41.64,1617.5855,1750.6,5.9847,6.8849,6.9577,-0.0105
+2026-12-03,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,53.86,1618.8328,1750.6,5.9847,6.8849,8.9996,-0.235
+2026-12-04,glade,Aromatizante Glade lavanda aerosol 360 ml,Limpieza,litro,marca,12052.78,41.64,1619.0835,1750.6,5.9847,6.8849,6.9577,-0.0105
 2026-11-30,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,60.23,1608.4695,1751.3,5.9847,17.1301,10.064,0.7021
 2026-12-01,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,48.22,1619.2463,1752.6,5.9847,17.1174,8.0572,1.1245
 2026-12-02,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,48.22,1617.5855,1742.9,5.9847,17.2127,8.0572,1.1363
-2026-12-03,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,60.23,1617.5855,1750.6,5.9847,17.137,10.064,0.7028
-2026-12-04,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,48.22,1617.5855,1750.6,5.9847,17.137,8.0572,1.1269
+2026-12-03,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,60.23,1618.8328,1750.6,5.9847,17.137,10.064,0.7028
+2026-12-04,vanish,Quitamanchas Vanish en polvo (rosa),Limpieza,kg,equivalente,30000.0,48.22,1619.0835,1750.6,5.9847,17.137,8.0572,1.1269
 2026-11-30,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1608.4695,1751.3,5.9847,4.2254,2.2708,0.8608
 2026-12-01,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1619.2463,1752.6,5.9847,4.2223,2.2708,0.8594
 2026-12-02,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1617.5855,1742.9,5.9847,4.2458,2.2708,0.8697
-2026-12-03,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1617.5855,1750.6,5.9847,4.2271,2.2708,0.8615
-2026-12-04,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1617.5855,1750.6,5.9847,4.2271,2.2708,0.8615
+2026-12-03,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1618.8328,1750.6,5.9847,4.2271,2.2708,0.8615
+2026-12-04,colgate,Pasta dental Colgate Total carbón 90 g,Higiene,unidad,codigo,7400.0,13.59,1619.0835,1750.6,5.9847,4.2271,2.2708,0.8615
 2026-11-30,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,3.49,1608.4695,1751.3,5.9847,1.5417,0.5832,1.6437
 2026-12-01,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,3.49,1619.2463,1752.6,5.9847,1.5406,0.5832,1.6418
 2026-12-02,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,6.29,1617.5855,1742.9,5.9847,1.5491,1.051,0.474
-2026-12-03,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,6.29,1617.5855,1750.6,5.9847,1.5423,1.051,0.4675
-2026-12-04,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,6.29,1617.5855,1750.6,5.9847,1.5423,1.051,0.4675
+2026-12-03,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,6.29,1618.8328,1750.6,5.9847,1.5423,1.051,0.4675
+2026-12-04,dove,Jabón Dove original 90 g,Higiene,unidad,marca,2700.0,6.29,1619.0835,1750.6,5.9847,1.5423,1.051,0.4675
 2026-11-30,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1608.4695,1751.3,5.9847,1.7473,3.1581,-0.4467
 2026-12-01,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1619.2463,1752.6,5.9847,1.746,3.1581,-0.4471
 2026-12-02,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.89,1617.5855,1742.9,5.9847,1.7557,3.1564,-0.4438
-2026-12-03,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1617.5855,1750.6,5.9847,1.748,3.1581,-0.4465
-2026-12-04,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1617.5855,1750.6,5.9847,1.748,3.1581,-0.4465
+2026-12-03,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1618.8328,1750.6,5.9847,1.748,3.1581,-0.4465
+2026-12-04,rexona,Desodorante Rexona Cotton Dry aerosol 150 ml,Higiene,unidad,marca,3060.0,18.9,1619.0835,1750.6,5.9847,1.748,3.1581,-0.4465
 2026-11-30,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1608.4695,1751.3,5.9847,21.0586,14.1143,0.492
 2026-12-01,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1619.2463,1752.6,5.9847,21.043,14.1143,0.4909
 2026-12-02,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1617.5855,1742.9,5.9847,21.1601,14.1143,0.4992
-2026-12-03,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1617.5855,1750.6,5.9847,21.0671,14.1143,0.4926
-2026-12-04,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1617.5855,1750.6,5.9847,21.0671,14.1143,0.4926
+2026-12-03,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1618.8328,1750.6,5.9847,21.0671,14.1143,0.4926
+2026-12-04,shampoo,Shampoo Head & Shoulders Old Spice,Higiene,litro,marca,36880.0,84.47,1619.0835,1750.6,5.9847,21.0671,14.1143,0.4926
 2026-11-30,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1608.4695,1751.3,5.9847,5.5553,6.1641,-0.0988
 2026-12-01,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1619.2463,1752.6,5.9847,5.5512,6.1641,-0.0994
 2026-12-02,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1617.5855,1742.9,5.9847,5.5821,6.1641,-0.0944
-2026-12-03,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1617.5855,1750.6,5.9847,5.5575,6.1641,-0.0984
-2026-12-04,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1617.5855,1750.6,5.9847,5.5575,6.1641,-0.0984
+2026-12-03,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1618.8328,1750.6,5.9847,5.5575,6.1641,-0.0984
+2026-12-04,listerine,Enjuague Listerine antisarro 500 ml,Higiene,unidad,marca,9729.0,36.89,1619.0835,1750.6,5.9847,5.5575,6.1641,-0.0984
 2026-11-30,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,12239.25,32.19,1608.4695,1751.3,5.9847,6.9887,5.3787,0.2993
 2026-12-01,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,12239.25,32.19,1619.2463,1752.6,5.9847,6.9835,5.3787,0.2984
 2026-12-02,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,16319.0,32.19,1617.5855,1742.9,5.9847,9.3631,5.3787,0.7408
-2026-12-03,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,16319.0,27.36,1617.5855,1750.6,5.9847,9.3219,4.5717,1.0391
-2026-12-04,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,16319.0,27.36,1617.5855,1750.6,5.9847,9.3219,4.5717,1.0391
+2026-12-03,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,16319.0,27.36,1618.8328,1750.6,5.9847,9.3219,4.5717,1.0391
+2026-12-04,gillette,Máquina Gillette Mach3 Sensitive,Higiene,unidad,codigo,16319.0,27.36,1619.0835,1750.6,5.9847,9.3219,4.5717,1.0391
