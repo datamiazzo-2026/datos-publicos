@@ -1,138 +1,138 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-04T21:19:30+00:00",
+ "actualizado": "2026-12-05T04:49:36+00:00",
  "faltan": [],
  "dolar_futuro": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "fuente": {
    "nombre": "A3 Mercados (Matba-Rofex)",
    "web": "https://www.a3mercados.com.ar/",
    "via": "API pública de A3 (apicem.matbarofex.com.ar)"
   },
   "spot_a3500": {
-   "fecha": "2026-12-03",
-   "valor": 1618.8328
+   "fecha": "2026-12-04",
+   "valor": 1619.0835
   },
   "contratos": [
    {
     "ticker": "DLR122026",
     "vencimiento": "2026-12-30",
-    "ajuste": 1639.0,
-    "volumen": 1260994.0,
-    "interes_abierto": 2382199.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 27,
-    "tna_implicita": 16.84
+    "ajuste": 1640.5,
+    "volumen": 674454.0,
+    "interes_abierto": 2270286.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 26,
+    "tna_implicita": 18.57
    },
    {
     "ticker": "DLR012027",
     "vencimiento": "2027-01-29",
-    "ajuste": 1673.0,
-    "volumen": 560691.0,
-    "interes_abierto": 919369.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 57,
-    "tna_implicita": 21.43
+    "ajuste": 1675.5,
+    "volumen": 556191.0,
+    "interes_abierto": 915194.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 56,
+    "tna_implicita": 22.71
    },
    {
     "ticker": "DLR022027",
     "vencimiento": "2027-02-26",
-    "ajuste": 1707.0,
-    "volumen": 14009.0,
-    "interes_abierto": 271634.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 85,
-    "tna_implicita": 23.39
+    "ajuste": 1710.5,
+    "volumen": 40332.0,
+    "interes_abierto": 280984.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 84,
+    "tna_implicita": 24.53
    },
    {
     "ticker": "DLR032027",
     "vencimiento": "2027-03-31",
-    "ajuste": 1745.0,
-    "volumen": 4112.0,
-    "interes_abierto": 290035.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 118,
-    "tna_implicita": 24.11
+    "ajuste": 1750.5,
+    "volumen": 8744.0,
+    "interes_abierto": 292058.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 117,
+    "tna_implicita": 25.32
    },
    {
     "ticker": "DLR042027",
     "vencimiento": "2027-04-30",
-    "ajuste": 1783.0,
-    "volumen": 21519.0,
-    "interes_abierto": 209429.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 148,
-    "tna_implicita": 25.01
+    "ajuste": 1785.5,
+    "volumen": 8292.0,
+    "interes_abierto": 208461.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 147,
+    "tna_implicita": 25.52
    },
    {
     "ticker": "DLR052027",
     "vencimiento": "2027-05-31",
-    "ajuste": 1820.5,
-    "volumen": 1622.0,
-    "interes_abierto": 162727.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 179,
-    "tna_implicita": 25.4
+    "ajuste": 1828.5,
+    "volumen": 856.0,
+    "interes_abierto": 163288.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 178,
+    "tna_implicita": 26.52
    },
    {
     "ticker": "DLR062027",
     "vencimiento": "2027-06-30",
-    "ajuste": 1858.5,
-    "volumen": 509.0,
-    "interes_abierto": 25145.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 209,
-    "tna_implicita": 25.86
+    "ajuste": 1869.0,
+    "volumen": 1271.0,
+    "interes_abierto": 25174.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 208,
+    "tna_implicita": 27.09
    },
    {
     "ticker": "DLR072027",
     "vencimiento": "2027-07-30",
-    "ajuste": 1900.0,
-    "volumen": 465.0,
-    "interes_abierto": 22246.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 239,
-    "tna_implicita": 26.53
+    "ajuste": 1906.5,
+    "volumen": 1506.0,
+    "interes_abierto": 22569.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 238,
+    "tna_implicita": 27.22
    },
    {
     "ticker": "DLR082027",
     "vencimiento": "2027-08-31",
-    "ajuste": 1946.0,
-    "volumen": 9509.0,
-    "interes_abierto": 61245.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 271,
-    "tna_implicita": 27.22
+    "ajuste": 1955.0,
+    "volumen": 69.0,
+    "interes_abierto": 61233.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 270,
+    "tna_implicita": 28.05
    },
    {
     "ticker": "DLR092027",
     "vencimiento": "2027-09-30",
-    "ajuste": 1996.0,
-    "volumen": 115.0,
-    "interes_abierto": 5162.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 301,
-    "tna_implicita": 28.25
+    "ajuste": 2015.0,
+    "volumen": 112.0,
+    "interes_abierto": 5262.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 300,
+    "tna_implicita": 29.75
    },
    {
     "ticker": "DLR102027",
     "vencimiento": "2027-10-29",
-    "ajuste": 2072.0,
-    "volumen": 1012.0,
-    "interes_abierto": 1151.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 330,
-    "tna_implicita": 30.96
+    "ajuste": 2100.0,
+    "volumen": 3092.0,
+    "interes_abierto": 4177.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 329,
+    "tna_implicita": 32.95
    },
    {
     "ticker": "DLR112027",
     "vencimiento": "2027-11-30",
-    "ajuste": 2177.0,
-    "volumen": 0.0,
-    "interes_abierto": 4574.0,
-    "fecha_datos": "2026-12-03",
-    "dias": 362,
-    "tna_implicita": 34.77
+    "ajuste": 2200.0,
+    "volumen": 117.0,
+    "interes_abierto": 4577.0,
+    "fecha_datos": "2026-12-04",
+    "dias": 361,
+    "tna_implicita": 36.28
    }
   ]
  },
@@ -205,161 +205,161 @@
      "tir": 27.945,
      "duration": 0.0128,
      "precio": 322.73,
-     "paridad": 1.001,
+     "paridad": 0.9981,
      "descripcion": "Bono CER - vto. 12/2026"
     },
     {
      "ticker": "TZXM7",
      "familia": "BONO-CER",
      "vencimiento": "2027-03-31",
-     "tna": 2.5051,
-     "tir": 2.534,
-     "duration": 0.2993,
+     "tna": 3.4628,
+     "tir": 3.5183,
+     "duration": 0.2964,
      "precio": 240,
-     "paridad": 0.9923,
+     "paridad": 0.9895,
      "descripcion": "Bono CER - vto. 03/2027"
     },
     {
      "ticker": "TZXA7",
      "familia": "LETRAS-CER",
      "vencimiento": "2027-04-30",
-     "tna": 2.1198,
-     "tir": 2.1406,
-     "duration": 0.3809,
+     "tna": 2.8681,
+     "tir": 2.9061,
+     "duration": 0.3781,
      "precio": 132.95,
-     "paridad": 0.9918,
+     "paridad": 0.9889,
      "descripcion": "Bono CER - vto. 04/2027"
     },
     {
      "ticker": "TZXY7",
      "familia": "LETRAS-CER",
      "vencimiento": "2027-05-31",
-     "tna": 4.0591,
-     "tir": 4.1354,
-     "duration": 0.4552,
+     "tna": 4.6656,
+     "tir": 4.7667,
+     "duration": 0.4524,
      "precio": 129.95,
-     "paridad": 0.981,
+     "paridad": 0.9782,
      "descripcion": "Bono CER - vto. 05/2027"
     },
     {
      "ticker": "TZX27",
      "familia": "BONO-CER",
      "vencimiento": "2027-06-30",
-     "tna": 4.0007,
-     "tir": 4.0749,
-     "duration": 0.5344,
+     "tna": 4.5254,
+     "tir": 4.6205,
+     "duration": 0.5316,
      "precio": 426.5,
-     "paridad": 0.978,
+     "paridad": 0.9752,
      "descripcion": "Bono CER - vto. 06/2027"
     },
     {
      "ticker": "TZXS7",
      "familia": "LETRAS-CER",
      "vencimiento": "2027-09-30",
-     "tna": 5.7335,
-     "tir": 5.8865,
-     "duration": 0.7633,
+     "tna": 6.093,
+     "tir": 6.2661,
+     "duration": 0.7606,
      "precio": 115.4,
-     "paridad": 0.9549,
+     "paridad": 0.9521,
      "descripcion": "Bono CER - vto. 09/2027"
     },
     {
      "ticker": "TZXO7",
      "familia": "BONO-CER",
      "vencimiento": "2027-10-29",
-     "tna": 6.2136,
-     "tir": 6.3936,
-     "duration": 0.8343,
+     "tna": 6.5413,
+     "tir": 6.741,
+     "duration": 0.8316,
      "precio": 104.5,
-     "paridad": 0.9465,
+     "paridad": 0.9438,
      "descripcion": "Bono CER - vto. 10/2027"
     },
     {
      "ticker": "TZXD7",
      "familia": "BONO-CER",
      "vencimiento": "2027-12-15",
-     "tna": 8.955,
-     "tir": 9.3318,
-     "duration": 0.9297,
+     "tna": 9.2436,
+     "tir": 9.6454,
+     "duration": 0.927,
      "precio": 294.45,
-     "paridad": 0.9133,
+     "paridad": 0.9107,
      "descripcion": "Bono CER - vto. 12/2027"
     },
     {
      "ticker": "TZXM8",
      "familia": "LETRAS-CER",
      "vencimiento": "2028-03-31",
-     "tna": 10.5756,
-     "tir": 11.1036,
-     "duration": 1.1781,
+     "tna": 10.7985,
+     "tir": 11.3493,
+     "duration": 1.1755,
      "precio": 105.3,
-     "paridad": 0.8713,
+     "paridad": 0.8688,
      "descripcion": "Bono CER - vto. 03/2028"
     },
     {
      "ticker": "TZX28",
      "familia": "BONO-CER",
      "vencimiento": "2028-06-30",
-     "tna": 11.1858,
-     "tir": 11.7775,
-     "duration": 1.3934,
+     "tna": 11.3743,
+     "tir": 11.9864,
+     "duration": 1.3908,
      "precio": 366.65,
-     "paridad": 0.8408,
+     "paridad": 0.8383,
      "descripcion": "Bono CER - vto. 06/2028"
     },
     {
      "ticker": "TZXS8",
      "familia": "LETRAS-CER",
      "vencimiento": "2028-09-29",
-     "tna": 10.9562,
-     "tir": 11.5235,
-     "duration": 1.6196,
+     "tna": 11.1178,
+     "tir": 11.7022,
+     "duration": 1.617,
      "precio": 99.25,
-     "paridad": 0.8212,
+     "paridad": 0.8189,
      "descripcion": "Bono CER - vto. 09/2028"
     },
     {
      "ticker": "TX28",
      "familia": "BONO-CER",
      "vencimiento": "2028-11-09",
-     "tna": 9.4604,
-     "tir": 9.8816,
-     "duration": 1.0775,
+     "tna": 9.7191,
+     "tir": 10.164,
+     "duration": 1.0752,
      "precio": 1431,
-     "paridad": 0.9212,
+     "paridad": 0.9185,
      "descripcion": "Bono CER - vto. 11/2028"
     },
     {
      "ticker": "TZXD8",
      "familia": "BONO-CER",
      "vencimiento": "2028-12-15",
-     "tna": 10.8444,
-     "tir": 11.3999,
-     "duration": 1.8102,
+     "tna": 10.9892,
+     "tir": 11.5599,
+     "duration": 1.8076,
      "precio": 88.81,
-     "paridad": 0.8044,
+     "paridad": 0.8021,
      "descripcion": "Bono CER - vto. 12/2028"
     },
     {
      "ticker": "TZXM9",
      "familia": "LETRAS-CER",
      "vencimiento": "2029-03-28",
-     "tna": 9.969,
-     "tir": 10.4373,
-     "duration": 2.0814,
+     "tna": 10.0958,
+     "tir": 10.5764,
+     "duration": 2.0788,
      "precio": 96.2,
-     "paridad": 0.796,
+     "paridad": 0.7937,
      "descripcion": "Bono CER - vto. 03/2029"
     },
     {
      "ticker": "TX31",
      "familia": "BONO-CER",
      "vencimiento": "2031-11-30",
-     "tna": 12.5868,
-     "tir": 13.3389,
-     "duration": 2.2694,
+     "tna": 12.7079,
+     "tir": 13.4749,
+     "duration": 2.2657,
      "precio": 1447,
-     "paridad": 0.7763,
+     "paridad": 0.7741,
      "descripcion": "Bono CER - vto. 11/2031"
     }
    ]
@@ -705,33 +705,33 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-04",
-   "valor": 1662.3,
+   "fecha": "2026-12-05",
+   "valor": 1659.4,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 1581.1
+    "fecha": "2026-11-05",
+    "valor": 1588.6
    }
   },
   "dolar_ccl": {
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-04",
-   "valor": 1750.6,
+   "fecha": "2026-12-05",
+   "valor": 1749.1,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 1668.8
+    "fecha": "2026-11-05",
+    "valor": 1680.4
    }
   },
   "riesgo_pais": {
    "nombre": "Riesgo país (EMBI, JP Morgan)",
    "unidad": "puntos básicos",
    "fuente": "ArgentinaDatos (JP Morgan EMBI)",
-   "fecha": "2026-12-03",
-   "valor": 984.0,
+   "fecha": "2026-12-04",
+   "valor": 923.0,
    "hace_un_mes": {
-    "fecha": "2026-11-03",
-    "valor": 831.0
+    "fecha": "2026-11-04",
+    "valor": 852.0
    }
   },
   "macro_rem_ipc_12m": {
@@ -749,33 +749,33 @@
    "nombre": "Tasa BADLAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-02",
-   "valor": 22.4375,
+   "fecha": "2026-12-03",
+   "valor": 23.5625,
    "hace_un_mes": {
-    "fecha": "2026-11-02",
-    "valor": 22.3125
+    "fecha": "2026-11-03",
+    "valor": 22.75
    }
   },
   "macro_tasa_tamar": {
    "nombre": "Tasa TAMAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-02",
-   "valor": 24.125,
+   "fecha": "2026-12-03",
+   "valor": 24.75,
    "hace_un_mes": {
-    "fecha": "2026-11-02",
-    "valor": 23.9375
+    "fecha": "2026-11-03",
+    "valor": 24
    }
   },
   "macro_tasa_plazo_fijo": {
    "nombre": "Tasa de plazo fijo a 30 días",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-02",
-   "valor": 20.3,
+   "fecha": "2026-12-03",
+   "valor": 21.67,
    "hace_un_mes": {
-    "fecha": "2026-11-02",
-    "valor": 21.61
+    "fecha": "2026-11-03",
+    "valor": 22.12
    }
   },
   "tasa_adelantos_cc": {
