@@ -254,15 +254,6 @@
    "unidad": "TIR en %",
    "fecha": "2026-12-04"
   },
-  "TTD26_CAP": {
-   "tir": -516.6703,
-   "tasa": "tna",
-   "duration": 14.1407,
-   "vencimiento": "2026-12-15",
-   "serie": "tasa_fija",
-   "unidad": "TNA en %",
-   "fecha": "2026-12-04"
-  },
   "T15E7": {
    "tir": 25.0847,
    "tasa": "tna",
