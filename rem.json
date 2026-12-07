@@ -1,7 +1,7 @@
 {
   "fuente": "BCRA - REM (relevamiento-expectativas-mercado-historico.xlsx, hoja Base de Datos Completa, promedio de todos los participantes)",
   "fecha_relevamiento": "2026-11-30",
-  "actualizado": "2026-12-07T20:23:16.729184+00:00",
+  "actualizado": "2026-12-07T22:18:01.146592+00:00",
   "variables": {
     "inflacion": {
       "nombre": "Precios minoristas (IPC nivel general; INDEC)",
