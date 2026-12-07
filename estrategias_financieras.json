@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-06T21:02:45+00:00",
+ "actualizado": "2026-12-07T04:41:08+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-04",
@@ -140,7 +140,7 @@
   "tasa_fija": {
    "nombre": "Bonos en pesos a tasa fija (LECAP y BONCAP)",
    "unidad": "TNA en %",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "bonistas.com",
    "tasa": "tna",
    "instrumentos": [
@@ -193,7 +193,7 @@
   "cer": {
    "nombre": "Bonos en pesos que ajustan por CER",
    "unidad": "TIR real (sobre CER) en %",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -367,7 +367,7 @@
   "dollar_linked": {
    "nombre": "Bonos dollar linked",
    "unidad": "TIR en %",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -431,7 +431,7 @@
   "soberanos": {
    "nombre": "Bonos soberanos ley argentina y BOPREAL (en dólares)",
    "unidad": "TIR en dólares en %",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -705,21 +705,21 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "valor": 1659.4,
    "hace_un_mes": {
-    "fecha": "2026-11-06",
-    "valor": 1588.0
+    "fecha": "2026-11-07",
+    "valor": 1587.9
    }
   },
   "dolar_ccl": {
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "valor": 1749.1,
    "hace_un_mes": {
-    "fecha": "2026-11-06",
+    "fecha": "2026-11-07",
     "valor": 1664.9
    }
   },
