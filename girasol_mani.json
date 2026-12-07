@@ -5139,7 +5139,7 @@
   "fecha_fob": "2026-12-03"
  },
  "mani": {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-07",
   "disponible_industria_ars": 795250.0,
   "disponible_runner_ars": 1098103.0,
   "disponible_runner_usd": 684.0,
@@ -6226,6 +6226,6 @@
   ],
   "industria_estimado": true
  },
- "actualizado": "2026-12-07T04:42:51+00:00",
+ "actualizado": "2026-12-07T14:19:52+00:00",
  "fuente": "Central de datos DATA Miazzo (BCR, Cámara Arbitral de Rosario, Bolsa de Cereales de Córdoba, BCRA, USDA)"
 }
