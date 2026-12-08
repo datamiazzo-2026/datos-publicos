@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-08T02:42:51+00:00",
+ "actualizado": "2026-12-08T08:41:09+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-04",
@@ -140,7 +140,7 @@
   "tasa_fija": {
    "nombre": "Bonos en pesos a tasa fija (LECAP y BONCAP)",
    "unidad": "TNA en %",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "fuente": "bonistas.com",
    "tasa": "tna",
    "instrumentos": [
@@ -193,7 +193,7 @@
   "cer": {
    "nombre": "Bonos en pesos que ajustan por CER",
    "unidad": "TIR real (sobre CER) en %",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -367,7 +367,7 @@
   "dollar_linked": {
    "nombre": "Bonos dollar linked",
    "unidad": "TIR en %",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -431,7 +431,7 @@
   "soberanos": {
    "nombre": "Bonos soberanos ley argentina y BOPREAL (en dólares)",
    "unidad": "TIR en dólares en %",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "fuente": "bonistas.com",
    "tasa": "tir",
    "instrumentos": [
@@ -705,10 +705,10 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-07",
-   "valor": 1659.4,
+   "fecha": "2026-12-08",
+   "valor": 1662.9,
    "hace_un_mes": {
-    "fecha": "2026-11-07",
+    "fecha": "2026-11-08",
     "valor": 1587.9
    }
   },
@@ -716,10 +716,10 @@
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "valor": 1749.1,
    "hace_un_mes": {
-    "fecha": "2026-11-07",
+    "fecha": "2026-11-08",
     "valor": 1664.9
    }
   },
@@ -727,11 +727,11 @@
    "nombre": "Riesgo país (EMBI, JP Morgan)",
    "unidad": "puntos básicos",
    "fuente": "ArgentinaDatos (JP Morgan EMBI)",
-   "fecha": "2026-12-04",
-   "valor": 923.0,
+   "fecha": "2026-12-07",
+   "valor": 951.0,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 852.0
+    "fecha": "2026-11-06",
+    "valor": 939.0
    }
   },
   "macro_rem_ipc_12m": {
