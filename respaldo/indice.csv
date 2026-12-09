@@ -167,7 +167,7 @@ brent,Petróleo Brent,USD por barril,D,FRED (Reserva Federal de St. Louis),https
 nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-07,23826.04,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/SP500,2016-12-08,2026-12-07,7222.54,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DTWEXBGS,2015-01-02,2026-12-04,124.5892,Internacional diario,,internacional_diario.csv
-ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DGS10,2015-01-02,2026-12-04,5.01,Internacional diario,,internacional_diario.csv
+ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DGS10,2015-01-02,2026-12-07,5.01,Internacional diario,,internacional_diario.csv
 copper,Cobre (FMI),USD por tonelada,M,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/PCOPPUSDM,2015-01-01,2026-10-01,14507.9736363636,Internacional mensual,,internacional_mensual.csv
 soybean,Soja (FMI),USD por tonelada,M,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/PSOYBUSDM,2015-01-01,2026-10-01,458.8316234249,Internacional mensual,,internacional_mensual.csv
 pizarra_bahia_blanca_girasol_usd,Pizarra Bahía Blanca - girasol,USD por tonelada,D,Cámara Arbitral de Bahía Blanca (vía Bolsa de Cereales de Córdoba),https://www.bccba.org.ar/,2026-11-18,2026-11-19,470.0,Granos pizarra,,granos_pizarra.csv
