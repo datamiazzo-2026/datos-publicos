@@ -1050,6 +1050,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,maiz,24/25,29002.0,30869.6,37077.4,,,49000.0,Bolsa de Cereales de Buenos Aires
 2026-11-18,maiz,24/25,29002.0,30870.2,37070.7,,,49000.0,Bolsa de Cereales de Buenos Aires
 2026-11-25,maiz,24/25,29002.0,30872.6,37073.1,,,49000.0,Bolsa de Cereales de Buenos Aires
+2026-12-02,maiz,24/25,29002.0,30875.5,37076.0,,,49000.0,Bolsa de Cereales de Buenos Aires
 2025-05-28,maiz,25/26,0.0,482.2,482.2,,,64000.0,Bolsa de Cereales de Buenos Aires
 2025-06-04,maiz,25/26,0.0,653.0,653.0,,,64000.0,Bolsa de Cereales de Buenos Aires
 2025-06-11,maiz,25/26,0.0,676.8,676.8,,,64000.0,Bolsa de Cereales de Buenos Aires
@@ -1129,6 +1130,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,maiz,25/26,40587.0,43904.0,48411.7,,,64000.0,Bolsa de Cereales de Buenos Aires
 2026-11-18,maiz,25/26,41350.0,44489.3,49019.6,,,64000.0,Bolsa de Cereales de Buenos Aires
 2026-11-25,maiz,25/26,41453.0,44842.7,49373.0,,,64000.0,Bolsa de Cereales de Buenos Aires
+2026-12-02,maiz,25/26,42151.0,45355.5,49885.8,,,64000.0,Bolsa de Cereales de Buenos Aires
 2026-06-24,maiz,26/27,0.0,482.2,490.9,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-07-01,maiz,26/27,0.0,534.6,543.3,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-07-08,maiz,26/27,0.0,622.5,631.2,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
@@ -1152,6 +1154,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,maiz,26/27,1026.0,8226.5,8242.2,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-18,maiz,26/27,1126.0,8290.9,8316.7,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-25,maiz,26/27,1126.0,8400.7,8426.5,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
+2026-12-02,maiz,26/27,1126.0,8555.0,8580.8,,,66000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2018-01-03,soja,16/17,7349.0,9708.8,43792.3,,,53501.3,Bolsa de Cereales de Buenos Aires
 2018-01-10,soja,16/17,7350.0,9860.4,44582.9,,,53501.3,Bolsa de Cereales de Buenos Aires
 2018-01-17,soja,16/17,7352.0,9973.6,45108.5,,,53501.3,Bolsa de Cereales de Buenos Aires
@@ -2140,6 +2143,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,soja,24/25,12118.0,11313.7,45332.8,6037.2,26727.2,50300.0,Bolsa de Cereales de Buenos Aires
 2026-11-18,soja,24/25,12118.0,11314.2,45339.3,6037.2,26727.2,50300.0,Bolsa de Cereales de Buenos Aires
 2026-11-25,soja,24/25,12118.0,11314.2,45355.1,6037.2,26727.2,50300.0,Bolsa de Cereales de Buenos Aires
+2026-12-02,soja,24/25,12118.0,11314.3,45364.4,6037.2,26727.2,50300.0,Bolsa de Cereales de Buenos Aires
 2025-05-28,soja,25/26,0.0,1.5,128.4,0.0,0.0,50100.0,Bolsa de Cereales de Buenos Aires
 2025-06-04,soja,25/26,0.0,1.5,152.7,0.0,0.0,50100.0,Bolsa de Cereales de Buenos Aires
 2025-06-11,soja,25/26,0.0,1.5,176.4,0.0,0.0,50100.0,Bolsa de Cereales de Buenos Aires
@@ -2219,6 +2223,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,soja,25/26,6320.0,5677.3,32481.5,4222.6,20791.1,50100.0,Bolsa de Cereales de Buenos Aires
 2026-11-18,soja,25/26,6407.0,5690.4,33077.1,4354.2,21279.2,50100.0,Bolsa de Cereales de Buenos Aires
 2026-11-25,soja,25/26,6447.0,5703.6,33690.3,4465.0,22007.7,50100.0,Bolsa de Cereales de Buenos Aires
+2026-12-02,soja,25/26,6478.0,5709.2,34169.4,4623.7,22166.5,50100.0,Bolsa de Cereales de Buenos Aires
 2026-06-24,soja,26/27,0.0,1.5,260.7,0.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-07-01,soja,26/27,0.0,3.7,282.8,0.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-07-08,soja,26/27,0.0,3.9,329.6,0.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
@@ -2242,6 +2247,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,soja,26/27,0.0,468.9,2087.6,25.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-18,soja,26/27,0.0,471.8,2118.8,25.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-25,soja,26/27,0.0,475.7,2186.6,25.0,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
+2026-12-02,soja,26/27,0.0,488.8,2256.8,25.3,0.0,53600.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2018-01-03,trigo,16/17,12425.0,12900.1,17853.7,,,17600.0,Bolsa de Cereales de Buenos Aires
 2018-01-10,trigo,16/17,12425.0,12909.7,17872.6,,,17600.0,Bolsa de Cereales de Buenos Aires
 2018-01-17,trigo,16/17,12425.0,12922.3,17895.1,,,17600.0,Bolsa de Cereales de Buenos Aires
@@ -3185,6 +3191,7 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,trigo,25/26,19293.0,19164.8,23989.4,,,27800.0,Bolsa de Cereales de Buenos Aires
 2026-11-18,trigo,25/26,20380.0,19207.3,24072.2,,,27800.0,Bolsa de Cereales de Buenos Aires
 2026-11-25,trigo,25/26,21326.0,19244.1,24142.5,,,27800.0,Bolsa de Cereales de Buenos Aires
+2026-12-02,trigo,25/26,22026.0,19280.3,24215.1,,,27800.0,Bolsa de Cereales de Buenos Aires
 2026-04-29,trigo,26/27,0.0,1233.2,1233.7,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-05-06,trigo,26/27,0.0,1393.7,1395.0,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-05-13,trigo,26/27,0.0,1568.1,1570.4,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
@@ -3216,3 +3223,4 @@ fecha,cultivo,campana,djve_acumulado,total_comprado_exportador,total_comprado,dj
 2026-11-11,trigo,26/27,1103.0,5423.4,5944.3,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-18,trigo,26/27,1106.0,5701.3,6300.3,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
 2026-11-25,trigo,26/27,1906.0,6043.1,6779.1,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
+2026-12-02,trigo,26/27,2206.0,6777.9,7681.4,,,25000.0,Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal)
