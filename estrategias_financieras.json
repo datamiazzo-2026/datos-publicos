@@ -1,138 +1,138 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-10T20:25:58+00:00",
+ "actualizado": "2026-12-10T23:37:45+00:00",
  "faltan": [],
  "dolar_futuro": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "fuente": {
    "nombre": "A3 Mercados (Matba-Rofex)",
    "web": "https://www.a3mercados.com.ar/",
    "via": "API pública de A3 (apicem.matbarofex.com.ar)"
   },
   "spot_a3500": {
-   "fecha": "2026-12-09",
-   "valor": 1624.4364
+   "fecha": "2026-12-10",
+   "valor": 1628.0915
   },
   "contratos": [
    {
     "ticker": "DLR122026",
     "vencimiento": "2026-12-30",
-    "ajuste": 1639.5,
-    "volumen": 571124.0,
-    "interes_abierto": 2275091.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 21,
-    "tna_implicita": 16.12
+    "ajuste": 1642.5,
+    "volumen": 698347.0,
+    "interes_abierto": 2264615.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 20,
+    "tna_implicita": 16.15
    },
    {
     "ticker": "DLR012027",
     "vencimiento": "2027-01-29",
-    "ajuste": 1675.5,
-    "volumen": 456273.0,
-    "interes_abierto": 1026437.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 51,
-    "tna_implicita": 22.5
+    "ajuste": 1680.0,
+    "volumen": 492679.0,
+    "interes_abierto": 999803.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 50,
+    "tna_implicita": 23.27
    },
    {
     "ticker": "DLR022027",
     "vencimiento": "2027-02-26",
-    "ajuste": 1710.5,
-    "volumen": 66307.0,
-    "interes_abierto": 303416.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 79,
-    "tna_implicita": 24.48
+    "ajuste": 1715.5,
+    "volumen": 52760.0,
+    "interes_abierto": 315646.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 78,
+    "tna_implicita": 25.12
    },
    {
     "ticker": "DLR032027",
     "vencimiento": "2027-03-31",
-    "ajuste": 1750.5,
-    "volumen": 36590.0,
-    "interes_abierto": 291120.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 112,
-    "tna_implicita": 25.29
+    "ajuste": 1757.0,
+    "volumen": 63988.0,
+    "interes_abierto": 310801.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 111,
+    "tna_implicita": 26.04
    },
    {
     "ticker": "DLR042027",
     "vencimiento": "2027-04-30",
-    "ajuste": 1788.5,
-    "volumen": 21152.0,
-    "interes_abierto": 201073.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 142,
-    "tna_implicita": 25.96
+    "ajuste": 1796.5,
+    "volumen": 10098.0,
+    "interes_abierto": 199097.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 141,
+    "tna_implicita": 26.78
    },
    {
     "ticker": "DLR052027",
     "vencimiento": "2027-05-31",
-    "ajuste": 1829.5,
-    "volumen": 4110.0,
-    "interes_abierto": 166155.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 173,
-    "tna_implicita": 26.63
+    "ajuste": 1837.0,
+    "volumen": 10079.0,
+    "interes_abierto": 165965.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 172,
+    "tna_implicita": 27.23
    },
    {
     "ticker": "DLR062027",
     "vencimiento": "2027-06-30",
-    "ajuste": 1867.0,
-    "volumen": 3531.0,
-    "interes_abierto": 28704.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 203,
-    "tna_implicita": 26.85
+    "ajuste": 1877.5,
+    "volumen": 15223.0,
+    "interes_abierto": 39899.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 202,
+    "tna_implicita": 27.68
    },
    {
     "ticker": "DLR072027",
     "vencimiento": "2027-07-30",
-    "ajuste": 1908.5,
-    "volumen": 3115.0,
-    "interes_abierto": 25522.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 233,
-    "tna_implicita": 27.39
+    "ajuste": 1919.0,
+    "volumen": 3212.0,
+    "interes_abierto": 24399.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 232,
+    "tna_implicita": 28.11
    },
    {
     "ticker": "DLR082027",
     "vencimiento": "2027-08-31",
-    "ajuste": 1958.0,
-    "volumen": 343.0,
-    "interes_abierto": 60988.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 265,
-    "tna_implicita": 28.28
+    "ajuste": 1965.0,
+    "volumen": 1586.0,
+    "interes_abierto": 60838.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 264,
+    "tna_implicita": 28.61
    },
    {
     "ticker": "DLR092027",
     "vencimiento": "2027-09-30",
-    "ajuste": 2023.0,
-    "volumen": 10317.0,
-    "interes_abierto": 15422.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 295,
-    "tna_implicita": 30.36
+    "ajuste": 2030.0,
+    "volumen": 16169.0,
+    "interes_abierto": 10938.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 294,
+    "tna_implicita": 30.65
    },
    {
     "ticker": "DLR102027",
     "vencimiento": "2027-10-29",
-    "ajuste": 2114.5,
-    "volumen": 23.0,
-    "interes_abierto": 4180.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 324,
-    "tna_implicita": 33.99
+    "ajuste": 2140.0,
+    "volumen": 195.0,
+    "interes_abierto": 4314.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 323,
+    "tna_implicita": 35.53
    },
    {
     "ticker": "DLR112027",
     "vencimiento": "2027-11-30",
-    "ajuste": 2214.0,
-    "volumen": 10011.0,
-    "interes_abierto": 14588.0,
-    "fecha_datos": "2026-12-09",
-    "dias": 356,
-    "tna_implicita": 37.21
+    "ajuste": 2218.0,
+    "volumen": 15062.0,
+    "interes_abierto": 9631.0,
+    "fecha_datos": "2026-12-10",
+    "dias": 355,
+    "tna_implicita": 37.25
    }
   ]
  },
@@ -683,8 +683,8 @@
    "nombre": "Dólar mayorista (Comunicación A 3500)",
    "unidad": "ARS por USD",
    "fuente": "BCRA",
-   "fecha": "2026-12-09",
-   "valor": 1624.4364,
+   "fecha": "2026-12-10",
+   "valor": 1628.0915,
    "hace_un_mes": {
     "fecha": "2026-11-05",
     "valor": 1545.3974
@@ -694,8 +694,8 @@
    "nombre": "Dólar oficial minorista (BNA, promedio)",
    "unidad": "ARS por USD",
    "fuente": "BCRA",
-   "fecha": "2026-12-09",
-   "valor": 1647.32,
+   "fecha": "2026-12-10",
+   "valor": 1653.75,
    "hace_un_mes": {
     "fecha": "2026-11-05",
     "valor": 1571.84
@@ -749,66 +749,66 @@
    "nombre": "Tasa BADLAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 22.0625,
+   "fecha": "2026-12-09",
+   "valor": 22.375,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 21.5
+    "fecha": "2026-11-05",
+    "valor": 22.5
    }
   },
   "macro_tasa_tamar": {
    "nombre": "Tasa TAMAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 24.5625,
+   "fecha": "2026-12-09",
+   "valor": 24.75,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 23.5625
+    "fecha": "2026-11-05",
+    "valor": 24.125
    }
   },
   "macro_tasa_plazo_fijo": {
    "nombre": "Tasa de plazo fijo a 30 días",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 20.72,
+   "fecha": "2026-12-09",
+   "valor": 21.17,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 21.18
+    "fecha": "2026-11-05",
+    "valor": 21.62
    }
   },
   "tasa_adelantos_cc": {
    "nombre": "Tasa de adelantos en cuenta corriente a empresas (1 a 7 días, $10 M o más)",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 28.87,
+   "fecha": "2026-12-09",
+   "valor": 28.12,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 25.65
+    "fecha": "2026-11-05",
+    "valor": 27.86
    }
   },
   "tasa_pases_terceros_1d": {
    "nombre": "Tasa de pases entre terceros a 1 día",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 25.98,
+   "fecha": "2026-12-09",
+   "valor": 23.99,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 22.06
+    "fecha": "2026-11-05",
+    "valor": 31.98
    }
   },
   "tasa_badlar_privados": {
    "nombre": "Tasa BADLAR de bancos privados (depósitos a plazo de $1 M o más, 30 a 35 días)",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-04",
-   "valor": 22.0625,
+   "fecha": "2026-12-09",
+   "valor": 22.375,
    "hace_un_mes": {
-    "fecha": "2026-11-04",
-    "valor": 21.5
+    "fecha": "2026-11-05",
+    "valor": 22.5
    }
   }
  }
