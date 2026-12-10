@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-10T03:46:27+00:00",
+ "actualizado": "2026-12-10T11:40:32+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-09",
@@ -706,7 +706,7 @@
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
    "fecha": "2026-12-09",
-   "valor": 1662.9,
+   "valor": 1674.4,
    "hace_un_mes": {
     "fecha": "2026-11-09",
     "valor": 1587.9
@@ -717,7 +717,7 @@
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
    "fecha": "2026-12-09",
-   "valor": 1749.1,
+   "valor": 1755.2,
    "hace_un_mes": {
     "fecha": "2026-11-09",
     "valor": 1664.9
@@ -727,11 +727,11 @@
    "nombre": "Riesgo país (EMBI, JP Morgan)",
    "unidad": "puntos básicos",
    "fuente": "ArgentinaDatos (JP Morgan EMBI)",
-   "fecha": "2026-12-08",
-   "valor": 898.0,
+   "fecha": "2026-12-09",
+   "valor": 911.0,
    "hace_un_mes": {
-    "fecha": "2026-11-06",
-    "valor": 939.0
+    "fecha": "2026-11-09",
+    "valor": 873.0
    }
   },
   "macro_rem_ipc_12m": {
