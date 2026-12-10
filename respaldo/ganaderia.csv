@@ -11917,6 +11917,7 @@ fecha,parte,serie,valor
 2026-08,consumidor,asado,17650.0
 2026-09,consumidor,asado,17869.0
 2026-10,consumidor,asado,17744.0
+2026-11,consumidor,asado,17162.0
 2007-01,consumidor,cuadril,10.98
 2007-02,consumidor,cuadril,10.97
 2007-03,consumidor,cuadril,11.27
@@ -12153,6 +12154,7 @@ fecha,parte,serie,valor
 2026-08,consumidor,cuadril,20958.0
 2026-09,consumidor,cuadril,21601.0
 2026-10,consumidor,cuadril,21509.0
+2026-11,consumidor,cuadril,21382.0
 2007-01,consumidor,pechito,10.16
 2007-02,consumidor,pechito,10.03
 2007-03,consumidor,pechito,10.04
@@ -12389,6 +12391,7 @@ fecha,parte,serie,valor
 2026-08,consumidor,pechito,9235.0
 2026-09,consumidor,pechito,9388.0
 2026-10,consumidor,pechito,9391.0
+2026-11,consumidor,pechito,9355.0
 2007-01,consumidor,pollo,4.44
 2007-02,consumidor,pollo,4.27
 2007-03,consumidor,pollo,4.25
@@ -12625,6 +12628,7 @@ fecha,parte,serie,valor
 2026-08,consumidor,pollo,4934.0
 2026-09,consumidor,pollo,4954.0
 2026-10,consumidor,pollo,4966.0
+2026-11,consumidor,pollo,4924.0
 2025-10,granos,maiz,249839.941176
 2025-11,granos,maiz,247299.727273
 2025-12,granos,maiz,264763.875
