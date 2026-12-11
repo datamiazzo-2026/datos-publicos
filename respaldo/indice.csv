@@ -167,7 +167,7 @@ macro_resultado_financiero_pbi,"Resultado financiero, % del PBI",pct,Q,Secretar�
 macro_resultado_primario,Resultado primario,mmars,M,Secretaría de Hacienda (IMIG),https://www.argentina.gob.ar/economia/sechacienda/infoestadistica,2016-01-01,2026-10-01,1931.1563,Fiscal,,fiscal.csv
 macro_resultado_primario_pbi,"Resultado primario, % del PBI",pct,Q,Secretaría de Hacienda (IMIG) e INDEC,https://www.argentina.gob.ar/economia/sechacienda/noticias,2016-10-01,2026-04-01,1.157687,Fiscal,,fiscal.csv
 brent,Petróleo Brent,USD por barril,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DCOILBRENTEU,2015-01-02,2026-12-08,101.36,Internacional diario,,internacional_diario.csv
-nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-09,24063.38,Internacional diario,,internacional_diario.csv
+nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-10,23334.34,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/SP500,2016-12-12,2026-12-09,7258.07,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DTWEXBGS,2015-01-02,2026-12-04,124.5892,Internacional diario,,internacional_diario.csv
 ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DGS10,2015-01-02,2026-12-09,4.92,Internacional diario,,internacional_diario.csv
@@ -294,7 +294,7 @@ bonos_cer_largos,"Bonos CER largos en pesos (Discount, Par y Cuasipar)",TIR real
 bonos_dollar_linked,Bonos dollar linked,TIR en %,D,bonistas.com,https://bonistas.com/,2026-11-16,2026-12-11,3.4764,Bonos dollar linked,una columna por instrumento (tir),bonos_dollar_linked.csv
 bonos_lecap,LECAP serie S (tasa fija capitalizable),TNA en %,D,data912.com (precios de cierre de BYMA) y Secretaría de Finanzas (condiciones de emisión),https://data912.com/,2026-12-02,2026-12-11,26.7769,LECAP serie S,una columna por instrumento (tna),lecap_serie_s.csv
 bonos_soberanos,Bonos soberanos ley argentina y BOPREAL (en dólares),TIR en dólares en %,D,bonistas.com,https://bonistas.com/,2026-11-16,2026-12-11,14.0205,Bonos soberanos USD,una columna por instrumento (tir),bonos_soberanos_usd.csv
-bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,https://bonistas.com/,2026-11-16,2026-12-11,28.6123,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
+bonos_tasa_fija,Bonos en pesos a tasa fija (LECAP y BONCAP),TNA en %,D,bonistas.com,https://bonistas.com/,2026-11-16,2026-12-11,28.0318,Bonos tasa fija,una columna por instrumento (tna),bonos_tasa_fija.csv
 dolar_futuro_curva,Curva de dólar futuro (A3),pesos por dólar (precio de ajuste),D,A3 Mercados (Matba-Rofex),https://www.a3mercados.com.ar/,2026-11-16,2026-12-10,1642.5,Dolar futuro,una columna por instrumento (ajuste),dolar_futuro.csv
 tasas_financiamiento,Tasas de financiamiento (carga manual por informe),TNA en %,M,DATA Miazzo (carga manual),,2026-09-14,2026-12-09,28.549999999999997,Tasas financiamiento,una columna por instrumento (tna),tasas_financiamiento.csv
 futuros_a3_hist,Futuros A3 por contrato,USD/t,D,A3 Mercados (ajustes),https://www.a3mercados.com.ar/,2023-11-01,2026-12-10,,Futuros A3 por contrato,"107 contratos, una columna por contrato",futuros_a3_por_contrato.csv
