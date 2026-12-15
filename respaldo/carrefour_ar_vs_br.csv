@@ -62,7 +62,7 @@ dia,id,producto,sector,unidad,calidad,ar_ars,br_brl,tc_oficial,tc_ccl,brl_usd,ar
 2026-12-12,avena,Avena Quaker,Almacén,kg,equivalente,,34.2,1629.1393,1761.2,5.7299,,5.9687,
 2026-12-13,avena,Avena Quaker,Almacén,kg,equivalente,,34.2,1629.1393,1761.2,5.7299,,5.9687,
 2026-12-14,avena,Avena Quaker,Almacén,kg,equivalente,,34.2,1629.4082,1761.2,5.7299,,5.9687,
-2026-12-15,avena,Avena Quaker,Almacén,kg,equivalente,,34.2,1629.4082,1761.2,5.7299,,5.9687,
+2026-12-15,avena,Avena Quaker,Almacén,kg,equivalente,7188.16,34.2,1629.4082,1761.2,5.7299,4.0814,5.9687,-0.3162
 2026-11-30,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,87700.0,234.9,1608.4695,1752.6,5.5675,50.0399,42.1913,0.186
 2026-12-01,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,87700.0,234.9,1619.2463,1742.9,5.5697,50.3184,42.1746,0.1931
 2026-12-02,cafe_instantaneo,Café instantáneo Nescafé,Almacén,kg,equivalente,48235.0,234.9,1617.5855,1750.6,5.5865,27.5534,42.0478,-0.3447
