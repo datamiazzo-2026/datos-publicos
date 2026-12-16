@@ -1247,6 +1247,7 @@ fecha,parte,serie,valor
 2026-08,bovino,estacional / series / novillo / actual,0.939
 2026-09,bovino,estacional / series / novillo / actual,0.8957
 2026-10,bovino,estacional / series / novillo / actual,0.8675
+2026-11,bovino,estacional / series / novillo / actual,0.8627
 2025-01,bovino,estacional / series / novillo / promedio,0.9887
 2025-02,bovino,estacional / series / novillo / promedio,1.0782
 2025-03,bovino,estacional / series / novillo / promedio,1.0466
@@ -1269,6 +1270,7 @@ fecha,parte,serie,valor
 2026-08,bovino,estacional / series / novillo / promedio,0.985
 2026-09,bovino,estacional / series / novillo / promedio,0.9387
 2026-10,bovino,estacional / series / novillo / promedio,0.9456
+2026-11,bovino,estacional / series / novillo / promedio,1.005
 2025-01,bovino,estacional / series / ternero / actual,0.8676
 2025-02,bovino,estacional / series / ternero / actual,0.9354
 2025-03,bovino,estacional / series / ternero / actual,0.9513
@@ -1291,6 +1293,7 @@ fecha,parte,serie,valor
 2026-08,bovino,estacional / series / ternero / actual,0.9553
 2026-09,bovino,estacional / series / ternero / actual,0.923
 2026-10,bovino,estacional / series / ternero / actual,0.8627
+2026-11,bovino,estacional / series / ternero / actual,0.8488
 2025-01,bovino,estacional / series / ternero / promedio,0.9857
 2025-02,bovino,estacional / series / ternero / promedio,1.0272
 2025-03,bovino,estacional / series / ternero / promedio,1.0023
@@ -1313,6 +1316,7 @@ fecha,parte,serie,valor
 2026-08,bovino,estacional / series / ternero / promedio,0.9808
 2026-09,bovino,estacional / series / ternero / promedio,0.9964
 2026-10,bovino,estacional / series / ternero / promedio,0.9956
+2026-11,bovino,estacional / series / ternero / promedio,1.0227
 2019-11,bovino,expoCortes / series / 16 cortes Chile,5500.0
 2019-12,bovino,expoCortes / series / 16 cortes Chile,5500.0
 2020-01,bovino,expoCortes / series / 16 cortes Chile,5500.0
@@ -12784,6 +12788,7 @@ fecha,parte,serie,valor
 2026-08,indec,asado,16736.73
 2026-09,indec,asado,16836.34
 2026-10,indec,asado,16957.55
+2026-11,indec,asado,16934.29
 2015-01,indec,ipc,63.348743632092685
 2015-02,indec,ipc,64.07276588661139
 2015-03,indec,ipc,64.67423628405308
@@ -12926,6 +12931,7 @@ fecha,parte,serie,valor
 2026-08,indec,ipc,12276.766
 2026-09,indec,ipc,12514.1508
 2026-10,indec,ipc,12785.9321
+2026-11,indec,ipc,12980.678
 2017-12,indec,ipc_ia,24.8
 2018-01,indec,ipc_ia,25.0
 2018-02,indec,ipc_ia,25.4
@@ -13033,6 +13039,7 @@ fecha,parte,serie,valor
 2026-08,indec,ipc_ia,33.5
 2026-09,indec,ipc_ia,33.4
 2026-10,indec,ipc_ia,33.1
+2026-11,indec,ipc_ia,31.9
 2017-01,indec,ipc_m,1.6
 2017-02,indec,ipc_m,2.1
 2017-03,indec,ipc_m,2.4
@@ -13151,6 +13158,7 @@ fecha,parte,serie,valor
 2026-08,indec,ipc_m,1.7
 2026-09,indec,ipc_m,1.9
 2026-10,indec,ipc_m,2.2
+2026-11,indec,ipc_m,1.5
 2022-01,mep,mep,207.5224
 2022-02,mep,mep,204.9126
 2022-03,mep,mep,194.6739
