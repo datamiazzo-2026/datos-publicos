@@ -14385,6 +14385,9 @@ fecha,parte,serie,valor
 2026-07,porcino,productor / pesos,2250.0
 2026-08,porcino,productor / pesos,2250.0
 2026-09,porcino,productor / pesos,2370.0
+2026-10,porcino,productor / pesos,2370.0
+2026-11,porcino,productor / pesos,2370.0
+2026-12,porcino,productor / pesos,2370.0
 2018-01,porcino,productor / usd,1.43
 2018-02,porcino,productor / usd,1.41
 2018-03,porcino,productor / usd,1.36
@@ -14490,6 +14493,8 @@ fecha,parte,serie,valor
 2026-07,porcino,productor / usd,1.51311
 2026-08,porcino,productor / usd,1.500037
 2026-09,porcino,productor / usd,1.565507
+2026-10,porcino,productor / usd,1.554079
+2026-11,porcino,productor / usd,1.512533
 2002-03,tc,oficial,2.434737
 2002-04,tc,oficial,2.889375
 2002-05,tc,oficial,3.3395
