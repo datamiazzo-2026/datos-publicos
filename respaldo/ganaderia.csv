@@ -2178,7 +2178,8 @@ fecha,parte,serie,valor
 2026-07,bovino,expoDestino / toneladas / China,38349.42149
 2026-08,bovino,expoDestino / toneladas / China,43969.8056
 2026-09,bovino,expoDestino / toneladas / China,49429.98108
-2026-10,bovino,expoDestino / toneladas / China,58880.39341
+2026-10,bovino,expoDestino / toneladas / China,59369.10368
+2026-11,bovino,expoDestino / toneladas / China,45001.60715
 2020-01,bovino,expoDestino / toneladas / Estados Unidos,277.4
 2020-02,bovino,expoDestino / toneladas / Estados Unidos,867.8
 2020-03,bovino,expoDestino / toneladas / Estados Unidos,1221.3
@@ -2261,6 +2262,7 @@ fecha,parte,serie,valor
 2026-08,bovino,expoDestino / toneladas / Estados Unidos,10623.94498
 2026-09,bovino,expoDestino / toneladas / Estados Unidos,5369.84056
 2026-10,bovino,expoDestino / toneladas / Estados Unidos,3664.98023
+2026-11,bovino,expoDestino / toneladas / Estados Unidos,3629.67858
 2020-01,bovino,expoDestino / toneladas / Israel,2506.0
 2020-02,bovino,expoDestino / toneladas / Israel,3249.1
 2020-03,bovino,expoDestino / toneladas / Israel,2777.4
@@ -2343,6 +2345,7 @@ fecha,parte,serie,valor
 2026-08,bovino,expoDestino / toneladas / Israel,7380.21161
 2026-09,bovino,expoDestino / toneladas / Israel,5032.05395
 2026-10,bovino,expoDestino / toneladas / Israel,444.61232
+2026-11,bovino,expoDestino / toneladas / Israel,3521.27372
 2020-01,bovino,expoDestino / toneladas / UE,2820.3
 2020-02,bovino,expoDestino / toneladas / UE,3477.5
 2020-03,bovino,expoDestino / toneladas / UE,3781.7
@@ -2424,7 +2427,8 @@ fecha,parte,serie,valor
 2026-07,bovino,expoDestino / toneladas / UE,4280.18803
 2026-08,bovino,expoDestino / toneladas / UE,6907.29474
 2026-09,bovino,expoDestino / toneladas / UE,6126.54009
-2026-10,bovino,expoDestino / toneladas / UE,7141.36727
+2026-10,bovino,expoDestino / toneladas / UE,7401.01691
+2026-11,bovino,expoDestino / toneladas / UE,6189.06038
 2020-01,bovino,expoDestino / usdMiles / China,143135.1
 2020-02,bovino,expoDestino / usdMiles / China,79478.0
 2020-03,bovino,expoDestino / usdMiles / China,117408.5
@@ -2506,7 +2510,8 @@ fecha,parte,serie,valor
 2026-07,bovino,expoDestino / usdMiles / China,176884.28369
 2026-08,bovino,expoDestino / usdMiles / China,205867.43651
 2026-09,bovino,expoDestino / usdMiles / China,239293.30471
-2026-10,bovino,expoDestino / usdMiles / China,298619.2177
+2026-10,bovino,expoDestino / usdMiles / China,301565.29913
+2026-11,bovino,expoDestino / usdMiles / China,226103.3591
 2020-01,bovino,expoDestino / usdMiles / Estados Unidos,1650.9
 2020-02,bovino,expoDestino / usdMiles / Estados Unidos,4887.7
 2020-03,bovino,expoDestino / usdMiles / Estados Unidos,6218.9
@@ -2589,6 +2594,7 @@ fecha,parte,serie,valor
 2026-08,bovino,expoDestino / usdMiles / Estados Unidos,85563.87661
 2026-09,bovino,expoDestino / usdMiles / Estados Unidos,47896.21794
 2026-10,bovino,expoDestino / usdMiles / Estados Unidos,37462.16205
+2026-11,bovino,expoDestino / usdMiles / Estados Unidos,32943.92945
 2020-01,bovino,expoDestino / usdMiles / Israel,19151.4
 2020-02,bovino,expoDestino / usdMiles / Israel,23353.5
 2020-03,bovino,expoDestino / usdMiles / Israel,19687.8
@@ -2671,6 +2677,7 @@ fecha,parte,serie,valor
 2026-08,bovino,expoDestino / usdMiles / Israel,89926.10107
 2026-09,bovino,expoDestino / usdMiles / Israel,60189.65984
 2026-10,bovino,expoDestino / usdMiles / Israel,6755.8089
+2026-11,bovino,expoDestino / usdMiles / Israel,44878.5188
 2020-01,bovino,expoDestino / usdMiles / UE,25958.5
 2020-02,bovino,expoDestino / usdMiles / UE,31962.6
 2020-03,bovino,expoDestino / usdMiles / UE,37790.2
@@ -2752,7 +2759,8 @@ fecha,parte,serie,valor
 2026-07,bovino,expoDestino / usdMiles / UE,65556.24237
 2026-08,bovino,expoDestino / usdMiles / UE,96654.97463
 2026-09,bovino,expoDestino / usdMiles / UE,91481.187
-2026-10,bovino,expoDestino / usdMiles / UE,115403.71619
+2026-10,bovino,expoDestino / usdMiles / UE,119962.0616
+2026-11,bovino,expoDestino / usdMiles / UE,89177.75257
 2025-01,bovino,feedlot / encerrados,489131.728
 2025-02,bovino,feedlot / encerrados,483445.26
 2025-03,bovino,feedlot / encerrados,508281.1
