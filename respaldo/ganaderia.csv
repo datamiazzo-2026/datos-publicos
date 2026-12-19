@@ -10719,6 +10719,7 @@ fecha,parte,serie,valor
 2026-09,bovino,rosgan / novillo12,5329.43
 2026-10,bovino,rosgan / novillo12,5205.77
 2026-11,bovino,rosgan / novillo12,4791.57
+2026-12,bovino,rosgan / novillo12,5111.2
 2009-09,bovino,rosgan / pirc,856.72
 2009-10,bovino,rosgan / pirc,916.86
 2009-11,bovino,rosgan / pirc,1006.16
@@ -11305,6 +11306,7 @@ fecha,parte,serie,valor
 2026-09,bovino,rosgan / ternera,5813.33
 2026-10,bovino,rosgan / ternera,5513.05
 2026-11,bovino,rosgan / ternera,5169.13
+2026-12,bovino,rosgan / ternera,5182.46
 2009-09,bovino,rosgan / ternero,4.02
 2009-10,bovino,rosgan / ternero,3.97
 2009-11,bovino,rosgan / ternero,3.95
@@ -11502,6 +11504,7 @@ fecha,parte,serie,valor
 2026-09,bovino,rosgan / ternero,6135.4
 2026-10,bovino,rosgan / ternero,5844.99
 2026-11,bovino,rosgan / ternero,5796.79
+2026-12,bovino,rosgan / ternero,5663.61
 2009-09,bovino,rosgan / vientre,1039.22
 2009-10,bovino,rosgan / vientre,1020.03
 2009-11,bovino,rosgan / vientre,1006.16
@@ -11695,6 +11698,7 @@ fecha,parte,serie,valor
 2026-09,bovino,rosgan / vientre,1731346.15
 2026-10,bovino,rosgan / vientre,1930818.97
 2026-11,bovino,rosgan / vientre,1897769.52
+2026-12,bovino,rosgan / vientre,2061511.11
 2007-01,consumidor,asado,8.68
 2007-02,consumidor,asado,8.62
 2007-03,consumidor,asado,8.28
