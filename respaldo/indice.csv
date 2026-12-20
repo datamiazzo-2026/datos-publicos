@@ -1,8 +1,8 @@
 id,nombre,unidad,frecuencia,fuente,link,desde,hasta,ultimo_valor,hoja,nota,archivo
-dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-18,1690.0,Dolar,,dolar.csv
-dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-18,1748.2,Dolar,,dolar.csv
+dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-19,1690.0,Dolar,,dolar.csv
+dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-19,1748.2,Dolar,,dolar.csv
 dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-18,1622.943,Dolar,,dolar.csv
-dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2026-12-18,1661.3,Dolar,,dolar.csv
+dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2026-12-19,1661.3,Dolar,,dolar.csv
 dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",https://bonistas.com/,2025-11-03,2026-12-18,1662.91,Dolar,,dolar.csv
 dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-18,1649.18,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,https://www.bcra.gob.ar/indices-de-tipo-de-cambio-multilateral/,1997-01-01,2026-12-18,79.004487,Dolar,,dolar.csv
