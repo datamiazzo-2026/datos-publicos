@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-20T17:34:52+00:00",
+ "actualizado": "2026-12-21T02:41:01+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-18",
@@ -694,22 +694,22 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "valor": 1661.3,
    "hace_un_mes": {
-    "fecha": "2026-11-19",
-    "valor": 1649.8
+    "fecha": "2026-11-20",
+    "valor": 1743.1
    }
   },
   "dolar_ccl": {
    "nombre": "Dólar contado con liquidación",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "valor": 1748.2,
    "hace_un_mes": {
-    "fecha": "2026-11-19",
-    "valor": 1748.2
+    "fecha": "2026-11-20",
+    "valor": 1806.2
    }
   },
   "riesgo_pais": {
