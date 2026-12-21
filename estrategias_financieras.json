@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-21T20:24:21+00:00",
+ "actualizado": "2026-12-21T21:22:14+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-18",
@@ -672,22 +672,22 @@
    "nombre": "Dólar mayorista (Comunicación A 3500)",
    "unidad": "ARS por USD",
    "fuente": "BCRA",
-   "fecha": "2026-12-18",
-   "valor": 1622.943,
+   "fecha": "2026-12-21",
+   "valor": 1627.8935,
    "hace_un_mes": {
-    "fecha": "2026-11-18",
-    "valor": 1558.2427
+    "fecha": "2026-11-20",
+    "valor": 1575.9572
    }
   },
   "dolar_oficial": {
    "nombre": "Dólar oficial minorista (BNA, promedio)",
    "unidad": "ARS por USD",
    "fuente": "BCRA",
-   "fecha": "2026-12-18",
-   "valor": 1649.18,
+   "fecha": "2026-12-21",
+   "valor": 1652.6,
    "hace_un_mes": {
-    "fecha": "2026-11-18",
-    "valor": 1582.68
+    "fecha": "2026-11-20",
+    "valor": 1601.32
    }
   },
   "dolar_mep": {
@@ -749,11 +749,11 @@
    "nombre": "Tasa TAMAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-17",
-   "valor": 25.375,
+   "fecha": "2026-12-18",
+   "valor": 24.5,
    "hace_un_mes": {
-    "fecha": "2026-11-17",
-    "valor": 24
+    "fecha": "2026-11-18",
+    "valor": 23.4375
    }
   },
   "macro_tasa_plazo_fijo": {
@@ -771,33 +771,33 @@
    "nombre": "Tasa de adelantos en cuenta corriente a empresas (1 a 7 días, $10 M o más)",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-17",
-   "valor": 30.34,
+   "fecha": "2026-12-18",
+   "valor": 30.17,
    "hace_un_mes": {
-    "fecha": "2026-11-17",
-    "valor": 25.55
+    "fecha": "2026-11-18",
+    "valor": 25.51
    }
   },
   "tasa_pases_terceros_1d": {
    "nombre": "Tasa de pases entre terceros a 1 día",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-17",
-   "valor": 23.48,
+   "fecha": "2026-12-18",
+   "valor": 22.6,
    "hace_un_mes": {
-    "fecha": "2026-11-17",
-    "valor": 20.52
+    "fecha": "2026-11-18",
+    "valor": 20.56
    }
   },
   "tasa_badlar_privados": {
    "nombre": "Tasa BADLAR de bancos privados (depósitos a plazo de $1 M o más, 30 a 35 días)",
    "unidad": "TNA en %",
    "fuente": "BCRA",
-   "fecha": "2026-12-17",
-   "valor": 23.9375,
+   "fecha": "2026-12-18",
+   "valor": 22.8125,
    "hace_un_mes": {
-    "fecha": "2026-11-17",
-    "valor": 23.25
+    "fecha": "2026-11-18",
+    "valor": 22.125
    }
   }
  }
