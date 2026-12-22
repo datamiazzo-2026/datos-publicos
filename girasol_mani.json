@@ -5184,7 +5184,7 @@
   "disponible_runner_ars": 1104176.0,
   "disponible_runner_usd": 686.0,
   "usda": {
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-22",
    "runner": 466.39,
    "spanish": 457.99,
    "valencia": 478.24,
@@ -6266,6 +6266,6 @@
   ],
   "industria_estimado": true
  },
- "actualizado": "2026-12-22T14:44:49+00:00",
+ "actualizado": "2026-12-22T19:45:10+00:00",
  "fuente": "Central de datos DATA Miazzo (BCR, Cámara Arbitral de Rosario, Bolsa de Cereales de Córdoba, BCRA, USDA)"
 }
