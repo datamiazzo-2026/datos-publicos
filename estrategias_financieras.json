@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-25T03:27:25+00:00",
+ "actualizado": "2026-12-25T13:38:51+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-23",
@@ -694,11 +694,11 @@
    "nombre": "Dólar MEP (bolsa)",
    "unidad": "ARS por USD",
    "fuente": "ArgentinaDatos (cotización de venta)",
-   "fecha": "2026-12-24",
-   "valor": 1928.8,
+   "fecha": "2026-12-23",
+   "valor": 1663.1,
    "hace_un_mes": {
-    "fecha": "2026-11-24",
-    "valor": 1695.1
+    "fecha": "2026-11-23",
+    "valor": 1743.1
    }
   },
   "dolar_ccl": {

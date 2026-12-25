@@ -2,7 +2,7 @@ id,nombre,unidad,frecuencia,fuente,link,desde,hasta,ultimo_valor,hoja,nota,archi
 dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-24,1705.0,Dolar,,dolar.csv
 dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-24,1751.3,Dolar,,dolar.csv
 dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-24,1629.9277,Dolar,,dolar.csv
-dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2026-12-24,1928.8,Dolar,,dolar.csv
+dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2026-12-23,1663.1,Dolar,,dolar.csv
 dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",https://bonistas.com/,2025-11-03,2026-12-24,1664.79,Dolar,,dolar.csv
 dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-24,1654.74,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,https://www.bcra.gob.ar/indices-de-tipo-de-cambio-multilateral/,1997-01-01,2026-12-23,79.15471,Dolar,,dolar.csv
@@ -176,7 +176,7 @@ macro_resultado_financiero_pbi,"Resultado financiero, % del PBI",pct,Q,Secretar�
 macro_resultado_primario,Resultado primario,mmars,M,Secretaría de Hacienda (IMIG),https://www.argentina.gob.ar/economia/sechacienda/infoestadistica,2016-01-01,2026-11-01,2025.4036,Fiscal,,fiscal.csv
 macro_resultado_primario_pbi,"Resultado primario, % del PBI",pct,Q,Secretaría de Hacienda (IMIG) e INDEC,https://www.argentina.gob.ar/economia/sechacienda/noticias,2016-10-01,2026-07-01,1.307373,Fiscal,,fiscal.csv
 brent,Petróleo Brent,USD por barril,D,EIA (Departamento de Energía de EE. UU.),https://www.eia.gov/dnav/pet/hist/RBRTED.htm,2015-01-02,2026-12-22,93.05,Internacional diario,,internacional_diario.csv
-nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-23,25028.96,Internacional diario,,internacional_diario.csv
+nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-24,25187.15,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/SP500,2016-12-27,2026-12-23,7378.44,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,Reserva Federal (H.10),https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm,2015-01-02,2026-12-18,125.8799,Internacional diario,,internacional_diario.csv
 ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,Reserva Federal (H.15),https://www.federalreserve.gov/releases/h15/,2015-01-02,2026-12-22,5.02,Internacional diario,,internacional_diario.csv
