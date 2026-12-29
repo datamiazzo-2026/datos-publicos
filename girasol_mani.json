@@ -4,7 +4,7 @@
   "disponible_rosario_ars": 647600.0,
   "fob_oficial_usd": 537.0,
   "fob_posicion": "spot",
-  "internacional_usd": 1180.0,
+  "internacional_usd": 1195.0,
   "internacional_label": "Aceite de girasol FOB (BCR)",
   "hist_usd": [
    {
@@ -380,7 +380,7 @@
     "valor": 397.8
    }
   ],
-  "fas_teorico_usd": 426.12,
+  "fas_teorico_usd": 426.16,
   "pellets_usd": 165.0,
   "hist_fob_usd": [
    {
@@ -5178,17 +5178,21 @@
    {
     "fecha": "2026-12-23",
     "valor": 537.0
+   },
+   {
+    "fecha": "2026-12-28",
+    "valor": 537.0
    }
   ],
-  "fecha_fob": "2026-12-23"
+  "fecha_fob": "2026-12-28"
  },
  "mani": {
-  "fecha": "2026-12-28",
-  "disponible_industria_ars": 807250.0,
+  "fecha": "2026-12-29",
+  "disponible_industria_ars": 810250.0,
   "disponible_runner_ars": 1104176.0,
   "disponible_runner_usd": 686.0,
   "usda": {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-29",
    "runner": 466.39,
    "spanish": 457.99,
    "valencia": 478.24,
@@ -5213,7 +5217,7 @@
    },
    {
     "mes": "2026-12",
-    "valor": 807250.0
+    "valor": 810250.0
    }
   ],
   "hist_runner_ars": [
@@ -6270,6 +6274,6 @@
   ],
   "industria_estimado": true
  },
- "actualizado": "2026-12-29T13:34:20+00:00",
+ "actualizado": "2026-12-29T15:35:45+00:00",
  "fuente": "Central de datos DATA Miazzo (BCR, Cámara Arbitral de Rosario, Bolsa de Cereales de Córdoba, BCRA, USDA)"
 }
