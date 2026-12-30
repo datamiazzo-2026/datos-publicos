@@ -30,135 +30,135 @@
  },
  "bonos": {
   "TZXM7": {
-   "tir": 4.0264,
+   "tir": 7.0657,
    "tasa": "tir",
-   "duration": 0.2265,
+   "duration": 0.2201,
    "vencimiento": "2027-03-31",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXA7": {
-   "tir": 7.4961,
+   "tir": 6.1134,
    "tasa": "tir",
-   "duration": 0.2956,
+   "duration": 0.2995,
    "vencimiento": "2027-04-30",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXY7": {
-   "tir": 7.6383,
+   "tir": 6.1227,
    "tasa": "tir",
-   "duration": 0.3742,
+   "duration": 0.3795,
    "vencimiento": "2027-05-31",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZX27": {
-   "tir": 7.168,
+   "tir": 5.4894,
    "tasa": "tir",
-   "duration": 0.4525,
+   "duration": 0.4597,
    "vencimiento": "2027-06-30",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXS7": {
-   "tir": 8.6127,
+   "tir": 8.1057,
    "tasa": "tir",
-   "duration": 0.6785,
+   "duration": 0.6817,
    "vencimiento": "2027-09-30",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXO7": {
-   "tir": 8.9254,
+   "tir": 8.4817,
    "tasa": "tir",
-   "duration": 0.7495,
+   "duration": 0.7526,
    "vencimiento": "2027-10-29",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXD7": {
-   "tir": 11.2619,
+   "tir": 11.064,
    "tasa": "tir",
-   "duration": 0.8495,
+   "duration": 0.851,
    "vencimiento": "2027-12-15",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXM8": {
-   "tir": 12.181,
+   "tir": 11.8425,
    "tasa": "tir",
-   "duration": 1.1033,
+   "duration": 1.1066,
    "vencimiento": "2028-03-31",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZX28": {
-   "tir": 12.2561,
+   "tir": 12.2662,
    "tasa": "tir",
-   "duration": 1.324,
+   "duration": 1.3239,
    "vencimiento": "2028-06-30",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXS8": {
-   "tir": 12.4187,
+   "tir": 12.1935,
    "tasa": "tir",
-   "duration": 1.5433,
+   "duration": 1.5464,
    "vencimiento": "2028-09-29",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TX28": {
-   "tir": 11.0629,
+   "tir": 10.3434,
    "tasa": "tir",
-   "duration": 1.0008,
+   "duration": 1.0061,
    "vencimiento": "2028-11-09",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXD8": {
-   "tir": 11.4836,
+   "tir": 10.3667,
    "tasa": "tir",
-   "duration": 1.745,
+   "duration": 1.7626,
    "vencimiento": "2028-12-15",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TZXM9": {
-   "tir": 11.0838,
+   "tir": 10.8694,
    "tasa": "tir",
-   "duration": 2.0052,
+   "duration": 2.009,
    "vencimiento": "2029-03-28",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "TX31": {
-   "tir": 14.1854,
+   "tir": 13.8361,
    "tasa": "tir",
-   "duration": 2.18,
+   "duration": 2.1893,
    "vencimiento": "2031-11-30",
    "serie": "cer",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "DICP": {
-   "tir": 8.7476,
+   "tir": 12.7082,
    "tasa": "tir",
-   "duration": 3.0794,
+   "duration": 2.893,
    "vencimiento": "2033-12-31",
    "serie": "cer_largos",
    "unidad": "TIR real (sobre CER) en %",
@@ -183,27 +183,27 @@
    "fecha": "2026-12-30"
   },
   "PARP": {
-   "tir": 12.9976,
+   "tir": 12.9363,
    "tasa": "tir",
-   "duration": 5.5936,
+   "duration": 5.5997,
    "vencimiento": "2038-12-31",
    "serie": "cer_largos",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "CUAP": {
-   "tir": 10.8411,
+   "tir": 10.851,
    "tasa": "tir",
-   "duration": 9.0833,
+   "duration": 9.0806,
    "vencimiento": "2045-12-31",
    "serie": "cer_largos",
    "unidad": "TIR real (sobre CER) en %",
    "fecha": "2026-12-30"
   },
   "D31M7": {
-   "tir": 6.2159,
+   "tir": 4.5491,
    "tasa": "tir",
-   "duration": 0.2218,
+   "duration": 0.2254,
    "vencimiento": "2027-03-31",
    "serie": "dollar_linked",
    "unidad": "TIR en %",
@@ -219,18 +219,18 @@
    "fecha": "2026-12-30"
   },
   "TZV27": {
-   "tir": 4.7127,
+   "tir": 4.5773,
    "tasa": "tir",
-   "duration": 0.4631,
+   "duration": 0.4637,
    "vencimiento": "2027-06-30",
    "serie": "dollar_linked",
    "unidad": "TIR en %",
    "fecha": "2026-12-30"
   },
   "TZV28": {
-   "tir": 14.0889,
+   "tir": 14.2036,
    "tasa": "tir",
-   "duration": 1.3028,
+   "duration": 1.3015,
    "vencimiento": "2028-06-30",
    "serie": "dollar_linked",
    "unidad": "TIR en %",
@@ -246,54 +246,54 @@
    "fecha": "2026-12-30"
   },
   "T15E7": {
-   "tir": 13.0881,
+   "tir": 25.5916,
    "tasa": "tna",
-   "duration": 0.0265,
+   "duration": 0.0234,
    "vencimiento": "2027-01-15",
    "serie": "tasa_fija",
    "unidad": "TNA en %",
    "fecha": "2026-12-30"
   },
   "T30A7": {
-   "tir": 26.756,
+   "tir": 26.3715,
    "tasa": "tna",
-   "duration": 0.2439,
+   "duration": 0.2448,
    "vencimiento": "2027-04-30",
    "serie": "tasa_fija",
    "unidad": "TNA en %",
    "fecha": "2026-12-30"
   },
   "T31Y7": {
-   "tir": 25.5321,
+   "tir": 25.3914,
    "tasa": "tna",
-   "duration": 0.3128,
+   "duration": 0.3133,
    "vencimiento": "2027-05-31",
    "serie": "tasa_fija",
    "unidad": "TNA en %",
    "fecha": "2026-12-30"
   },
   "T30J7": {
-   "tir": 26.7953,
+   "tir": 25.7689,
    "tasa": "tna",
-   "duration": 0.372,
+   "duration": 0.3758,
    "vencimiento": "2027-06-30",
    "serie": "tasa_fija",
    "unidad": "TNA en %",
    "fecha": "2026-12-30"
   },
   "AO27D": {
-   "tir": 2.3133,
+   "tir": 2.0652,
    "tasa": "tir",
-   "duration": 0.7968,
+   "duration": 0.797,
    "vencimiento": "2027-10-29",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AO27": {
-   "tir": 2.3133,
+   "tir": 2.0652,
    "tasa": "tir",
-   "duration": 0.7968,
+   "duration": 0.797,
    "vencimiento": "2027-10-29",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -301,18 +301,18 @@
    "ticker_mercado": "AO27D"
   },
   "BPC7D": {
-   "tir": -1.7549,
+   "tir": -1.5074,
    "tasa": "tir",
-   "duration": 0.5744,
+   "duration": 0.5735,
    "vencimiento": "2027-10-31",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "BPC7": {
-   "tir": -1.7549,
+   "tir": -1.5074,
    "tasa": "tir",
-   "duration": 0.5744,
+   "duration": 0.5735,
    "vencimiento": "2027-10-31",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -339,18 +339,18 @@
    "ticker_mercado": "BPD7D"
   },
   "AO28D": {
-   "tir": 17.2448,
+   "tir": 17.1801,
    "tasa": "tir",
-   "duration": 1.6938,
+   "duration": 1.694,
    "vencimiento": "2028-10-31",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AO28": {
-   "tir": 17.2448,
+   "tir": 17.1801,
    "tasa": "tir",
-   "duration": 1.6938,
+   "duration": 1.694,
    "vencimiento": "2028-10-31",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -377,18 +377,18 @@
    "ticker_mercado": "BPB8D"
   },
   "AL29D": {
-   "tir": 8.9229,
+   "tir": 10.168,
    "tasa": "tir",
-   "duration": 1.1454,
+   "duration": 1.1308,
    "vencimiento": "2029-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AL29": {
-   "tir": 8.9229,
+   "tir": 10.168,
    "tasa": "tir",
-   "duration": 1.1454,
+   "duration": 1.1308,
    "vencimiento": "2029-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -396,18 +396,18 @@
    "ticker_mercado": "AL29D"
   },
   "AL30D": {
-   "tir": 13.3864,
+   "tir": 13.2668,
    "tasa": "tir",
-   "duration": 1.4942,
+   "duration": 1.4963,
    "vencimiento": "2030-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AL30": {
-   "tir": 13.3864,
+   "tir": 13.2668,
    "tasa": "tir",
-   "duration": 1.4942,
+   "duration": 1.4963,
    "vencimiento": "2030-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -415,18 +415,18 @@
    "ticker_mercado": "AL30D"
   },
   "AL35D": {
-   "tir": 13.2542,
+   "tir": 13.1981,
    "tasa": "tir",
-   "duration": 4.6769,
+   "duration": 4.6804,
    "vencimiento": "2035-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AL35": {
-   "tir": 13.2542,
+   "tir": 13.1981,
    "tasa": "tir",
-   "duration": 4.6769,
+   "duration": 4.6804,
    "vencimiento": "2035-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -434,18 +434,18 @@
    "ticker_mercado": "AL35D"
   },
   "AE38D": {
-   "tir": 14.0366,
+   "tir": 13.9334,
    "tasa": "tir",
-   "duration": 3.7437,
+   "duration": 3.7529,
    "vencimiento": "2038-01-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AE38": {
-   "tir": 14.0366,
+   "tir": 13.9334,
    "tasa": "tir",
-   "duration": 3.7437,
+   "duration": 3.7529,
    "vencimiento": "2038-01-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -453,18 +453,18 @@
    "ticker_mercado": "AE38D"
   },
   "AL41D": {
-   "tir": 12.8649,
+   "tir": 12.8615,
    "tasa": "tir",
-   "duration": 4.9335,
+   "duration": 4.9339,
    "vencimiento": "2041-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
    "fecha": "2026-12-30"
   },
   "AL41": {
-   "tir": 12.8649,
+   "tir": 12.8615,
    "tasa": "tir",
-   "duration": 4.9335,
+   "duration": 4.9339,
    "vencimiento": "2041-07-09",
    "serie": "soberanos",
    "unidad": "TIR en dólares en %",
@@ -474,11 +474,11 @@
  },
  "faltan": [],
  "mep": {
-  "valor": 1652.5,
+  "valor": 1651.03,
   "fecha": "2026-12-30",
-  "hora": "2026-12-30 10:34",
+  "hora": "2026-12-30 11:45",
   "fuente": "Dólar MEP implícito en bonos (AL30 / AL30D)",
   "liquidacion": "24hs",
-  "control_gd30": 1651.29
+  "control_gd30": 1651.43
  }
 }
