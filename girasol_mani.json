@@ -1,7 +1,7 @@
 {
  "girasol": {
-  "fecha": "2026-12-10",
-  "disponible_rosario_ars": 647600.0,
+  "fecha": "2026-12-29",
+  "disponible_rosario_ars": 631800.0,
   "fob_oficial_usd": 537.0,
   "fob_posicion": "spot",
   "internacional_usd": 1195.0,
@@ -378,9 +378,13 @@
    {
     "fecha": "2026-12-10",
     "valor": 397.8
+   },
+   {
+    "fecha": "2026-12-29",
+    "valor": 387.6
    }
   ],
-  "fas_teorico_usd": 426.16,
+  "fas_teorico_usd": 423.01,
   "pellets_usd": 165.0,
   "hist_fob_usd": [
    {
@@ -5182,9 +5186,13 @@
    {
     "fecha": "2026-12-28",
     "valor": 537.0
+   },
+   {
+    "fecha": "2026-12-29",
+    "valor": 537.0
    }
   ],
-  "fecha_fob": "2026-12-28"
+  "fecha_fob": "2026-12-29"
  },
  "mani": {
   "fecha": "2026-12-29",
@@ -6274,6 +6282,6 @@
   ],
   "industria_estimado": true
  },
- "actualizado": "2026-12-30T03:45:32+00:00",
+ "actualizado": "2026-12-30T13:34:56+00:00",
  "fuente": "Central de datos DATA Miazzo (BCR, Cámara Arbitral de Rosario, Bolsa de Cereales de Córdoba, BCRA, USDA)"
 }
