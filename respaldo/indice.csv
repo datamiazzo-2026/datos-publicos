@@ -176,7 +176,7 @@ macro_resultado_financiero_pbi,"Resultado financiero, % del PBI",pct,Q,Secretar�
 macro_resultado_primario,Resultado primario,mmars,M,Secretaría de Hacienda (IMIG),https://www.argentina.gob.ar/economia/sechacienda/infoestadistica,2016-01-01,2026-11-01,2025.4036,Fiscal,,fiscal.csv
 macro_resultado_primario_pbi,"Resultado primario, % del PBI",pct,Q,Secretaría de Hacienda (IMIG) e INDEC,https://www.argentina.gob.ar/economia/sechacienda/noticias,2016-10-01,2026-07-01,1.307373,Fiscal,,fiscal.csv
 brent,Petróleo Brent,USD por barril,D,EIA (Departamento de Energía de EE. UU.),https://www.eia.gov/dnav/pet/hist/RBRTED.htm,2015-01-02,2026-12-29,88.09,Internacional diario,,internacional_diario.csv
-nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-29,24936.33,Internacional diario,,internacional_diario.csv
+nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,2015-01-02,2026-12-30,24729.82,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/SP500,2017-01-03,2026-12-30,7331.44,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,Reserva Federal (H.10),https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm,2015-01-02,2026-12-24,125.3748,Internacional diario,,internacional_diario.csv
 ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,Reserva Federal (H.15),https://www.federalreserve.gov/releases/h15/,2015-01-02,2026-12-29,5.07,Internacional diario,,internacional_diario.csv
