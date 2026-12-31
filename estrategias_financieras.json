@@ -1,6 +1,6 @@
 {
  "id": "estrategias_financieras",
- "actualizado": "2026-12-31T13:35:21+00:00",
+ "actualizado": "2026-12-31T15:00:27+00:00",
  "faltan": [],
  "dolar_futuro": {
   "fecha": "2026-12-30",
@@ -738,8 +738,8 @@
    "nombre": "Tasa BADLAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-28",
-   "valor": 23,
+   "fecha": "2026-12-29",
+   "valor": 24.5,
    "hace_un_mes": {
     "fecha": "2026-11-27",
     "valor": 22.0625
@@ -749,8 +749,8 @@
    "nombre": "Tasa TAMAR (bancos privados)",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-28",
-   "valor": 25.1875,
+   "fecha": "2026-12-29",
+   "valor": 25.5,
    "hace_un_mes": {
     "fecha": "2026-11-27",
     "valor": 23.3125
@@ -760,8 +760,8 @@
    "nombre": "Tasa de plazo fijo a 30 días",
    "unidad": "tasa",
    "fuente": "BCRA",
-   "fecha": "2026-12-28",
-   "valor": 21.69,
+   "fecha": "2026-12-29",
+   "valor": 23.13,
    "hace_un_mes": {
     "fecha": "2026-11-27",
     "valor": 20.97
