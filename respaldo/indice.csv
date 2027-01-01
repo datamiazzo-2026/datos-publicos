@@ -179,7 +179,7 @@ brent,Petróleo Brent,USD por barril,D,EIA (Departamento de Energía de EE. UU.)
 nasdaq,Nasdaq Composite,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/NASDAQCOM,1971-02-05,2026-12-31,24493.17,Internacional diario,,internacional_diario.csv
 sp500,S&P 500,índice,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/SP500,2017-01-03,2026-12-30,7331.44,Internacional diario,,internacional_diario.csv
 usd_index,Índice dólar amplio (Fed),índice,D,Reserva Federal (H.10),https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm,2015-01-02,2026-12-24,125.3748,Internacional diario,,internacional_diario.csv
-ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,FRED (Reserva Federal de St. Louis),https://fred.stlouisfed.org/series/DGS10,1962-01-02,2026-12-30,5.06,Internacional diario,,internacional_diario.csv
+ust10y,Bono del Tesoro de EE. UU. a 10 años,%,D,Reserva Federal (H.15),https://www.federalreserve.gov/releases/h15/,1962-01-02,2026-12-30,5.06,Internacional diario,,internacional_diario.csv
 ust3m,Letra del Tesoro de EE. UU. a 3 meses (T-bill),%,D,Reserva Federal (H.15),https://www.federalreserve.gov/releases/h15/,2015-01-02,2026-12-30,4.46,Internacional diario,,internacional_diario.csv
 copper,Cobre (FMI),USD por tonelada,M,FMI (Primary Commodity Price System),https://www.imf.org/en/Research/commodity-prices,2015-01-01,2026-11-01,13108.5580952381,Internacional mensual,,internacional_mensual.csv
 soybean,Soja (FMI),USD por tonelada,M,FMI (Primary Commodity Price System),https://www.imf.org/en/Research/commodity-prices,2015-01-01,2026-11-01,445.171479476899,Internacional mensual,,internacional_mensual.csv
