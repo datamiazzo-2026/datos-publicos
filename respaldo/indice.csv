@@ -1,8 +1,8 @@
 id,nombre,unidad,frecuencia,fuente,link,desde,hasta,ultimo_valor,hoja,nota,archivo
-dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-31,1715.0,Dolar,,dolar.csv
-dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2026-12-31,1750.6,Dolar,,dolar.csv
+dolar_blue,Dólar blue,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2027-01-01,1715.0,Dolar,,dolar.csv
+dolar_ccl,Dólar contado con liquidación,ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2017-01-01,2027-01-01,1750.6,Dolar,,dolar.csv
 dolar_mayorista,Dólar mayorista (Comunicación A 3500),ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-30,1628.805,Dolar,,dolar.csv
-dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2026-12-31,1667.5,Dolar,,dolar.csv
+dolar_mep,Dólar MEP (bolsa),ARS por USD,D,ArgentinaDatos (cotización de venta),https://argentinadatos.com/,2018-10-29,2027-01-01,1667.5,Dolar,,dolar.csv
 dolar_mep_al30,Dólar MEP implícito en bonos (AL30 / AL30D),ARS por USD,D,"BYMA, precios vía bonistas.com (AL30 y AL30D)",https://bonistas.com/,2025-11-03,2027-01-01,1662.32,Dolar,,dolar.csv
 dolar_oficial,"Dólar oficial minorista (BNA, promedio)",ARS por USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-30,1655.73,Dolar,,dolar.csv
 itcrb_brasil,Tipo de cambio real bilateral con Brasil (ITCRB),índice 17-12-15 = 100,D,BCRA — Índices de tipo de cambio real multilateral y bilaterales,https://www.bcra.gob.ar/indices-de-tipo-de-cambio-multilateral/,1997-01-01,2026-12-30,77.941509,Dolar,,dolar.csv
@@ -26,7 +26,7 @@ macro_bcra_letras_usd,"LEBAC en dólares, LEDIV y BOPREAL",musd,D,BCRA — Infor
 macro_bcra_repo_saldo,Operaciones de corto plazo del BCRA (REPO),mars,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Informe_monetario_diario.asp,2025-07-15,2026-12-29,-164651.6,Reservas y BCRA,,reservas_y_bcra.csv
 macro_reservas,Reservas internacionales,musd,D,BCRA — Principales Variables,https://www.bcra.gob.ar/reservas-internacionales-y-base-monetaria/,2019-01-03,2026-12-28,52765,Reservas y BCRA,,reservas_y_bcra.csv
 prestamos_privados_usd,Préstamos al sector privado en dólares,millones de USD,D,BCRA,https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp,2017-01-02,2026-12-28,26609.0,Reservas y BCRA,,reservas_y_bcra.csv
-riesgo_pais,"Riesgo país (EMBI, JP Morgan)",puntos básicos,D,ArgentinaDatos (JP Morgan EMBI),https://argentinadatos.com/,2017-01-03,2026-12-31,801.0,Reservas y BCRA,,reservas_y_bcra.csv
+riesgo_pais,"Riesgo país (EMBI, JP Morgan)",puntos básicos,D,ArgentinaDatos (JP Morgan EMBI),https://argentinadatos.com/,2017-01-03,2027-01-01,801.0,Reservas y BCRA,,reservas_y_bcra.csv
 cnta_peon_total,"Remuneración del peón general (CNTA), total mensual",ARS por mes,M,"CNTA, Comisión Nacional de Trabajo Agrario (escalas cargadas en la planilla Data Simulador - Salarios de CONINAGRO)",https://trabajoagrarioweb.trabajo.gob.ar/Consultas/Consulta.asp,2016-12-01,2027-07-01,1402580.16,Precios y salarios,,precios_y_salarios.csv
 ibge_salario_formal_neto,"Brasil: salario NETO medio del empleado privado con cartera (PNAD, menos INSS e IRRF)",brl,M,"IBGE, PNAD Contínua; neto con microdatos y las tablas de INSS e IRRF de cada período",https://sidra.ibge.gov.br/tabela/6389,2016-01-01,2026-09-01,2949.64,Precios y salarios,,precios_y_salarios.csv
 ibge_salario_formal_nominal,Brasil · salario medio del empleado privado con cartera (R$ corrientes),brl,M,IBGE — PNAD Contínua mensal (SIDRA 6389) e IPCA (SIDRA 1737),https://sidra.ibge.gov.br/tabela/6389,2012-02-01,2026-10-01,3431.0,Precios y salarios,,precios_y_salarios.csv
